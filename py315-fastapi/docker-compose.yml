@@ -1,0 +1,34 @@
+# One server up at a time (run.py handles it). All limits identical per contender.
+name: py315
+x-std: &std
+  build: { context: ., args: { PY: "3.15.2" } }
+  image: py315-std
+  cpus: 4
+  mem_limit: 2g
+  depends_on: { postgres: { condition: service_healthy } }
+  healthcheck: &hc
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:3000/json')"]
+    interval: 2s
+    timeout: 3s
+    retries: 30
+x-env: &env
+  PG_URL: postgresql://bench:bench@postgres:5432/bench
+  WORKERS: "1"
+services:
+  postgres:
+    image: postgres:16.4
+    cpus: 2
+    mem_limit: 2g
+    environment: { POSTGRES_USER: bench, POSTGRES_PASSWORD: bench, POSTGRES_DB: bench }
+    command: ["postgres", "-c", "max_connections=200"]
+    volumes: ["./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U bench -d bench"], interval: 2s, retries: 30 }
+  gil-1: { <<: *std, environment: { <<: *env } }
+  jit-1: { <<: *std, environment: { <<: *env, PYTHON_JIT: "1" } }
+  gil-4: { <<: *std, environment: { <<: *env, WORKERS: "4" } }
+  jit-4: { <<: *std, environment: { <<: *env, WORKERS: "4", PYTHON_JIT: "1" } }
+  ft-1:
+    <<: *std
+    build: { context: ., args: { PY: "3.15.2t" } }
+    image: py315-ft
+    environment: { <<: *env }
