@@ -1,0 +1,9 @@
+{
+ "uuidv4_r0": "host swap 33,766 pages > 10,000 limit",
+ "uuidv7_r0": "host swap 23,075 pages > 10,000 limit",
+ "bigint_r1": "host swap 40,425 pages > 10,000 limit (ran 26% slower than r0)",
+ "snowflake_r2": "Mac slept during the run (clamshell sleep 22:02, pmset log)",
+ "uuidv4_r2": "Mac slept during the run (started 01:27, finished after 09:22)",
+ "uuidv7_r2": "Mac slept / woke during the run; host swap 126,904 pages",
+ "uuidv4_r3": "host swap 144,228 pages > 10,000 limit (Teams, Brave, Chrome open)"
+}

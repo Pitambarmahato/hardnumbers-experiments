@@ -1,0 +1,53 @@
+{
+ "variant": "snowflake",
+ "rep": 99,
+ "rows": 1000000,
+ "started": "2026-12-12T15:00:01+00:00",
+ "s2a_fresh": {
+  "clients": 32,
+  "seconds": 60.0,
+  "inserts": 963705,
+  "inserts_per_s": 16060.8,
+  "p50_ms": 1.657,
+  "p99_ms": 8.58
+ },
+ "versions": {
+  "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+  "image": "postgres:18.7",
+  "asyncpg": "0.30.0",
+  "shared_buffers": "128MB",
+  "max_wal_size": "1GB",
+  "machine": "arm64",
+  "macos": "15.0"
+ },
+ "s1": [
+  {
+   "rows": 1000000,
+   "seconds": 3.81,
+   "rows_per_s": 262497.0,
+   "wal_bytes_per_row": 167.8,
+   "wal_fpi": 47,
+   "idx_bytes": 23035904,
+   "heap_bytes": 126033920,
+   "idx_blks_read": 1,
+   "idx_blks_hit": 942483,
+   "checkpoints": 0
+  }
+ ],
+ "s1_total_seconds": 3.8,
+ "s2b_big": {
+  "clients": 32,
+  "seconds": 60.0,
+  "inserts": 983781,
+  "inserts_per_s": 16395.2,
+  "p50_ms": 1.674,
+  "p99_ms": 6.565
+ },
+ "s3": {
+  "lookups": 100000,
+  "seconds": 4.75,
+  "lookups_per_s": 21069.9,
+  "idx_blks_read": 206,
+  "idx_blks_hit": 299802
+ }
+}

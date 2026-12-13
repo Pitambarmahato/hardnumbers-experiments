@@ -1,0 +1,626 @@
+{
+ "repeats": {
+  "uuidv4": 5,
+  "uuidv7": 5,
+  "bigint": 5,
+  "snowflake": 5
+ },
+ "windows": {
+  "cached_rows_M": [
+   1,
+   2,
+   3
+  ],
+  "big_rows_M": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "variants": {
+  "uuidv4": {
+   "s1_total_seconds": {
+    "median": 303.1,
+    "range": [
+     271,
+     323
+    ]
+   },
+   "rows_per_s_cached": {
+    "median": 190694.1266209001,
+    "range": [
+     168596,
+     198860
+    ]
+   },
+   "rows_per_s_big": {
+    "median": 45825.31390340024,
+    "range": [
+     41189,
+     52519
+    ]
+   },
+   "rows_per_s_overall": 65984.82349059716,
+   "rows_per_s_by_step_median": {
+    "1": 204524,
+    "2": 177084,
+    "3": 183775,
+    "4": 150690,
+    "5": 128633,
+    "6": 123882,
+    "7": 97170,
+    "8": 87695,
+    "9": 78694,
+    "10": 69306,
+    "11": 73112,
+    "12": 56708,
+    "13": 55800,
+    "14": 58614,
+    "15": 52400,
+    "16": 46263,
+    "17": 44497,
+    "18": 44594,
+    "19": 40650,
+    "20": 44144
+   },
+   "final_idx_mb": 779.0,
+   "final_heap_mb": 2561.5,
+   "wal_bytes_per_row_16_20M": {
+    "median": 2315.6,
+    "range": [
+     2222,
+     2379
+    ]
+   },
+   "s4_fpi_share": {
+    "median": 0.9196,
+    "n": 4
+   },
+   "s4_wal_bytes_per_row": 2995.5,
+   "s2a_fresh_inserts_per_s": {
+    "median": 18717.3,
+    "range": [
+     16626,
+     19339
+    ]
+   },
+   "s2a_p99_ms": 4.524,
+   "s2b_big_inserts_per_s": {
+    "median": 11481.3,
+    "range": [
+     9011,
+     13593
+    ]
+   },
+   "s2b_p99_ms": 29.077,
+   "s3_lookups_per_s": {
+    "median": 16507.6,
+    "range": [
+     13076,
+     18768
+    ]
+   },
+   "s3_idx_blks_read": 91610,
+   "versions": {
+    "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+    "image": "postgres:18.7",
+    "asyncpg": "0.30.0",
+    "shared_buffers": "128MB",
+    "max_wal_size": "1GB",
+    "machine": "arm64",
+    "macos": "15.0",
+    "docker_vm_mem_bytes": 4106604544
+   }
+  },
+  "uuidv7": {
+   "s1_total_seconds": {
+    "median": 86.6,
+    "range": [
+     84,
+     93
+    ]
+   },
+   "rows_per_s_cached": {
+    "median": 253635.44132566793,
+    "range": [
+     230238,
+     267570
+    ]
+   },
+   "rows_per_s_big": {
+    "median": 218150.08726003492,
+    "range": [
+     198123,
+     222457
+    ]
+   },
+   "rows_per_s_overall": 230946.88221709008,
+   "rows_per_s_by_step_median": {
+    "1": 259165,
+    "2": 256071,
+    "3": 243864,
+    "4": 251102,
+    "5": 247860,
+    "6": 254110,
+    "7": 253300,
+    "8": 268568,
+    "9": 248532,
+    "10": 233529,
+    "11": 215559,
+    "12": 232368,
+    "13": 228513,
+    "14": 188544,
+    "15": 222996,
+    "16": 226764,
+    "17": 212466,
+    "18": 223107,
+    "19": 231004,
+    "20": 209935
+   },
+   "final_idx_mb": 601.6,
+   "final_heap_mb": 2561.5,
+   "wal_bytes_per_row_16_20M": {
+    "median": 234.4,
+    "range": [
+     229,
+     495
+    ]
+   },
+   "s4_fpi_share": {
+    "median": 0.0005,
+    "n": 4
+   },
+   "s4_wal_bytes_per_row": 230.4,
+   "s2a_fresh_inserts_per_s": {
+    "median": 19241.1,
+    "range": [
+     14948,
+     19959
+    ]
+   },
+   "s2a_p99_ms": 4.265,
+   "s2b_big_inserts_per_s": {
+    "median": 17679.0,
+    "range": [
+     15571,
+     18387
+    ]
+   },
+   "s2b_p99_ms": 5.788,
+   "s3_lookups_per_s": {
+    "median": 19835.7,
+    "range": [
+     16163,
+     20218
+    ]
+   },
+   "s3_idx_blks_read": 22519,
+   "versions": {
+    "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+    "image": "postgres:18.7",
+    "asyncpg": "0.30.0",
+    "shared_buffers": "128MB",
+    "max_wal_size": "1GB",
+    "machine": "arm64",
+    "macos": "15.0",
+    "docker_vm_mem_bytes": 4106604544
+   }
+  },
+  "bigint": {
+   "s1_total_seconds": {
+    "median": 78.1,
+    "range": [
+     70,
+     88
+    ]
+   },
+   "rows_per_s_cached": {
+    "median": 275963.57280838926,
+    "range": [
+     254777,
+     305250
+    ]
+   },
+   "rows_per_s_big": {
+    "median": 245098.03921568627,
+    "range": [
+     220848,
+     269733
+    ]
+   },
+   "rows_per_s_overall": 256081.9462227913,
+   "rows_per_s_by_step_median": {
+    "1": 290328,
+    "2": 270253,
+    "3": 268334,
+    "4": 293947,
+    "5": 272996,
+    "6": 294224,
+    "7": 297773,
+    "8": 286705,
+    "9": 286518,
+    "10": 284972,
+    "11": 273475,
+    "12": 245646,
+    "13": 235471,
+    "14": 223784,
+    "15": 264402,
+    "16": 254498,
+    "17": 257730,
+    "18": 256220,
+    "19": 267675,
+    "20": 263038
+   },
+   "final_idx_mb": 428.4,
+   "final_heap_mb": 2403.9,
+   "wal_bytes_per_row_16_20M": {
+    "median": 216.8,
+    "range": [
+     209,
+     225
+    ]
+   },
+   "s4_fpi_share": {
+    "median": 0.0006,
+    "n": 4
+   },
+   "s4_wal_bytes_per_row": 216.2,
+   "s2a_fresh_inserts_per_s": {
+    "median": 18104.4,
+    "range": [
+     16412,
+     20326
+    ]
+   },
+   "s2a_p99_ms": 5.207,
+   "s2b_big_inserts_per_s": {
+    "median": 17007.3,
+    "range": [
+     15179,
+     18999
+    ]
+   },
+   "s2b_p99_ms": 5.641,
+   "s3_lookups_per_s": {
+    "median": 18774.7,
+    "range": [
+     18178,
+     20415
+    ]
+   },
+   "s3_idx_blks_read": 9205,
+   "versions": {
+    "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+    "image": "postgres:18.7",
+    "asyncpg": "0.30.0",
+    "shared_buffers": "128MB",
+    "max_wal_size": "1GB",
+    "machine": "arm64",
+    "macos": "15.0"
+   }
+  },
+  "snowflake": {
+   "s1_total_seconds": {
+    "median": 89.2,
+    "range": [
+     85,
+     99
+    ]
+   },
+   "rows_per_s_cached": {
+    "median": 245881.48512417014,
+    "range": [
+     226826,
+     247995
+    ]
+   },
+   "rows_per_s_big": {
+    "median": 214736.27700979734,
+    "range": [
+     195527,
+     224027
+    ]
+   },
+   "rows_per_s_overall": 224215.2466367713,
+   "rows_per_s_by_step_median": {
+    "1": 250365,
+    "2": 249368,
+    "3": 238683,
+    "4": 231127,
+    "5": 234820,
+    "6": 246715,
+    "7": 247879,
+    "8": 238413,
+    "9": 220101,
+    "10": 228046,
+    "11": 223158,
+    "12": 231700,
+    "13": 207664,
+    "14": 235940,
+    "15": 210592,
+    "16": 215852,
+    "17": 217023,
+    "18": 223329,
+    "19": 195311,
+    "20": 242324
+   },
+   "final_idx_mb": 438.5,
+   "final_heap_mb": 2403.9,
+   "wal_bytes_per_row_16_20M": {
+    "median": 446.7,
+    "range": [
+     217,
+     475
+    ]
+   },
+   "s4_fpi_share": {
+    "median": 0.0009,
+    "n": 4
+   },
+   "s4_wal_bytes_per_row": 216.5,
+   "s2a_fresh_inserts_per_s": {
+    "median": 17916.3,
+    "range": [
+     15454,
+     19259
+    ]
+   },
+   "s2a_p99_ms": 5.572,
+   "s2b_big_inserts_per_s": {
+    "median": 15642.9,
+    "range": [
+     13860,
+     18402
+    ]
+   },
+   "s2b_p99_ms": 8.798,
+   "s3_lookups_per_s": {
+    "median": 17334.2,
+    "range": [
+     14432,
+     20134
+    ]
+   },
+   "s3_idx_blks_read": 9388,
+   "versions": {
+    "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+    "image": "postgres:18.7",
+    "asyncpg": "0.30.0",
+    "shared_buffers": "128MB",
+    "max_wal_size": "1GB",
+    "machine": "arm64",
+    "macos": "15.0"
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_v4_within_20pct_of_v7_while_cached": {
+   "ratio_v4_v7": 0.752,
+   "held": false
+  },
+  "H2_v4_at_most_half_of_v7_past_4x_buffers": {
+   "ratio_v4_v7": 0.21,
+   "held": true
+  },
+  "H3_v4_wal_3x_v7_mostly_fpi": {
+   "ratio": 9.88,
+   "v4_fpi_share_s4": {
+    "median": 0.9196,
+    "n": 4
+   },
+   "held": true
+  },
+  "H4_v4_index_30pct_larger": {
+   "ratio": 1.295,
+   "held": false
+  },
+  "H5_v7_within_25pct_of_bigint_every_step_and_index_1.3_to_1.6x": {
+   "min_step_ratio": 0.788,
+   "idx_ratio": 1.404,
+   "held": true
+  },
+  "H6_v4_s2a_at_least_v7": {
+   "ratio_v4_v7": 0.973,
+   "held": false
+  },
+  "H7_snowflake_within_15pct_of_bigint_s1": {
+   "ratio": 0.876,
+   "held": true
+  },
+  "headline_falsified": true
+ },
+ "per_run": [
+  {
+   "variant": "uuidv4",
+   "rep": 0,
+   "s1_total_seconds": 270.9,
+   "host_swapouts_delta": 16923,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv4",
+   "rep": 1,
+   "s1_total_seconds": 322.9,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "uuidv4",
+   "rep": 2,
+   "s1_total_seconds": 277.5,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv4",
+   "rep": 3,
+   "s1_total_seconds": 303.1,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv4",
+   "rep": 4,
+   "s1_total_seconds": 323.1,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv7",
+   "rep": 0,
+   "s1_total_seconds": 86.8,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv7",
+   "rep": 1,
+   "s1_total_seconds": 93.1,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "uuidv7",
+   "rep": 2,
+   "s1_total_seconds": 86.6,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "uuidv7",
+   "rep": 3,
+   "s1_total_seconds": 84.8,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "uuidv7",
+   "rep": 4,
+   "s1_total_seconds": 84.5,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "bigint",
+   "rep": 0,
+   "s1_total_seconds": 70.2,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "bigint",
+   "rep": 1,
+   "s1_total_seconds": 78.6,
+   "host_swapouts_delta": 41241,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "bigint",
+   "rep": 2,
+   "s1_total_seconds": 78.1,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "bigint",
+   "rep": 3,
+   "s1_total_seconds": 87.5,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "bigint",
+   "rep": 4,
+   "s1_total_seconds": 71.7,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "snowflake",
+   "rep": 0,
+   "s1_total_seconds": 99.4,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "snowflake",
+   "rep": 1,
+   "s1_total_seconds": 92.9,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "snowflake",
+   "rep": 2,
+   "s1_total_seconds": 85.0,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  },
+  {
+   "variant": "snowflake",
+   "rep": 3,
+   "s1_total_seconds": 89.2,
+   "host_swapouts_delta": 650,
+   "docker_vm_mem_bytes": null
+  },
+  {
+   "variant": "snowflake",
+   "rep": 4,
+   "s1_total_seconds": 84.8,
+   "host_swapouts_delta": 0,
+   "docker_vm_mem_bytes": 4106604544
+  }
+ ],
+ "sensitivity_without_swapped_runs": {
+  "repeats": {
+   "uuidv4": 4,
+   "uuidv7": 5,
+   "bigint": 4,
+   "snowflake": 5
+  },
+  "hypotheses": {
+   "H1_v4_within_20pct_of_v7_while_cached": {
+    "ratio_v4_v7": 0.754,
+    "held": false
+   },
+   "H2_v4_at_most_half_of_v7_past_4x_buffers": {
+    "ratio_v4_v7": 0.202,
+    "held": true
+   },
+   "H3_v4_wal_3x_v7_mostly_fpi": {
+    "ratio": 9.86,
+    "v4_fpi_share_s4": {
+     "median": 0.9196,
+     "n": 4
+    },
+    "held": true
+   },
+   "H4_v4_index_30pct_larger": {
+    "ratio": 1.289,
+    "held": false
+   },
+   "H5_v7_within_25pct_of_bigint_every_step_and_index_1.3_to_1.6x": {
+    "min_step_ratio": 0.777,
+    "idx_ratio": 1.404,
+    "held": true
+   },
+   "H6_v4_s2a_at_least_v7": {
+    "ratio_v4_v7": 0.977,
+    "held": false
+   },
+   "H7_snowflake_within_15pct_of_bigint_s1": {
+    "ratio": 0.838,
+    "held": false
+   },
+   "headline_falsified": true
+  }
+ },
+ "sensitivity_flips": [
+  "H7_snowflake_within_15pct_of_bigint_s1"
+ ]
+}

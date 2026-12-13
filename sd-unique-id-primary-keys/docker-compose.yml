@@ -1,0 +1,12 @@
+# One Postgres 18 with default settings (shared_buffers 128 MB). The load driver (run.py) runs on the host with asyncpg.
+name: sduid
+
+services:
+  pg:
+    image: postgres:18.7
+    command: ["postgres", "-c", "max_connections=200"]
+    environment: { POSTGRES_USER: bench, POSTGRES_PASSWORD: bench, POSTGRES_DB: bench }
+    ports: ["15434:5432"]
+    cpus: 2
+    mem_limit: 2g
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U bench -d bench"], interval: 2s, retries: 30 }

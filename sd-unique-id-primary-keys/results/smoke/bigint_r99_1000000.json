@@ -1,0 +1,53 @@
+{
+ "variant": "bigint",
+ "rep": 99,
+ "rows": 1000000,
+ "started": "2026-12-12T14:57:48+00:00",
+ "s2a_fresh": {
+  "clients": 32,
+  "seconds": 60.0,
+  "inserts": 1093760,
+  "inserts_per_s": 18228.3,
+  "p50_ms": 1.568,
+  "p99_ms": 4.908
+ },
+ "versions": {
+  "server": "18.7 (Debian 18.7-1.pgdg13+5)",
+  "image": "postgres:18.7",
+  "asyncpg": "0.30.0",
+  "shared_buffers": "128MB",
+  "max_wal_size": "1GB",
+  "machine": "arm64",
+  "macos": "15.0"
+ },
+ "s1": [
+  {
+   "rows": 1000000,
+   "seconds": 3.107,
+   "rows_per_s": 321869.7,
+   "wal_bytes_per_row": 206.0,
+   "wal_fpi": 45,
+   "idx_bytes": 22487040,
+   "heap_bytes": 126033920,
+   "idx_blks_read": 1,
+   "idx_blks_hit": 1114537,
+   "checkpoints": 0
+  }
+ ],
+ "s1_total_seconds": 3.1,
+ "s2b_big": {
+  "clients": 32,
+  "seconds": 60.0,
+  "inserts": 994746,
+  "inserts_per_s": 16578.3,
+  "p50_ms": 1.628,
+  "p99_ms": 7.143
+ },
+ "s3": {
+  "lookups": 100000,
+  "seconds": 5.54,
+  "lookups_per_s": 18051.7,
+  "idx_blks_read": 197,
+  "idx_blks_hit": 299811
+ }
+}

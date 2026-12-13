@@ -1,0 +1,760 @@
+### uuidv4 r0 21:07:23
+s2a {"clients": 32, "seconds": 60.04, "inserts": 772057, "inserts_per_s": 12859.4, "p50_ms": 1.889, "p99_ms": 12.587}
+{"rows": 1000000, "seconds": 5.98, "rows_per_s": 167233.6, "wal_bytes_per_row": 243.8, "wal_fpi": 47, "idx_bytes": 39305216, "heap_bytes": 134299648, "idx_blks_read": 121, "idx_blks_hit": 2936436, "checkpoints": 0}
+{"rows": 2000000, "seconds": 8.778, "rows_per_s": 113925.1, "wal_bytes_per_row": 229.6, "wal_fpi": 3, "idx_bytes": 78807040, "heap_bytes": 268591104, "idx_blks_read": 467, "idx_blks_hit": 2819901, "checkpoints": 0}
+{"rows": 3000000, "seconds": 10.494, "rows_per_s": 95296.6, "wal_bytes_per_row": 316.2, "wal_fpi": 10529, "idx_bytes": 128696320, "heap_bytes": 402890752, "idx_blks_read": 5524, "idx_blks_hit": 3063596, "checkpoints": 1}
+{"rows": 4000000, "seconds": 9.382, "rows_per_s": 106588.3, "wal_bytes_per_row": 224.4, "wal_fpi": 4, "idx_bytes": 158351360, "heap_bytes": 537182208, "idx_blks_read": 114831, "idx_blks_hit": 2688183, "checkpoints": 0}
+{"rows": 5000000, "seconds": 9.842, "rows_per_s": 101605.2, "wal_bytes_per_row": 369.6, "wal_fpi": 20039, "idx_bytes": 201605120, "heap_bytes": 671481856, "idx_blks_read": 277107, "idx_blks_hit": 2805074, "checkpoints": 1}
+{"rows": 6000000, "seconds": 14.118, "rows_per_s": 70833.4, "wal_bytes_per_row": 573.4, "wal_fpi": 55072, "idx_bytes": 255713280, "heap_bytes": 805773312, "idx_blks_read": 460857, "idx_blks_hit": 2715094, "checkpoints": 2}
+{"rows": 7000000, "seconds": 12.471, "rows_per_s": 80183.3, "wal_bytes_per_row": 1104.1, "wal_fpi": 113616, "idx_bytes": 290095104, "heap_bytes": 940072960, "idx_blks_read": 550253, "idx_blks_hit": 2551559, "checkpoints": 1}
+{"rows": 8000000, "seconds": 13.959, "rows_per_s": 71636.0, "wal_bytes_per_row": 390.6, "wal_fpi": 28309, "idx_bytes": 317939712, "heap_bytes": 1074364416, "idx_blks_read": 535072, "idx_blks_hit": 2261154, "checkpoints": 1}
+{"rows": 9000000, "seconds": 15.616, "rows_per_s": 64035.8, "wal_bytes_per_row": 314.6, "wal_fpi": 10022, "idx_bytes": 356204544, "heap_bytes": 1208655872, "idx_blks_read": 653661, "idx_blks_hit": 2539144, "checkpoints": 0}
+{"rows": 10000000, "seconds": 25.47, "rows_per_s": 39261.9, "wal_bytes_per_row": 1036.8, "wal_fpi": 135388, "idx_bytes": 405053440, "heap_bytes": 1342955520, "idx_blks_read": 657607, "idx_blks_hit": 2321164, "checkpoints": 3}
+{"rows": 11000000, "seconds": 22.675, "rows_per_s": 44102.1, "wal_bytes_per_row": 1193.2, "wal_fpi": 129736, "idx_bytes": 458465280, "heap_bytes": 1477246976, "idx_blks_read": 705559, "idx_blks_hit": 2519131, "checkpoints": 1}
+{"rows": 12000000, "seconds": 32.158, "rows_per_s": 31096.7, "wal_bytes_per_row": 1551.2, "wal_fpi": 213517, "idx_bytes": 508698624, "heap_bytes": 1611546624, "idx_blks_read": 737521, "idx_blks_hit": 3270784, "checkpoints": 3}
+{"rows": 13000000, "seconds": 16.2, "rows_per_s": 61728.2, "wal_bytes_per_row": 611.2, "wal_fpi": 67723, "idx_bytes": 547078144, "heap_bytes": 1745838080, "idx_blks_read": 746336, "idx_blks_hit": 3198977, "checkpoints": 1}
+{"rows": 14000000, "seconds": 21.675, "rows_per_s": 46136.5, "wal_bytes_per_row": 938.7, "wal_fpi": 122501, "idx_bytes": 579108864, "heap_bytes": 1880137728, "idx_blks_read": 801063, "idx_blks_hit": 3351067, "checkpoints": 2}
+{"rows": 15000000, "seconds": 76.588, "rows_per_s": 13056.9, "wal_bytes_per_row": 1854.9, "wal_fpi": 263084, "idx_bytes": 607461376, "heap_bytes": 2014429184, "idx_blks_read": 790375, "idx_blks_hit": 3228587, "checkpoints": 3}
+### STOPPED by agent 21:14:45: host swapping (7% free, ~154k swapouts/10s); v4 r0 incomplete, no result written
+### RESTART 21:20:36 (apps closed, 76% free)
+### uuidv4 r0 21:20:36
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1024861, "inserts_per_s": 17080.0, "p50_ms": 1.608, "p99_ms": 6.286}
+{"rows": 1000000, "seconds": 5.379, "rows_per_s": 185900.8, "wal_bytes_per_row": 227.6, "wal_fpi": 44, "idx_bytes": 39698432, "heap_bytes": 134299648, "idx_blks_read": 102, "idx_blks_hit": 2733978, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.956, "rows_per_s": 167904.0, "wal_bytes_per_row": 243.8, "wal_fpi": 4, "idx_bytes": 79675392, "heap_bytes": 268591104, "idx_blks_read": 467, "idx_blks_hit": 2997343, "checkpoints": 0}
+{"rows": 3000000, "seconds": 6.797, "rows_per_s": 147130.9, "wal_bytes_per_row": 323.1, "wal_fpi": 10341, "idx_bytes": 127541248, "heap_bytes": 402890752, "idx_blks_read": 5549, "idx_blks_hit": 3174378, "checkpoints": 1}
+{"rows": 4000000, "seconds": 8.132, "rows_per_s": 122973.6, "wal_bytes_per_row": 240.6, "wal_fpi": 4, "idx_bytes": 159694848, "heap_bytes": 537182208, "idx_blks_read": 135897, "idx_blks_hit": 2860069, "checkpoints": 0}
+{"rows": 5000000, "seconds": 7.912, "rows_per_s": 126394.5, "wal_bytes_per_row": 367.6, "wal_fpi": 19959, "idx_bytes": 200228864, "heap_bytes": 671481856, "idx_blks_read": 286212, "idx_blks_hit": 2786843, "checkpoints": 1}
+{"rows": 6000000, "seconds": 8.925, "rows_per_s": 112042.1, "wal_bytes_per_row": 397.4, "wal_fpi": 29129, "idx_bytes": 253812736, "heap_bytes": 805773312, "idx_blks_read": 404456, "idx_blks_hit": 2421922, "checkpoints": 1}
+{"rows": 7000000, "seconds": 11.821, "rows_per_s": 84596.6, "wal_bytes_per_row": 441.8, "wal_fpi": 33243, "idx_bytes": 292429824, "heap_bytes": 940072960, "idx_blks_read": 568625, "idx_blks_hit": 2621552, "checkpoints": 1}
+{"rows": 8000000, "seconds": 13.524, "rows_per_s": 73940.2, "wal_bytes_per_row": 655.0, "wal_fpi": 73937, "idx_bytes": 320585728, "heap_bytes": 1074364416, "idx_blks_read": 575149, "idx_blks_hit": 2368613, "checkpoints": 2}
+{"rows": 9000000, "seconds": 14.241, "rows_per_s": 70221.8, "wal_bytes_per_row": 1325.8, "wal_fpi": 141961, "idx_bytes": 355999744, "heap_bytes": 1208655872, "idx_blks_read": 615562, "idx_blks_hit": 2371947, "checkpoints": 1}
+{"rows": 10000000, "seconds": 14.298, "rows_per_s": 69941.3, "wal_bytes_per_row": 520.8, "wal_fpi": 46156, "idx_bytes": 402325504, "heap_bytes": 1342955520, "idx_blks_read": 666569, "idx_blks_hit": 2383839, "checkpoints": 1}
+{"rows": 11000000, "seconds": 16.967, "rows_per_s": 58936.3, "wal_bytes_per_row": 847.6, "wal_fpi": 104163, "idx_bytes": 455671808, "heap_bytes": 1477246976, "idx_blks_read": 712044, "idx_blks_hit": 2710060, "checkpoints": 2}
+{"rows": 12000000, "seconds": 16.585, "rows_per_s": 60294.6, "wal_bytes_per_row": 886.7, "wal_fpi": 116391, "idx_bytes": 506281984, "heap_bytes": 1611546624, "idx_blks_read": 700973, "idx_blks_hit": 3114903, "checkpoints": 3}
+{"rows": 13000000, "seconds": 16.992, "rows_per_s": 58851.2, "wal_bytes_per_row": 1590.5, "wal_fpi": 202806, "idx_bytes": 548184064, "heap_bytes": 1745838080, "idx_blks_read": 781505, "idx_blks_hit": 3353164, "checkpoints": 1}
+{"rows": 14000000, "seconds": 15.691, "rows_per_s": 63730.5, "wal_bytes_per_row": 621.9, "wal_fpi": 70250, "idx_bytes": 582492160, "heap_bytes": 1880137728, "idx_blks_read": 741287, "idx_blks_hit": 3094811, "checkpoints": 2}
+{"rows": 15000000, "seconds": 16.968, "rows_per_s": 58936.1, "wal_bytes_per_row": 1820.8, "wal_fpi": 277846, "idx_bytes": 612859904, "heap_bytes": 2014429184, "idx_blks_read": 811318, "idx_blks_hit": 3304355, "checkpoints": 3}
+{"rows": 16000000, "seconds": 20.193, "rows_per_s": 49521.9, "wal_bytes_per_row": 2072.2, "wal_fpi": 288396, "idx_bytes": 641916928, "heap_bytes": 2148728832, "idx_blks_read": 826340, "idx_blks_hit": 3317005, "checkpoints": 3}
+{"rows": 17000000, "seconds": 17.758, "rows_per_s": 56313.3, "wal_bytes_per_row": 1539.5, "wal_fpi": 223210, "idx_bytes": 675790848, "heap_bytes": 2283020288, "idx_blks_read": 767356, "idx_blks_hit": 3048468, "checkpoints": 3}
+{"rows": 18000000, "seconds": 20.857, "rows_per_s": 47944.9, "wal_bytes_per_row": 2485.4, "wal_fpi": 377086, "idx_bytes": 714874880, "heap_bytes": 2417311744, "idx_blks_read": 846844, "idx_blks_hit": 3294953, "checkpoints": 6}
+{"rows": 19000000, "seconds": 18.193, "rows_per_s": 54967.2, "wal_bytes_per_row": 2960.8, "wal_fpi": 436250, "idx_bytes": 758611968, "heap_bytes": 2551611392, "idx_blks_read": 817985, "idx_blks_hit": 3136491, "checkpoints": 4}
+{"rows": 20000000, "seconds": 19.837, "rows_per_s": 50411.8, "wal_bytes_per_row": 2341.1, "wal_fpi": 357848, "idx_bytes": 806920192, "heap_bytes": 2685902848, "idx_blks_read": 813981, "idx_blks_hit": 3081477, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 751819, "inserts_per_s": 12528.9, "p50_ms": 1.646, "p99_ms": 26.174}
+s3 {"lookups": 100000, "seconds": 7.37, "lookups_per_s": 13559.3, "idx_blks_read": 91834, "idx_blks_hit": 308174}
+host swapouts delta 33766
+wrote uuidv4_r0
+### uuidv7 r0 21:27:28
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1185339, "inserts_per_s": 19754.7, "p50_ms": 1.484, "p99_ms": 3.585}
+{"rows": 1000000, "seconds": 3.765, "rows_per_s": 265617.7, "wal_bytes_per_row": 178.7, "wal_fpi": 49, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 867070, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.692, "rows_per_s": 270844.6, "wal_bytes_per_row": 251.9, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 1119166, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.656, "rows_per_s": 273530.9, "wal_bytes_per_row": 252.9, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 1123263, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.925, "rows_per_s": 254801.6, "wal_bytes_per_row": 236.5, "wal_fpi": 5, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1050629, "checkpoints": 0}
+{"rows": 5000000, "seconds": 5.195, "rows_per_s": 192509.8, "wal_bytes_per_row": 221.3, "wal_fpi": 7, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 983110, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.917, "rows_per_s": 255275.5, "wal_bytes_per_row": 237.2, "wal_fpi": 5, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 1053695, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.773, "rows_per_s": 265038.5, "wal_bytes_per_row": 181.0, "wal_fpi": 3, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 804087, "checkpoints": 1}
+{"rows": 8000000, "seconds": 3.782, "rows_per_s": 264404.2, "wal_bytes_per_row": 258.0, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1145767, "checkpoints": 0}
+{"rows": 9000000, "seconds": 3.692, "rows_per_s": 270878.3, "wal_bytes_per_row": 236.8, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1051654, "checkpoints": 0}
+{"rows": 10000000, "seconds": 3.782, "rows_per_s": 264389.9, "wal_bytes_per_row": 244.6, "wal_fpi": 9, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 1086434, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.277, "rows_per_s": 233790.2, "wal_bytes_per_row": 220.6, "wal_fpi": 4, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 980038, "checkpoints": 0}
+{"rows": 12000000, "seconds": 3.686, "rows_per_s": 271309.9, "wal_bytes_per_row": 243.2, "wal_fpi": 8, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 1080295, "checkpoints": 1}
+{"rows": 13000000, "seconds": 5.794, "rows_per_s": 172607.0, "wal_bytes_per_row": 192.6, "wal_fpi": 7, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 855234, "checkpoints": 1}
+{"rows": 14000000, "seconds": 3.944, "rows_per_s": 253542.5, "wal_bytes_per_row": 233.8, "wal_fpi": 4, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 1038353, "checkpoints": 0}
+{"rows": 15000000, "seconds": 3.896, "rows_per_s": 256656.2, "wal_bytes_per_row": 237.9, "wal_fpi": 8, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 1056768, "checkpoints": 1}
+{"rows": 16000000, "seconds": 5.634, "rows_per_s": 177490.8, "wal_bytes_per_row": 211.0, "wal_fpi": 4, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 939212, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.175, "rows_per_s": 239500.4, "wal_bytes_per_row": 271.3, "wal_fpi": 9, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 1214126, "checkpoints": 0}
+{"rows": 18000000, "seconds": 3.899, "rows_per_s": 256489.8, "wal_bytes_per_row": 177.8, "wal_fpi": 7, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 795678, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.147, "rows_per_s": 241129.9, "wal_bytes_per_row": 285.6, "wal_fpi": 5, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 1278032, "checkpoints": 0}
+{"rows": 20000000, "seconds": 3.841, "rows_per_s": 260315.1, "wal_bytes_per_row": 178.3, "wal_fpi": 7, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 797734, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1132265, "inserts_per_s": 18869.9, "p50_ms": 1.499, "p99_ms": 4.89}
+s3 {"lookups": 100000, "seconds": 4.77, "lookups_per_s": 20975.3, "idx_blks_read": 22515, "idx_blks_hit": 377493}
+host swapouts delta 23075
+wrote uuidv7_r0
+### bigint r0 21:31:01
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1161807, "inserts_per_s": 19362.1, "p50_ms": 1.504, "p99_ms": 3.718}
+{"rows": 1000000, "seconds": 3.188, "rows_per_s": 313685.7, "wal_bytes_per_row": 197.6, "wal_fpi": 49, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1074901, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.338, "rows_per_s": 299622.5, "wal_bytes_per_row": 202.5, "wal_fpi": 3, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 952369, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.302, "rows_per_s": 302840.2, "wal_bytes_per_row": 187.4, "wal_fpi": 8, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 881222, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.275, "rows_per_s": 305317.2, "wal_bytes_per_row": 265.8, "wal_fpi": 4, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 1250178, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.594, "rows_per_s": 278214.6, "wal_bytes_per_row": 176.2, "wal_fpi": 4, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 828364, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.399, "rows_per_s": 294223.8, "wal_bytes_per_row": 258.7, "wal_fpi": 8, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1216637, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.196, "rows_per_s": 312915.9, "wal_bytes_per_row": 202.7, "wal_fpi": 4, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 953387, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.374, "rows_per_s": 296403.5, "wal_bytes_per_row": 188.5, "wal_fpi": 7, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 886301, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.333, "rows_per_s": 299995.4, "wal_bytes_per_row": 264.6, "wal_fpi": 5, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1244075, "checkpoints": 0}
+{"rows": 10000000, "seconds": 3.329, "rows_per_s": 300383.1, "wal_bytes_per_row": 194.1, "wal_fpi": 3, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 912733, "checkpoints": 1}
+{"rows": 11000000, "seconds": 3.085, "rows_per_s": 324147.6, "wal_bytes_per_row": 210.1, "wal_fpi": 8, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 987945, "checkpoints": 0}
+{"rows": 12000000, "seconds": 3.76, "rows_per_s": 265935.8, "wal_bytes_per_row": 234.5, "wal_fpi": 4, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1102795, "checkpoints": 0}
+{"rows": 13000000, "seconds": 3.44, "rows_per_s": 290696.1, "wal_bytes_per_row": 187.6, "wal_fpi": 7, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 882240, "checkpoints": 1}
+{"rows": 14000000, "seconds": 5.318, "rows_per_s": 188039.6, "wal_bytes_per_row": 211.8, "wal_fpi": 4, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 996071, "checkpoints": 1}
+{"rows": 15000000, "seconds": 3.398, "rows_per_s": 294264.8, "wal_bytes_per_row": 257.2, "wal_fpi": 8, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 1209524, "checkpoints": 0}
+{"rows": 16000000, "seconds": 3.347, "rows_per_s": 298799.0, "wal_bytes_per_row": 192.0, "wal_fpi": 8, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 902564, "checkpoints": 1}
+{"rows": 17000000, "seconds": 3.854, "rows_per_s": 259457.1, "wal_bytes_per_row": 228.5, "wal_fpi": 4, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1074338, "checkpoints": 0}
+{"rows": 18000000, "seconds": 3.523, "rows_per_s": 283855.1, "wal_bytes_per_row": 192.2, "wal_fpi": 7, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 903583, "checkpoints": 1}
+{"rows": 19000000, "seconds": 3.676, "rows_per_s": 272055.2, "wal_bytes_per_row": 240.6, "wal_fpi": 4, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1131257, "checkpoints": 0}
+{"rows": 20000000, "seconds": 3.443, "rows_per_s": 290452.8, "wal_bytes_per_row": 190.7, "wal_fpi": 7, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 896468, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1122047, "inserts_per_s": 18699.7, "p50_ms": 1.518, "p99_ms": 4.717}
+s3 {"lookups": 100000, "seconds": 5.5, "lookups_per_s": 18177.6, "idx_blks_read": 9600, "idx_blks_hit": 290408}
+host swapouts delta 0
+wrote bigint_r0
+### snowflake r0 21:34:23
+s2a {"clients": 32, "seconds": 60.0, "inserts": 927290, "inserts_per_s": 15453.7, "p50_ms": 1.686, "p99_ms": 8.346}
+{"rows": 1000000, "seconds": 4.3, "rows_per_s": 232564.8, "wal_bytes_per_row": 197.8, "wal_fpi": 50, "idx_bytes": 22970368, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1085834, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.165, "rows_per_s": 240116.4, "wal_bytes_per_row": 208.2, "wal_fpi": 4, "idx_bytes": 45932544, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 996191, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.761, "rows_per_s": 210034.0, "wal_bytes_per_row": 235.2, "wal_fpi": 8, "idx_bytes": 68820992, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1123342, "checkpoints": 1}
+{"rows": 4000000, "seconds": 5.059, "rows_per_s": 197683.5, "wal_bytes_per_row": 208.6, "wal_fpi": 3, "idx_bytes": 91832320, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 997944, "checkpoints": 0}
+{"rows": 5000000, "seconds": 5.715, "rows_per_s": 174972.1, "wal_bytes_per_row": 232.4, "wal_fpi": 6, "idx_bytes": 114802688, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1108208, "checkpoints": 1}
+{"rows": 6000000, "seconds": 5.022, "rows_per_s": 199105.6, "wal_bytes_per_row": 216.4, "wal_fpi": 5, "idx_bytes": 137715712, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1035723, "checkpoints": 0}
+{"rows": 7000000, "seconds": 5.03, "rows_per_s": 198794.4, "wal_bytes_per_row": 215.5, "wal_fpi": 4, "idx_bytes": 160645120, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1028628, "checkpoints": 0}
+{"rows": 8000000, "seconds": 4.327, "rows_per_s": 231083.2, "wal_bytes_per_row": 205.4, "wal_fpi": 8, "idx_bytes": 183640064, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 984199, "checkpoints": 1}
+{"rows": 9000000, "seconds": 5.024, "rows_per_s": 199037.3, "wal_bytes_per_row": 217.1, "wal_fpi": 3, "idx_bytes": 206594048, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1038510, "checkpoints": 0}
+{"rows": 10000000, "seconds": 5.481, "rows_per_s": 182435.9, "wal_bytes_per_row": 219.9, "wal_fpi": 8, "idx_bytes": 229548032, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1049226, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.703, "rows_per_s": 212609.5, "wal_bytes_per_row": 205.8, "wal_fpi": 7, "idx_bytes": 252493824, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 983065, "checkpoints": 1}
+{"rows": 12000000, "seconds": 4.859, "rows_per_s": 205823.3, "wal_bytes_per_row": 224.8, "wal_fpi": 4, "idx_bytes": 275398656, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1073692, "checkpoints": 0}
+{"rows": 13000000, "seconds": 4.815, "rows_per_s": 207663.8, "wal_bytes_per_row": 181.8, "wal_fpi": 7, "idx_bytes": 298328064, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 867776, "checkpoints": 1}
+{"rows": 14000000, "seconds": 5.265, "rows_per_s": 189930.8, "wal_bytes_per_row": 250.0, "wal_fpi": 8, "idx_bytes": 321298432, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1194964, "checkpoints": 1}
+{"rows": 15000000, "seconds": 6.217, "rows_per_s": 160861.5, "wal_bytes_per_row": 214.0, "wal_fpi": 4, "idx_bytes": 344195072, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 1022035, "checkpoints": 0}
+{"rows": 16000000, "seconds": 4.633, "rows_per_s": 215851.5, "wal_bytes_per_row": 188.7, "wal_fpi": 7, "idx_bytes": 367165440, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 904790, "checkpoints": 1}
+{"rows": 17000000, "seconds": 5.678, "rows_per_s": 176115.4, "wal_bytes_per_row": 1400.2, "wal_fpi": 138866, "idx_bytes": 390086656, "heap_bytes": 2142527488, "idx_blks_read": 2, "idx_blks_hit": 1139337, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.088, "rows_per_s": 244626.1, "wal_bytes_per_row": 207.6, "wal_fpi": 8, "idx_bytes": 413114368, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 993574, "checkpoints": 1}
+{"rows": 19000000, "seconds": 5.12, "rows_per_s": 195311.1, "wal_bytes_per_row": 216.6, "wal_fpi": 4, "idx_bytes": 436068352, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1038026, "checkpoints": 0}
+{"rows": 20000000, "seconds": 5.099, "rows_per_s": 196135.0, "wal_bytes_per_row": 220.3, "wal_fpi": 8, "idx_bytes": 459022336, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1054364, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 938133, "inserts_per_s": 15634.3, "p50_ms": 1.646, "p99_ms": 8.798}
+s3 {"lookups": 100000, "seconds": 6.93, "lookups_per_s": 14431.8, "idx_blks_read": 9380, "idx_blks_hit": 290628}
+host swapouts delta 0
+wrote snowflake_r0
+### uuidv7 r1 21:38:17
+s2a {"clients": 32, "seconds": 60.0, "inserts": 896931, "inserts_per_s": 14948.1, "p50_ms": 1.779, "p99_ms": 7.065}
+{"rows": 1000000, "seconds": 4.004, "rows_per_s": 249737.8, "wal_bytes_per_row": 227.3, "wal_fpi": 50, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 1082922, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.953, "rows_per_s": 252941.8, "wal_bytes_per_row": 172.5, "wal_fpi": 3, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 766234, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.475, "rows_per_s": 223459.0, "wal_bytes_per_row": 281.7, "wal_fpi": 9, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 1251139, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.668, "rows_per_s": 214209.5, "wal_bytes_per_row": 191.6, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 851137, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.629, "rows_per_s": 216026.5, "wal_bytes_per_row": 255.4, "wal_fpi": 8, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 1134515, "checkpoints": 1}
+{"rows": 6000000, "seconds": 4.237, "rows_per_s": 236005.4, "wal_bytes_per_row": 218.8, "wal_fpi": 4, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 971858, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.402, "rows_per_s": 227178.5, "wal_bytes_per_row": 215.6, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 957540, "checkpoints": 1}
+{"rows": 8000000, "seconds": 4.554, "rows_per_s": 219585.1, "wal_bytes_per_row": 256.3, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1138604, "checkpoints": 0}
+{"rows": 9000000, "seconds": 4.024, "rows_per_s": 248531.7, "wal_bytes_per_row": 225.0, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 999477, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.459, "rows_per_s": 224240.8, "wal_bytes_per_row": 205.9, "wal_fpi": 8, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 914571, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.8, "rows_per_s": 208339.0, "wal_bytes_per_row": 241.6, "wal_fpi": 8, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 1073135, "checkpoints": 1}
+{"rows": 12000000, "seconds": 4.517, "rows_per_s": 221374.1, "wal_bytes_per_row": 257.5, "wal_fpi": 5, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 1143719, "checkpoints": 0}
+{"rows": 13000000, "seconds": 4.261, "rows_per_s": 234701.6, "wal_bytes_per_row": 216.7, "wal_fpi": 7, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 962654, "checkpoints": 1}
+{"rows": 14000000, "seconds": 6.122, "rows_per_s": 163336.5, "wal_bytes_per_row": 226.4, "wal_fpi": 8, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 1005614, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.541, "rows_per_s": 220211.7, "wal_bytes_per_row": 258.6, "wal_fpi": 5, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 1148839, "checkpoints": 0}
+{"rows": 16000000, "seconds": 4.477, "rows_per_s": 223372.3, "wal_bytes_per_row": 209.6, "wal_fpi": 8, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 933819, "checkpoints": 1}
+{"rows": 17000000, "seconds": 5.201, "rows_per_s": 192277.7, "wal_bytes_per_row": 221.8, "wal_fpi": 7, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 992538, "checkpoints": 1}
+{"rows": 18000000, "seconds": 6.09, "rows_per_s": 164194.9, "wal_bytes_per_row": 244.1, "wal_fpi": 5, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 1092508, "checkpoints": 0}
+{"rows": 19000000, "seconds": 4.231, "rows_per_s": 236355.1, "wal_bytes_per_row": 220.0, "wal_fpi": 8, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 984289, "checkpoints": 1}
+{"rows": 20000000, "seconds": 5.456, "rows_per_s": 183272.4, "wal_bytes_per_row": 1580.2, "wal_fpi": 162542, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 1, "idx_blks_hit": 997691, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.03, "inserts": 942458, "inserts_per_s": 15700.9, "p50_ms": 1.685, "p99_ms": 7.547}
+s3 {"lookups": 100000, "seconds": 5.28, "lookups_per_s": 18957.2, "idx_blks_read": 22466, "idx_blks_hit": 377542}
+host swapouts delta 0
+wrote uuidv7_r1
+### bigint r1 21:42:02
+s2a {"clients": 32, "seconds": 60.01, "inserts": 1083499, "inserts_per_s": 18056.2, "p50_ms": 1.543, "p99_ms": 5.037}
+{"rows": 1000000, "seconds": 3.586, "rows_per_s": 278875.8, "wal_bytes_per_row": 179.6, "wal_fpi": 47, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 990538, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.46, "rows_per_s": 289042.5, "wal_bytes_per_row": 246.4, "wal_fpi": 4, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1158701, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.606, "rows_per_s": 217102.3, "wal_bytes_per_row": 185.2, "wal_fpi": 7, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 871054, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.738, "rows_per_s": 267506.9, "wal_bytes_per_row": 237.3, "wal_fpi": 4, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 1116011, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.122, "rows_per_s": 242582.2, "wal_bytes_per_row": 209.0, "wal_fpi": 4, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 982867, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.773, "rows_per_s": 265057.2, "wal_bytes_per_row": 229.8, "wal_fpi": 8, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1080434, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.106, "rows_per_s": 243544.6, "wal_bytes_per_row": 211.4, "wal_fpi": 4, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 994042, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.991, "rows_per_s": 250541.0, "wal_bytes_per_row": 214.9, "wal_fpi": 7, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1010305, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.532, "rows_per_s": 220635.6, "wal_bytes_per_row": 212.5, "wal_fpi": 4, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 999125, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.263, "rows_per_s": 234602.0, "wal_bytes_per_row": 184.8, "wal_fpi": 5, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 869025, "checkpoints": 1}
+{"rows": 11000000, "seconds": 5.949, "rows_per_s": 168097.7, "wal_bytes_per_row": 222.0, "wal_fpi": 8, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1043846, "checkpoints": 0}
+{"rows": 12000000, "seconds": 3.907, "rows_per_s": 255952.4, "wal_bytes_per_row": 220.7, "wal_fpi": 8, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1037743, "checkpoints": 1}
+{"rows": 13000000, "seconds": 5.075, "rows_per_s": 197034.5, "wal_bytes_per_row": 231.1, "wal_fpi": 4, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1086537, "checkpoints": 0}
+{"rows": 14000000, "seconds": 4.553, "rows_per_s": 219631.9, "wal_bytes_per_row": 240.6, "wal_fpi": 8, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1131256, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.079, "rows_per_s": 245163.8, "wal_bytes_per_row": 211.0, "wal_fpi": 8, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 992012, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.634, "rows_per_s": 215794.5, "wal_bytes_per_row": 195.8, "wal_fpi": 4, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 920858, "checkpoints": 0}
+{"rows": 17000000, "seconds": 4.421, "rows_per_s": 226218.0, "wal_bytes_per_row": 236.0, "wal_fpi": 8, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1109915, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.834, "rows_per_s": 206855.8, "wal_bytes_per_row": 169.5, "wal_fpi": 3, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 796859, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.501, "rows_per_s": 222154.5, "wal_bytes_per_row": 248.4, "wal_fpi": 8, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1167845, "checkpoints": 0}
+{"rows": 20000000, "seconds": 6.058, "rows_per_s": 165067.4, "wal_bytes_per_row": 227.2, "wal_fpi": 8, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1068242, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 920797, "inserts_per_s": 15345.7, "p50_ms": 1.704, "p99_ms": 7.768}
+s3 {"lookups": 100000, "seconds": 5.03, "lookups_per_s": 19875.6, "idx_blks_read": 9075, "idx_blks_hit": 290933}
+s4 {"records": 406812, "record_bytes": 43220133, "fpi_bytes": 109444, "total_bytes": 43329577, "records_with_fpi": 24, "rows": 200000, "fpi_share": 0.0025, "wal_bytes_per_row": 216.6}
+host swapouts delta 40425
+wrote bigint_r1
+### snowflake r1 21:45:43
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1075054, "inserts_per_s": 17916.3, "p50_ms": 1.57, "p99_ms": 5.572}
+{"rows": 1000000, "seconds": 3.994, "rows_per_s": 250364.8, "wal_bytes_per_row": 213.9, "wal_fpi": 51, "idx_bytes": 23011328, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1163612, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.931, "rows_per_s": 254380.1, "wal_bytes_per_row": 167.5, "wal_fpi": 3, "idx_bytes": 46006272, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 800629, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.478, "rows_per_s": 223297.2, "wal_bytes_per_row": 244.6, "wal_fpi": 7, "idx_bytes": 69001216, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1169882, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.327, "rows_per_s": 231127.3, "wal_bytes_per_row": 203.9, "wal_fpi": 4, "idx_bytes": 91963392, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 975947, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.558, "rows_per_s": 219374.9, "wal_bytes_per_row": 238.3, "wal_fpi": 4, "idx_bytes": 114966528, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1141411, "checkpoints": 1}
+{"rows": 6000000, "seconds": 4.425, "rows_per_s": 225996.4, "wal_bytes_per_row": 194.8, "wal_fpi": 8, "idx_bytes": 137945088, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 931259, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.392, "rows_per_s": 227691.7, "wal_bytes_per_row": 247.0, "wal_fpi": 4, "idx_bytes": 160964608, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1182988, "checkpoints": 0}
+{"rows": 8000000, "seconds": 4.404, "rows_per_s": 227089.2, "wal_bytes_per_row": 195.0, "wal_fpi": 7, "idx_bytes": 183943168, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 934920, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.543, "rows_per_s": 220101.2, "wal_bytes_per_row": 242.3, "wal_fpi": 7, "idx_bytes": 206995456, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1162488, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.585, "rows_per_s": 218118.7, "wal_bytes_per_row": 189.0, "wal_fpi": 7, "idx_bytes": 230006784, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 904016, "checkpoints": 1}
+{"rows": 11000000, "seconds": 5.985, "rows_per_s": 167087.9, "wal_bytes_per_row": 227.9, "wal_fpi": 4, "idx_bytes": 253018112, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1089299, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.449, "rows_per_s": 224784.1, "wal_bytes_per_row": 203.0, "wal_fpi": 7, "idx_bytes": 275988480, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 974286, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.883, "rows_per_s": 204801.9, "wal_bytes_per_row": 213.4, "wal_fpi": 8, "idx_bytes": 298950656, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1020170, "checkpoints": 1}
+{"rows": 14000000, "seconds": 6.399, "rows_per_s": 156265.5, "wal_bytes_per_row": 247.4, "wal_fpi": 4, "idx_bytes": 321953792, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1183552, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.749, "rows_per_s": 210592.5, "wal_bytes_per_row": 191.6, "wal_fpi": 8, "idx_bytes": 344940544, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 915897, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.505, "rows_per_s": 221968.6, "wal_bytes_per_row": 230.1, "wal_fpi": 7, "idx_bytes": 367894528, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1101951, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.561, "rows_per_s": 219241.9, "wal_bytes_per_row": 196.7, "wal_fpi": 4, "idx_bytes": 390905856, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 942351, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.326, "rows_per_s": 231139.4, "wal_bytes_per_row": 200.9, "wal_fpi": 10, "idx_bytes": 413900800, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 961003, "checkpoints": 1}
+{"rows": 19000000, "seconds": 5.453, "rows_per_s": 183397.0, "wal_bytes_per_row": 261.9, "wal_fpi": 4, "idx_bytes": 436854784, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1252263, "checkpoints": 0}
+{"rows": 20000000, "seconds": 3.958, "rows_per_s": 252670.1, "wal_bytes_per_row": 1486.6, "wal_fpi": 152623, "idx_bytes": 459841536, "heap_bytes": 2520621056, "idx_blks_read": 2, "idx_blks_hit": 1006854, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 938623, "inserts_per_s": 15642.9, "p50_ms": 1.651, "p99_ms": 8.878}
+s3 {"lookups": 100000, "seconds": 5.06, "lookups_per_s": 19745.7, "idx_blks_read": 9388, "idx_blks_hit": 290620}
+s4 {"records": 406824, "record_bytes": 43284792, "fpi_bytes": 16384, "total_bytes": 43301176, "records_with_fpi": 2, "rows": 200000, "fpi_share": 0.0004, "wal_bytes_per_row": 216.5}
+host swapouts delta 0
+wrote snowflake_r1
+### uuidv4 r1 21:49:29
+s2a {"clients": 32, "seconds": 60.01, "inserts": 997681, "inserts_per_s": 16625.9, "p50_ms": 1.653, "p99_ms": 6.372}
+{"rows": 1000000, "seconds": 5.687, "rows_per_s": 175845.3, "wal_bytes_per_row": 227.3, "wal_fpi": 53, "idx_bytes": 39305216, "heap_bytes": 134299648, "idx_blks_read": 118, "idx_blks_hit": 2727757, "checkpoints": 0}
+{"rows": 2000000, "seconds": 6.368, "rows_per_s": 157034.4, "wal_bytes_per_row": 259.1, "wal_fpi": 5, "idx_bytes": 79085568, "heap_bytes": 268591104, "idx_blks_read": 465, "idx_blks_hit": 3192601, "checkpoints": 0}
+{"rows": 3000000, "seconds": 5.739, "rows_per_s": 174244.1, "wal_bytes_per_row": 279.2, "wal_fpi": 10285, "idx_bytes": 128819200, "heap_bytes": 402890752, "idx_blks_read": 2907, "idx_blks_hit": 2629586, "checkpoints": 1}
+{"rows": 4000000, "seconds": 7.787, "rows_per_s": 128422.4, "wal_bytes_per_row": 261.1, "wal_fpi": 4, "idx_bytes": 158842880, "heap_bytes": 537182208, "idx_blks_read": 130252, "idx_blks_hit": 3118521, "checkpoints": 0}
+{"rows": 5000000, "seconds": 8.389, "rows_per_s": 119201.0, "wal_bytes_per_row": 349.0, "wal_fpi": 19880, "idx_bytes": 201572352, "heap_bytes": 671481856, "idx_blks_read": 251423, "idx_blks_hit": 2589926, "checkpoints": 1}
+{"rows": 6000000, "seconds": 11.461, "rows_per_s": 87250.8, "wal_bytes_per_row": 432.0, "wal_fpi": 28904, "idx_bytes": 255205376, "heap_bytes": 805773312, "idx_blks_read": 464918, "idx_blks_hit": 2798267, "checkpoints": 1}
+{"rows": 7000000, "seconds": 16.835, "rows_per_s": 59401.5, "wal_bytes_per_row": 612.1, "wal_fpi": 67003, "idx_bytes": 291348480, "heap_bytes": 940072960, "idx_blks_read": 535148, "idx_blks_hit": 2464843, "checkpoints": 2}
+{"rows": 8000000, "seconds": 14.1, "rows_per_s": 70921.1, "wal_bytes_per_row": 1252.9, "wal_fpi": 134158, "idx_bytes": 318586880, "heap_bytes": 1074364416, "idx_blks_read": 557462, "idx_blks_hit": 2331970, "checkpoints": 1}
+{"rows": 9000000, "seconds": 16.512, "rows_per_s": 60560.2, "wal_bytes_per_row": 491.5, "wal_fpi": 40859, "idx_bytes": 353992704, "heap_bytes": 1208655872, "idx_blks_read": 633544, "idx_blks_hit": 2468160, "checkpoints": 1}
+{"rows": 10000000, "seconds": 15.811, "rows_per_s": 63248.0, "wal_bytes_per_row": 623.7, "wal_fpi": 63255, "idx_bytes": 404267008, "heap_bytes": 1342955520, "idx_blks_read": 666205, "idx_blks_hit": 2370129, "checkpoints": 2}
+{"rows": 11000000, "seconds": 21.627, "rows_per_s": 46238.7, "wal_bytes_per_row": 1563.1, "wal_fpi": 200455, "idx_bytes": 458407936, "heap_bytes": 1477246976, "idx_blks_read": 697186, "idx_blks_hit": 2737494, "checkpoints": 2}
+{"rows": 12000000, "seconds": 17.951, "rows_per_s": 55708.6, "wal_bytes_per_row": 611.8, "wal_fpi": 63934, "idx_bytes": 507617280, "heap_bytes": 1611546624, "idx_blks_read": 766694, "idx_blks_hit": 3421898, "checkpoints": 1}
+{"rows": 13000000, "seconds": 20.702, "rows_per_s": 48304.6, "wal_bytes_per_row": 887.2, "wal_fpi": 116553, "idx_bytes": 548585472, "heap_bytes": 1745838080, "idx_blks_read": 746607, "idx_blks_hit": 3191221, "checkpoints": 2}
+{"rows": 14000000, "seconds": 17.167, "rows_per_s": 58250.6, "wal_bytes_per_row": 1909.4, "wal_fpi": 270990, "idx_bytes": 581263360, "heap_bytes": 1880137728, "idx_blks_read": 791444, "idx_blks_hit": 3284714, "checkpoints": 3}
+{"rows": 15000000, "seconds": 20.751, "rows_per_s": 48189.5, "wal_bytes_per_row": 867.7, "wal_fpi": 112376, "idx_bytes": 610164736, "heap_bytes": 2014429184, "idx_blks_read": 744321, "idx_blks_hit": 3050387, "checkpoints": 2}
+{"rows": 16000000, "seconds": 20.689, "rows_per_s": 48334.4, "wal_bytes_per_row": 1495.3, "wal_fpi": 215728, "idx_bytes": 639606784, "heap_bytes": 2148728832, "idx_blks_read": 807330, "idx_blks_hit": 3247911, "checkpoints": 3}
+{"rows": 17000000, "seconds": 22.473, "rows_per_s": 44497.3, "wal_bytes_per_row": 2606.2, "wal_fpi": 379019, "idx_bytes": 673390592, "heap_bytes": 2283020288, "idx_blks_read": 834639, "idx_blks_hit": 3301855, "checkpoints": 4}
+{"rows": 18000000, "seconds": 20.158, "rows_per_s": 49608.5, "wal_bytes_per_row": 1713.8, "wal_fpi": 248456, "idx_bytes": 712663040, "heap_bytes": 2417311744, "idx_blks_read": 821958, "idx_blks_hit": 3211661, "checkpoints": 3}
+{"rows": 19000000, "seconds": 28.163, "rows_per_s": 35508.2, "wal_bytes_per_row": 2790.9, "wal_fpi": 427876, "idx_bytes": 758915072, "heap_bytes": 2551611392, "idx_blks_read": 820812, "idx_blks_hit": 3146352, "checkpoints": 6}
+{"rows": 20000000, "seconds": 24.473, "rows_per_s": 40861.5, "wal_bytes_per_row": 2937.9, "wal_fpi": 438720, "idx_bytes": 809623552, "heap_bytes": 2685902848, "idx_blks_read": 821564, "idx_blks_hit": 3102534, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.02, "inserts": 601940, "inserts_per_s": 10029.4, "p50_ms": 1.946, "p99_ms": 29.539}
+s3 {"lookups": 100000, "seconds": 5.33, "lookups_per_s": 18768.3, "idx_blks_read": 91545, "idx_blks_hit": 308463}
+s4 {"records": 401473, "record_bytes": 48157946, "fpi_bytes": 573272396, "total_bytes": 621430342, "records_with_fpi": 98351, "rows": 200000, "fpi_share": 0.9225, "wal_bytes_per_row": 3107.2}
+host swapouts delta 0
+wrote uuidv4_r1
+### bigint r2 21:57:09
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1086336, "inserts_per_s": 18104.4, "p50_ms": 1.565, "p99_ms": 5.556}
+{"rows": 1000000, "seconds": 3.421, "rows_per_s": 292328.5, "wal_bytes_per_row": 183.6, "wal_fpi": 56, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1008832, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.191, "rows_per_s": 238620.3, "wal_bytes_per_row": 223.9, "wal_fpi": 4, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1052996, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.767, "rows_per_s": 265442.3, "wal_bytes_per_row": 215.9, "wal_fpi": 7, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1015384, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.379, "rows_per_s": 295924.2, "wal_bytes_per_row": 189.6, "wal_fpi": 4, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 891390, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.725, "rows_per_s": 268489.3, "wal_bytes_per_row": 239.3, "wal_fpi": 4, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1125155, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.293, "rows_per_s": 303695.7, "wal_bytes_per_row": 192.6, "wal_fpi": 7, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 905618, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.768, "rows_per_s": 265382.5, "wal_bytes_per_row": 234.1, "wal_fpi": 4, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1100765, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.488, "rows_per_s": 286704.7, "wal_bytes_per_row": 249.2, "wal_fpi": 9, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1171911, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.49, "rows_per_s": 286517.5, "wal_bytes_per_row": 183.3, "wal_fpi": 3, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 861910, "checkpoints": 0}
+{"rows": 10000000, "seconds": 5.066, "rows_per_s": 197402.4, "wal_bytes_per_row": 225.2, "wal_fpi": 4, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1059092, "checkpoints": 1}
+{"rows": 11000000, "seconds": 3.804, "rows_per_s": 262876.9, "wal_bytes_per_row": 235.8, "wal_fpi": 9, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1108896, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.072, "rows_per_s": 245596.8, "wal_bytes_per_row": 206.2, "wal_fpi": 8, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 969645, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.247, "rows_per_s": 235470.8, "wal_bytes_per_row": 208.6, "wal_fpi": 3, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 980832, "checkpoints": 0}
+{"rows": 14000000, "seconds": 3.74, "rows_per_s": 267390.2, "wal_bytes_per_row": 223.9, "wal_fpi": 8, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1052990, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.475, "rows_per_s": 223464.0, "wal_bytes_per_row": 196.0, "wal_fpi": 4, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 921882, "checkpoints": 0}
+{"rows": 16000000, "seconds": 4.027, "rows_per_s": 248314.8, "wal_bytes_per_row": 224.2, "wal_fpi": 10, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1054008, "checkpoints": 1}
+{"rows": 17000000, "seconds": 3.88, "rows_per_s": 257729.5, "wal_bytes_per_row": 210.3, "wal_fpi": 7, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 988958, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.018, "rows_per_s": 248883.1, "wal_bytes_per_row": 217.7, "wal_fpi": 4, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 1023521, "checkpoints": 0}
+{"rows": 19000000, "seconds": 3.773, "rows_per_s": 265064.8, "wal_bytes_per_row": 235.4, "wal_fpi": 8, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1106861, "checkpoints": 1}
+{"rows": 20000000, "seconds": 4.48, "rows_per_s": 223235.4, "wal_bytes_per_row": 196.3, "wal_fpi": 4, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 922894, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 973696, "inserts_per_s": 16225.7, "p50_ms": 1.649, "p99_ms": 7.504}
+s3 {"lookups": 100000, "seconds": 5.05, "lookups_per_s": 19809.5, "idx_blks_read": 8974, "idx_blks_hit": 291034}
+s4 {"records": 406812, "record_bytes": 43221564, "fpi_bytes": 24576, "total_bytes": 43246140, "records_with_fpi": 3, "rows": 200000, "fpi_share": 0.0006, "wal_bytes_per_row": 216.2}
+host swapouts delta 0
+wrote bigint_r2
+### snowflake r2 22:00:41
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1049955, "inserts_per_s": 17498.3, "p50_ms": 1.601, "p99_ms": 5.577}
+{"rows": 1000000, "seconds": 4.029, "rows_per_s": 248203.9, "wal_bytes_per_row": 212.0, "wal_fpi": 49, "idx_bytes": 23126016, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1159556, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.883, "rows_per_s": 257523.3, "wal_bytes_per_row": 167.1, "wal_fpi": 3, "idx_bytes": 46129152, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 803350, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.424, "rows_per_s": 226026.6, "wal_bytes_per_row": 258.2, "wal_fpi": 8, "idx_bytes": 69173248, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1235214, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.323, "rows_per_s": 231321.4, "wal_bytes_per_row": 200.9, "wal_fpi": 3, "idx_bytes": 92250112, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 965118, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.276, "rows_per_s": 233853.3, "wal_bytes_per_row": 199.8, "wal_fpi": 4, "idx_bytes": 115236864, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 956185, "checkpoints": 1}
+{"rows": 6000000, "seconds": 11.994, "rows_per_s": 83373.2, "wal_bytes_per_row": 239.6, "wal_fpi": 8, "idx_bytes": 138190848, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1144116, "checkpoints": 0}
+{"rows": 7000000, "seconds": 6.85, "rows_per_s": 145991.4, "wal_bytes_per_row": 210.9, "wal_fpi": 3, "idx_bytes": 161030144, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1003225, "checkpoints": 0}
+{"rows": 8000000, "seconds": 7.374, "rows_per_s": 135613.3, "wal_bytes_per_row": 228.1, "wal_fpi": 8, "idx_bytes": 184049664, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1089564, "checkpoints": 2}
+{"rows": 9000000, "seconds": 4.514, "rows_per_s": 221533.8, "wal_bytes_per_row": 227.5, "wal_fpi": 8, "idx_bytes": 207003648, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1087636, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.492, "rows_per_s": 222606.0, "wal_bytes_per_row": 189.4, "wal_fpi": 9, "idx_bytes": 229998592, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 907709, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.95, "rows_per_s": 202002.8, "wal_bytes_per_row": 227.9, "wal_fpi": 4, "idx_bytes": 252895232, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1087966, "checkpoints": 0}
+{"rows": 12000000, "seconds": 5.834, "rows_per_s": 171423.6, "wal_bytes_per_row": 223.3, "wal_fpi": 8, "idx_bytes": 275849216, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1065244, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.637, "rows_per_s": 215651.2, "wal_bytes_per_row": 182.9, "wal_fpi": 7, "idx_bytes": 298835968, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 875238, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.511, "rows_per_s": 221676.7, "wal_bytes_per_row": 246.7, "wal_fpi": 4, "idx_bytes": 321765376, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1179731, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.218, "rows_per_s": 237094.7, "wal_bytes_per_row": 1193.0, "wal_fpi": 119840, "idx_bytes": 344678400, "heap_bytes": 1890467840, "idx_blks_read": 1, "idx_blks_hit": 915815, "checkpoints": 1}
+{"rows": 16000000, "seconds": 6.147, "rows_per_s": 162687.3, "wal_bytes_per_row": 226.4, "wal_fpi": 4, "idx_bytes": 367730688, "heap_bytes": 2016493568, "idx_blks_read": 1, "idx_blks_hit": 1084826, "checkpoints": 0}
+{"rows": 17000000, "seconds": 6.633, "rows_per_s": 150763.0, "wal_bytes_per_row": 242.2, "wal_fpi": 9, "idx_bytes": 390635520, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1154397, "checkpoints": 1}
+{"rows": 18000000, "seconds": 5.88, "rows_per_s": 170059.7, "wal_bytes_per_row": 207.9, "wal_fpi": 3, "idx_bytes": 413556736, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 992770, "checkpoints": 0}
+{"rows": 19000000, "seconds": 6.165, "rows_per_s": 162209.9, "wal_bytes_per_row": 215.8, "wal_fpi": 8, "idx_bytes": 436494336, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1029028, "checkpoints": 1}
+{"rows": 20000000, "seconds": 6.398, "rows_per_s": 156287.9, "wal_bytes_per_row": 199.5, "wal_fpi": 8, "idx_bytes": 459350016, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 950640, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.05, "inserts": 841835, "inserts_per_s": 14019.6, "p50_ms": 1.705, "p99_ms": 12.865}
+s3 {"lookups": 100000, "seconds": 6.86, "lookups_per_s": 14587.3, "idx_blks_read": 9184, "idx_blks_hit": 290824}
+s4 {"records": 406824, "record_bytes": 43268714, "fpi_bytes": 56016, "total_bytes": 43324730, "records_with_fpi": 9, "rows": 200000, "fpi_share": 0.0013, "wal_bytes_per_row": 216.6}
+host swapouts delta 69140
+wrote snowflake_r2
+### uuidv4 r2 01:27:41
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1058568, "inserts_per_s": 17641.6, "p50_ms": 1.537, "p99_ms": 6.2}
+{"rows": 1000000, "seconds": 4.799, "rows_per_s": 208366.8, "wal_bytes_per_row": 200.3, "wal_fpi": 46, "idx_bytes": 39968768, "heap_bytes": 134299648, "idx_blks_read": 95, "idx_blks_hit": 2389459, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.276, "rows_per_s": 189530.9, "wal_bytes_per_row": 330.2, "wal_fpi": 9228, "idx_bytes": 80150528, "heap_bytes": 268591104, "idx_blks_read": 463, "idx_blks_hit": 3409375, "checkpoints": 1}
+{"rows": 3000000, "seconds": 5.931, "rows_per_s": 168615.1, "wal_bytes_per_row": 249.8, "wal_fpi": 169, "idx_bytes": 125493248, "heap_bytes": 402890752, "idx_blks_read": 4364, "idx_blks_hit": 3030761, "checkpoints": 0}
+{"rows": 4000000, "seconds": 6.593, "rows_per_s": 151686.3, "wal_bytes_per_row": 226.7, "wal_fpi": 4, "idx_bytes": 160743424, "heap_bytes": 537182208, "idx_blks_read": 108443, "idx_blks_hit": 2698741, "checkpoints": 1}
+{"rows": 5000000, "seconds": 8.054, "rows_per_s": 124165.8, "wal_bytes_per_row": 358.2, "wal_fpi": 19159, "idx_bytes": 203603968, "heap_bytes": 671481856, "idx_blks_read": 278635, "idx_blks_hit": 2755616, "checkpoints": 0}
+{"rows": 6000000, "seconds": 9.383, "rows_per_s": 106578.0, "wal_bytes_per_row": 429.0, "wal_fpi": 28592, "idx_bytes": 250224640, "heap_bytes": 805773312, "idx_blks_read": 462708, "idx_blks_hit": 2801611, "checkpoints": 1}
+{"rows": 7000000, "seconds": 14.695, "rows_per_s": 68049.4, "wal_bytes_per_row": 419.5, "wal_fpi": 32725, "idx_bytes": 287686656, "heap_bytes": 940072960, "idx_blks_read": 512492, "idx_blks_hit": 2403498, "checkpoints": 1}
+{"rows": 8000000, "seconds": 19.25, "rows_per_s": 51947.0, "wal_bytes_per_row": 873.9, "wal_fpi": 109675, "idx_bytes": 322404352, "heap_bytes": 1074364416, "idx_blks_read": 586722, "idx_blks_hit": 2439757, "checkpoints": 3}
+{"rows": 9000000, "seconds": 19.876, "rows_per_s": 50312.1, "wal_bytes_per_row": 1359.7, "wal_fpi": 146115, "idx_bytes": 361930752, "heap_bytes": 1208655872, "idx_blks_read": 634794, "idx_blks_hit": 2428978, "checkpoints": 1}
+{"rows": 10000000, "seconds": 18.262, "rows_per_s": 54759.7, "wal_bytes_per_row": 748.6, "wal_fpi": 89350, "idx_bytes": 407912448, "heap_bytes": 1342955520, "idx_blks_read": 624234, "idx_blks_hit": 2197227, "checkpoints": 2}
+{"rows": 11000000, "seconds": 21.036, "rows_per_s": 47537.7, "wal_bytes_per_row": 1656.0, "wal_fpi": 215823, "idx_bytes": 455000064, "heap_bytes": 1477246976, "idx_blks_read": 765280, "idx_blks_hit": 2763153, "checkpoints": 3}
+{"rows": 12000000, "seconds": 19.704, "rows_per_s": 50751.6, "wal_bytes_per_row": 581.3, "wal_fpi": 59822, "idx_bytes": 499408896, "heap_bytes": 1611546624, "idx_blks_read": 730520, "idx_blks_hit": 3272331, "checkpoints": 1}
+{"rows": 13000000, "seconds": 28.522, "rows_per_s": 35060.7, "wal_bytes_per_row": 1255.6, "wal_fpi": 181710, "idx_bytes": 539664384, "heap_bytes": 1745838080, "idx_blks_read": 720348, "idx_blks_hit": 3092990, "checkpoints": 3}
+{"rows": 14000000, "seconds": 20.91, "rows_per_s": 47824.9, "wal_bytes_per_row": 1453.5, "wal_fpi": 189539, "idx_bytes": 576118784, "heap_bytes": 1880137728, "idx_blks_read": 797006, "idx_blks_hit": 3340243, "checkpoints": 2}
+{"rows": 15000000, "seconds": 21.385, "rows_per_s": 46760.7, "wal_bytes_per_row": 982.9, "wal_fpi": 128711, "idx_bytes": 610050048, "heap_bytes": 2014429184, "idx_blks_read": 793697, "idx_blks_hit": 3254724, "checkpoints": 2}
+{"rows": 16000000, "seconds": 21.832, "rows_per_s": 45804.3, "wal_bytes_per_row": 2307.6, "wal_fpi": 339310, "idx_bytes": 645865472, "heap_bytes": 2148728832, "idx_blks_read": 770371, "idx_blks_hit": 3089983, "checkpoints": 4}
+{"rows": 17000000, "seconds": 24.583, "rows_per_s": 40678.3, "wal_bytes_per_row": 1503.9, "wal_fpi": 215791, "idx_bytes": 684236800, "heap_bytes": 2283020288, "idx_blks_read": 833640, "idx_blks_hit": 3300044, "checkpoints": 3}
+{"rows": 18000000, "seconds": 27.971, "rows_per_s": 35751.5, "wal_bytes_per_row": 2247.1, "wal_fpi": 344011, "idx_bytes": 725475328, "heap_bytes": 2417311744, "idx_blks_read": 797487, "idx_blks_hit": 3096277, "checkpoints": 5}
+{"rows": 19000000, "seconds": 31.979, "rows_per_s": 31270.9, "wal_bytes_per_row": 2815.1, "wal_fpi": 422240, "idx_bytes": 769851392, "heap_bytes": 2551611392, "idx_blks_read": 839550, "idx_blks_hit": 3215342, "checkpoints": 4}
+{"rows": 20000000, "seconds": 40.141, "rows_per_s": 24912.2, "wal_bytes_per_row": 3295.1, "wal_fpi": 508213, "idx_bytes": 815636480, "heap_bytes": 2685902848, "idx_blks_read": 862830, "idx_blks_hit": 3244663, "checkpoints": 7}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 557124, "inserts_per_s": 9284.7, "p50_ms": 1.903, "p99_ms": 34.475}
+s3 {"lookups": 100000, "seconds": 5.14, "lookups_per_s": 19442.2, "idx_blks_read": 91864, "idx_blks_hit": 308144}
+s4 {"records": 401404, "record_bytes": 47684812, "fpi_bytes": 638731696, "total_bytes": 686416508, "records_with_fpi": 109223, "rows": 200000, "fpi_share": 0.9305, "wal_bytes_per_row": 3432.1}
+host swapouts delta 0
+wrote uuidv4_r2
+### uuidv7 r2 09:22:37
+s2a {"clients": 32, "seconds": 60.04, "inserts": 928919, "inserts_per_s": 15471.0, "p50_ms": 1.558, "p99_ms": 7.052}
+{"rows": 1000000, "seconds": 5.86, "rows_per_s": 170659.1, "wal_bytes_per_row": 208.9, "wal_fpi": 46, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 1001084, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.981, "rows_per_s": 200745.8, "wal_bytes_per_row": 239.7, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 1064948, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.209, "rows_per_s": 237563.9, "wal_bytes_per_row": 213.3, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 947305, "checkpoints": 1}
+{"rows": 4000000, "seconds": 6.254, "rows_per_s": 159899.2, "wal_bytes_per_row": 228.2, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1013801, "checkpoints": 0}
+{"rows": 5000000, "seconds": 5.213, "rows_per_s": 191831.8, "wal_bytes_per_row": 210.1, "wal_fpi": 8, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 932981, "checkpoints": 1}
+{"rows": 6000000, "seconds": 5.364, "rows_per_s": 186419.9, "wal_bytes_per_row": 273.8, "wal_fpi": 5, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 1216358, "checkpoints": 0}
+{"rows": 7000000, "seconds": 6.121, "rows_per_s": 163368.0, "wal_bytes_per_row": 230.5, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 1024029, "checkpoints": 1}
+{"rows": 8000000, "seconds": 5.734, "rows_per_s": 174383.4, "wal_bytes_per_row": 192.8, "wal_fpi": 7, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 856258, "checkpoints": 0}
+{"rows": 9000000, "seconds": 5.631, "rows_per_s": 177575.6, "wal_bytes_per_row": 259.6, "wal_fpi": 10, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1152929, "checkpoints": 1}
+{"rows": 10000000, "seconds": 5.253, "rows_per_s": 190370.7, "wal_bytes_per_row": 202.2, "wal_fpi": 4, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 898200, "checkpoints": 1}
+{"rows": 11000000, "seconds": 5.865, "rows_per_s": 170492.6, "wal_bytes_per_row": 250.8, "wal_fpi": 8, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 1114053, "checkpoints": 0}
+{"rows": 12000000, "seconds": 5.882, "rows_per_s": 170011.3, "wal_bytes_per_row": 228.5, "wal_fpi": 8, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 1014824, "checkpoints": 1}
+{"rows": 13000000, "seconds": 5.278, "rows_per_s": 189466.6, "wal_bytes_per_row": 214.0, "wal_fpi": 7, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 950372, "checkpoints": 1}
+{"rows": 14000000, "seconds": 5.118, "rows_per_s": 195376.5, "wal_bytes_per_row": 229.9, "wal_fpi": 5, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 1020963, "checkpoints": 0}
+{"rows": 15000000, "seconds": 6.165, "rows_per_s": 162197.4, "wal_bytes_per_row": 1355.0, "wal_fpi": 129810, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 2, "idx_blks_hit": 1207150, "checkpoints": 1}
+{"rows": 16000000, "seconds": 5.621, "rows_per_s": 177895.5, "wal_bytes_per_row": 198.8, "wal_fpi": 3, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 885483, "checkpoints": 0}
+{"rows": 17000000, "seconds": 4.881, "rows_per_s": 204896.5, "wal_bytes_per_row": 246.4, "wal_fpi": 9, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 1102812, "checkpoints": 1}
+{"rows": 18000000, "seconds": 5.03, "rows_per_s": 198802.2, "wal_bytes_per_row": 223.4, "wal_fpi": 4, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 999754, "checkpoints": 0}
+{"rows": 19000000, "seconds": 4.721, "rows_per_s": 211804.3, "wal_bytes_per_row": 242.3, "wal_fpi": 8, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 1084268, "checkpoints": 1}
+{"rows": 20000000, "seconds": 5.626, "rows_per_s": 177744.7, "wal_bytes_per_row": 203.1, "wal_fpi": 3, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 909049, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 859736, "inserts_per_s": 14326.4, "p50_ms": 1.823, "p99_ms": 10.575}
+s3 {"lookups": 100000, "seconds": 5.37, "lookups_per_s": 18637.5, "idx_blks_read": 21960, "idx_blks_hit": 378048}
+s4 {"records": 400973, "record_bytes": 46051700, "fpi_bytes": 163820, "total_bytes": 46215520, "records_with_fpi": 36, "rows": 200000, "fpi_share": 0.0035, "wal_bytes_per_row": 231.1}
+host swapouts delta 126904
+wrote uuidv7_r2
+### snowflake r3 10:01:40
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1096242, "inserts_per_s": 18269.8, "p50_ms": 1.579, "p99_ms": 4.689}
+{"rows": 1000000, "seconds": 3.997, "rows_per_s": 250192.3, "wal_bytes_per_row": 213.3, "wal_fpi": 50, "idx_bytes": 23052288, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1160096, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.932, "rows_per_s": 254343.5, "wal_bytes_per_row": 166.0, "wal_fpi": 3, "idx_bytes": 46006272, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 795723, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.19, "rows_per_s": 238683.1, "wal_bytes_per_row": 260.6, "wal_fpi": 9, "idx_bytes": 69025792, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1248708, "checkpoints": 1}
+{"rows": 4000000, "seconds": 5.731, "rows_per_s": 174499.7, "wal_bytes_per_row": 193.3, "wal_fpi": 3, "idx_bytes": 92012544, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 927179, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.259, "rows_per_s": 234819.6, "wal_bytes_per_row": 245.1, "wal_fpi": 7, "idx_bytes": 115081216, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1177318, "checkpoints": 1}
+{"rows": 6000000, "seconds": 4.053, "rows_per_s": 246715.0, "wal_bytes_per_row": 213.0, "wal_fpi": 5, "idx_bytes": 138059776, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1021170, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.031, "rows_per_s": 248052.7, "wal_bytes_per_row": 213.8, "wal_fpi": 4, "idx_bytes": 161021952, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1023499, "checkpoints": 0}
+{"rows": 8000000, "seconds": 4.067, "rows_per_s": 245909.8, "wal_bytes_per_row": 216.5, "wal_fpi": 7, "idx_bytes": 184066048, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1038233, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.889, "rows_per_s": 204557.9, "wal_bytes_per_row": 224.6, "wal_fpi": 3, "idx_bytes": 207036416, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1074063, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.214, "rows_per_s": 237328.8, "wal_bytes_per_row": 204.6, "wal_fpi": 8, "idx_bytes": 230129664, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 982047, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.355, "rows_per_s": 229627.9, "wal_bytes_per_row": 200.6, "wal_fpi": 4, "idx_bytes": 253100032, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 960661, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.229, "rows_per_s": 236459.2, "wal_bytes_per_row": 204.6, "wal_fpi": 7, "idx_bytes": 276135936, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 983487, "checkpoints": 1}
+{"rows": 13000000, "seconds": 5.041, "rows_per_s": 198379.4, "wal_bytes_per_row": 214.1, "wal_fpi": 8, "idx_bytes": 299114496, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1024305, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.238, "rows_per_s": 235939.9, "wal_bytes_per_row": 258.9, "wal_fpi": 4, "idx_bytes": 322125824, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1239224, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.501, "rows_per_s": 222179.9, "wal_bytes_per_row": 196.1, "wal_fpi": 8, "idx_bytes": 345128960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 936805, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.977, "rows_per_s": 200909.9, "wal_bytes_per_row": 219.4, "wal_fpi": 6, "idx_bytes": 368050176, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1048727, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.608, "rows_per_s": 217023.1, "wal_bytes_per_row": 235.3, "wal_fpi": 8, "idx_bytes": 391086080, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1127001, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.534, "rows_per_s": 220548.2, "wal_bytes_per_row": 189.8, "wal_fpi": 7, "idx_bytes": 413982720, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 906327, "checkpoints": 1}
+{"rows": 19000000, "seconds": 5.337, "rows_per_s": 187387.2, "wal_bytes_per_row": 221.4, "wal_fpi": 4, "idx_bytes": 436862976, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1057278, "checkpoints": 0}
+{"rows": 20000000, "seconds": 4.019, "rows_per_s": 248828.4, "wal_bytes_per_row": 1459.6, "wal_fpi": 151767, "idx_bytes": 459825152, "heap_bytes": 2520621056, "idx_blks_read": 2, "idx_blks_hit": 907701, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 831785, "inserts_per_s": 13860.2, "p50_ms": 1.714, "p99_ms": 13.967}
+s3 {"lookups": 100000, "seconds": 6.1, "lookups_per_s": 16389.0, "idx_blks_read": 9353, "idx_blks_hit": 290655}
+s4 {"records": 406821, "record_bytes": 43260289, "fpi_bytes": 36900, "total_bytes": 43297189, "records_with_fpi": 5, "rows": 200000, "fpi_share": 0.0009, "wal_bytes_per_row": 216.5}
+host swapouts delta 650
+wrote snowflake_r3
+### uuidv4 r3 10:05:22
+s2a {"clients": 32, "seconds": 60.02, "inserts": 879865, "inserts_per_s": 14659.4, "p50_ms": 1.785, "p99_ms": 8.948}
+{"rows": 1000000, "seconds": 5.302, "rows_per_s": 188593.1, "wal_bytes_per_row": 229.8, "wal_fpi": 49, "idx_bytes": 39469056, "heap_bytes": 134299648, "idx_blks_read": 65, "idx_blks_hit": 2759779, "checkpoints": 0}
+{"rows": 2000000, "seconds": 6.001, "rows_per_s": 166627.6, "wal_bytes_per_row": 244.4, "wal_fpi": 4, "idx_bytes": 79085568, "heap_bytes": 268591104, "idx_blks_read": 459, "idx_blks_hit": 3006271, "checkpoints": 0}
+{"rows": 3000000, "seconds": 6.634, "rows_per_s": 150739.1, "wal_bytes_per_row": 287.3, "wal_fpi": 10502, "idx_bytes": 126263296, "heap_bytes": 402890752, "idx_blks_read": 2663, "idx_blks_hit": 2740882, "checkpoints": 1}
+{"rows": 4000000, "seconds": 8.465, "rows_per_s": 118134.9, "wal_bytes_per_row": 265.7, "wal_fpi": 4, "idx_bytes": 159113216, "heap_bytes": 537182208, "idx_blks_read": 115776, "idx_blks_hit": 3187321, "checkpoints": 0}
+{"rows": 5000000, "seconds": 9.441, "rows_per_s": 105920.2, "wal_bytes_per_row": 356.3, "wal_fpi": 20032, "idx_bytes": 205832192, "heap_bytes": 671481856, "idx_blks_read": 273514, "idx_blks_hit": 2632488, "checkpoints": 1}
+{"rows": 6000000, "seconds": 11.298, "rows_per_s": 88513.0, "wal_bytes_per_row": 427.1, "wal_fpi": 28359, "idx_bytes": 251191296, "heap_bytes": 805773312, "idx_blks_read": 478154, "idx_blks_hit": 2800905, "checkpoints": 1}
+{"rows": 7000000, "seconds": 11.125, "rows_per_s": 89886.8, "wal_bytes_per_row": 610.4, "wal_fpi": 65324, "idx_bytes": 285188096, "heap_bytes": 940072960, "idx_blks_read": 526511, "idx_blks_hit": 2469774, "checkpoints": 2}
+{"rows": 8000000, "seconds": 11.934, "rows_per_s": 83794.2, "wal_bytes_per_row": 1249.2, "wal_fpi": 133272, "idx_bytes": 319643648, "heap_bytes": 1074364416, "idx_blks_read": 552611, "idx_blks_hit": 2323396, "checkpoints": 1}
+{"rows": 9000000, "seconds": 12.528, "rows_per_s": 79818.4, "wal_bytes_per_row": 493.2, "wal_fpi": 41632, "idx_bytes": 363347968, "heap_bytes": 1208655872, "idx_blks_read": 631984, "idx_blks_hit": 2438824, "checkpoints": 1}
+{"rows": 10000000, "seconds": 15.84, "rows_per_s": 63131.5, "wal_bytes_per_row": 523.1, "wal_fpi": 48118, "idx_bytes": 411820032, "heap_bytes": 1342955520, "idx_blks_read": 668001, "idx_blks_hit": 2349804, "checkpoints": 1}
+{"rows": 11000000, "seconds": 17.24, "rows_per_s": 58003.3, "wal_bytes_per_row": 842.8, "wal_fpi": 106116, "idx_bytes": 458858496, "heap_bytes": 1477246976, "idx_blks_read": 703603, "idx_blks_hit": 2418510, "checkpoints": 2}
+{"rows": 12000000, "seconds": 21.546, "rows_per_s": 46413.4, "wal_bytes_per_row": 1560.8, "wal_fpi": 197427, "idx_bytes": 500080640, "heap_bytes": 1611546624, "idx_blks_read": 709054, "idx_blks_hit": 3152835, "checkpoints": 3}
+{"rows": 13000000, "seconds": 18.584, "rows_per_s": 53810.6, "wal_bytes_per_row": 875.8, "wal_fpi": 112325, "idx_bytes": 536666112, "heap_bytes": 1745838080, "idx_blks_read": 746624, "idx_blks_hit": 3226254, "checkpoints": 1}
+{"rows": 14000000, "seconds": 21.965, "rows_per_s": 45526.5, "wal_bytes_per_row": 1421.8, "wal_fpi": 204143, "idx_bytes": 571244544, "heap_bytes": 1880137728, "idx_blks_read": 828773, "idx_blks_hit": 3468277, "checkpoints": 3}
+{"rows": 15000000, "seconds": 21.008, "rows_per_s": 47599.9, "wal_bytes_per_row": 1529.6, "wal_fpi": 200407, "idx_bytes": 604798976, "heap_bytes": 2014429184, "idx_blks_read": 777600, "idx_blks_hit": 3194501, "checkpoints": 2}
+{"rows": 16000000, "seconds": 34.75, "rows_per_s": 28777.0, "wal_bytes_per_row": 1583.9, "wal_fpi": 228819, "idx_bytes": 641302528, "heap_bytes": 2148728832, "idx_blks_read": 807878, "idx_blks_hit": 3257162, "checkpoints": 4}
+{"rows": 17000000, "seconds": 62.015, "rows_per_s": 16125.1, "wal_bytes_per_row": 2617.9, "wal_fpi": 381142, "idx_bytes": 683122688, "heap_bytes": 2283020288, "idx_blks_read": 791752, "idx_blks_hit": 3130241, "checkpoints": 4}
+{"rows": 18000000, "seconds": 32.97, "rows_per_s": 30330.7, "wal_bytes_per_row": 1765.3, "wal_fpi": 262607, "idx_bytes": 728997888, "heap_bytes": 2417311744, "idx_blks_read": 800642, "idx_blks_hit": 3114260, "checkpoints": 3}
+{"rows": 19000000, "seconds": 34.499, "rows_per_s": 28986.0, "wal_bytes_per_row": 2756.9, "wal_fpi": 420269, "idx_bytes": 775421952, "heap_bytes": 2551611392, "idx_blks_read": 837090, "idx_blks_hit": 3194329, "checkpoints": 5}
+{"rows": 20000000, "seconds": 31.181, "rows_per_s": 32070.9, "wal_bytes_per_row": 2481.3, "wal_fpi": 387239, "idx_bytes": 822771712, "heap_bytes": 2685902848, "idx_blks_read": 862495, "idx_blks_hit": 3245321, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 561385, "inserts_per_s": 9355.7, "p50_ms": 2.043, "p99_ms": 35.372}
+s3 {"lookups": 100000, "seconds": 5.3, "lookups_per_s": 18874.9, "idx_blks_read": 91965, "idx_blks_hit": 308044}
+s4 {"records": 401315, "record_bytes": 47166644, "fpi_bytes": 698811904, "total_bytes": 745978548, "records_with_fpi": 120161, "rows": 200000, "fpi_share": 0.9368, "wal_bytes_per_row": 3729.9}
+host swapouts delta 144228
+wrote uuidv4_r3
+### uuidv7 r3 10:14:14
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1177611, "inserts_per_s": 19626.0, "p50_ms": 1.501, "p99_ms": 3.583}
+{"rows": 1000000, "seconds": 3.759, "rows_per_s": 266011.5, "wal_bytes_per_row": 179.5, "wal_fpi": 55, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 870136, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.905, "rows_per_s": 256071.4, "wal_bytes_per_row": 236.3, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 1049605, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.164, "rows_per_s": 240154.7, "wal_bytes_per_row": 228.5, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 1014825, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.982, "rows_per_s": 251102.3, "wal_bytes_per_row": 232.4, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1032215, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.072, "rows_per_s": 245570.5, "wal_bytes_per_row": 224.1, "wal_fpi": 8, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 995386, "checkpoints": 1}
+{"rows": 6000000, "seconds": 4.154, "rows_per_s": 240712.6, "wal_bytes_per_row": 223.6, "wal_fpi": 4, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 993338, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.925, "rows_per_s": 254764.4, "wal_bytes_per_row": 237.4, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 1054719, "checkpoints": 1}
+{"rows": 8000000, "seconds": 3.605, "rows_per_s": 277378.0, "wal_bytes_per_row": 254.7, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1131449, "checkpoints": 0}
+{"rows": 9000000, "seconds": 3.978, "rows_per_s": 251364.9, "wal_bytes_per_row": 231.5, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1028125, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.282, "rows_per_s": 233529.4, "wal_bytes_per_row": 218.1, "wal_fpi": 8, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 968786, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.706, "rows_per_s": 212476.7, "wal_bytes_per_row": 247.3, "wal_fpi": 4, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 1098710, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.304, "rows_per_s": 232368.3, "wal_bytes_per_row": 214.2, "wal_fpi": 8, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 951395, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.344, "rows_per_s": 230221.4, "wal_bytes_per_row": 266.3, "wal_fpi": 9, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 1182596, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.559, "rows_per_s": 219338.2, "wal_bytes_per_row": 210.5, "wal_fpi": 4, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 935029, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.538, "rows_per_s": 220364.4, "wal_bytes_per_row": 250.1, "wal_fpi": 8, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 1110987, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.32, "rows_per_s": 231505.7, "wal_bytes_per_row": 216.1, "wal_fpi": 8, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 962796, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.857, "rows_per_s": 205893.5, "wal_bytes_per_row": 208.9, "wal_fpi": 3, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 934817, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.616, "rows_per_s": 216649.9, "wal_bytes_per_row": 245.3, "wal_fpi": 9, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 1097660, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.366, "rows_per_s": 229060.8, "wal_bytes_per_row": 209.6, "wal_fpi": 7, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 937914, "checkpoints": 1}
+{"rows": 20000000, "seconds": 4.362, "rows_per_s": 229241.1, "wal_bytes_per_row": 268.8, "wal_fpi": 5, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 1202789, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1103265, "inserts_per_s": 18386.7, "p50_ms": 1.523, "p99_ms": 4.292}
+s3 {"lookups": 100000, "seconds": 5.03, "lookups_per_s": 19866.9, "idx_blks_read": 22545, "idx_blks_hit": 377463}
+s4 {"records": 400971, "record_bytes": 46054418, "fpi_bytes": 20492, "total_bytes": 46074910, "records_with_fpi": 4, "rows": 200000, "fpi_share": 0.0004, "wal_bytes_per_row": 230.4}
+host swapouts delta 0
+wrote uuidv7_r3
+### bigint r3 10:17:52
+s2a {"clients": 32, "seconds": 60.01, "inserts": 1035648, "inserts_per_s": 17259.3, "p50_ms": 1.633, "p99_ms": 5.207}
+{"rows": 1000000, "seconds": 3.444, "rows_per_s": 290327.7, "wal_bytes_per_row": 182.5, "wal_fpi": 55, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1003754, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.7, "rows_per_s": 270253.2, "wal_bytes_per_row": 236.7, "wal_fpi": 4, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1112957, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.727, "rows_per_s": 268334.2, "wal_bytes_per_row": 170.3, "wal_fpi": 7, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 800925, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.095, "rows_per_s": 244187.8, "wal_bytes_per_row": 274.5, "wal_fpi": 5, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 1290832, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.454, "rows_per_s": 224535.3, "wal_bytes_per_row": 196.3, "wal_fpi": 3, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 922895, "checkpoints": 1}
+{"rows": 6000000, "seconds": 4.235, "rows_per_s": 236114.2, "wal_bytes_per_row": 200.4, "wal_fpi": 7, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 942207, "checkpoints": 0}
+{"rows": 7000000, "seconds": 5.124, "rows_per_s": 195178.6, "wal_bytes_per_row": 207.3, "wal_fpi": 3, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 974729, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.641, "rows_per_s": 274636.7, "wal_bytes_per_row": 233.4, "wal_fpi": 8, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1097717, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.9, "rows_per_s": 256380.1, "wal_bytes_per_row": 224.6, "wal_fpi": 4, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1056043, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.078, "rows_per_s": 245201.9, "wal_bytes_per_row": 213.3, "wal_fpi": 7, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1003192, "checkpoints": 1}
+{"rows": 11000000, "seconds": 6.791, "rows_per_s": 147250.4, "wal_bytes_per_row": 234.9, "wal_fpi": 5, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1104830, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.071, "rows_per_s": 245645.8, "wal_bytes_per_row": 214.4, "wal_fpi": 8, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1008270, "checkpoints": 1}
+{"rows": 13000000, "seconds": 5.659, "rows_per_s": 176721.4, "wal_bytes_per_row": 191.3, "wal_fpi": 3, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 899516, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.469, "rows_per_s": 223783.6, "wal_bytes_per_row": 238.9, "wal_fpi": 8, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1123125, "checkpoints": 0}
+{"rows": 15000000, "seconds": 3.849, "rows_per_s": 259783.6, "wal_bytes_per_row": 163.9, "wal_fpi": 7, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 770433, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.039, "rows_per_s": 247615.0, "wal_bytes_per_row": 214.2, "wal_fpi": 4, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1007258, "checkpoints": 0}
+{"rows": 17000000, "seconds": 5.041, "rows_per_s": 198363.5, "wal_bytes_per_row": 276.5, "wal_fpi": 11, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1299976, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.558, "rows_per_s": 219393.8, "wal_bytes_per_row": 197.6, "wal_fpi": 7, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 928997, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.578, "rows_per_s": 218420.4, "wal_bytes_per_row": 187.0, "wal_fpi": 3, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 879186, "checkpoints": 0}
+{"rows": 20000000, "seconds": 4.031, "rows_per_s": 248068.7, "wal_bytes_per_row": 215.5, "wal_fpi": 8, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1013354, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1020498, "inserts_per_s": 17007.3, "p50_ms": 1.615, "p99_ms": 5.641}
+s3 {"lookups": 100000, "seconds": 5.46, "lookups_per_s": 18331.3, "idx_blks_read": 9205, "idx_blks_hit": 290803}
+s4 {"records": 406814, "record_bytes": 43222134, "fpi_bytes": 73892, "total_bytes": 43296026, "records_with_fpi": 11, "rows": 200000, "fpi_share": 0.0017, "wal_bytes_per_row": 216.5}
+host swapouts delta 0
+wrote bigint_r3
+### uuidv4 r4 10:21:33
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1059083, "inserts_per_s": 17650.0, "p50_ms": 1.596, "p99_ms": 4.94}
+{"rows": 1000000, "seconds": 4.883, "rows_per_s": 204787.4, "wal_bytes_per_row": 200.5, "wal_fpi": 49, "idx_bytes": 39190528, "heap_bytes": 134299648, "idx_blks_read": 80, "idx_blks_hit": 2388477, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.664, "rows_per_s": 176565.8, "wal_bytes_per_row": 275.7, "wal_fpi": 4, "idx_bytes": 78692352, "heap_bytes": 268591104, "idx_blks_read": 425, "idx_blks_hit": 3403077, "checkpoints": 0}
+{"rows": 3000000, "seconds": 5.939, "rows_per_s": 168369.7, "wal_bytes_per_row": 316.6, "wal_fpi": 10539, "idx_bytes": 128057344, "heap_bytes": 402890752, "idx_blks_read": 6202, "idx_blks_hit": 3071918, "checkpoints": 1}
+{"rows": 4000000, "seconds": 7.891, "rows_per_s": 126728.4, "wal_bytes_per_row": 248.7, "wal_fpi": 5, "idx_bytes": 158449664, "heap_bytes": 537182208, "idx_blks_read": 131493, "idx_blks_hit": 2975309, "checkpoints": 0}
+{"rows": 5000000, "seconds": 13.155, "rows_per_s": 76017.7, "wal_bytes_per_row": 359.0, "wal_fpi": 20044, "idx_bytes": 204054528, "heap_bytes": 671481856, "idx_blks_read": 274685, "idx_blks_hit": 2655096, "checkpoints": 1}
+{"rows": 6000000, "seconds": 14.657, "rows_per_s": 68225.7, "wal_bytes_per_row": 390.3, "wal_fpi": 27556, "idx_bytes": 254869504, "heap_bytes": 805773312, "idx_blks_read": 418311, "idx_blks_hit": 2437606, "checkpoints": 1}
+{"rows": 7000000, "seconds": 15.434, "rows_per_s": 64792.6, "wal_bytes_per_row": 1370.6, "wal_fpi": 154868, "idx_bytes": 287531008, "heap_bytes": 940072960, "idx_blks_read": 571175, "idx_blks_hit": 2650626, "checkpoints": 2}
+{"rows": 8000000, "seconds": 13.92, "rows_per_s": 71839.8, "wal_bytes_per_row": 447.4, "wal_fpi": 36737, "idx_bytes": 317784064, "heap_bytes": 1074364416, "idx_blks_read": 562978, "idx_blks_hit": 2381244, "checkpoints": 1}
+{"rows": 9000000, "seconds": 13.269, "rows_per_s": 75364.2, "wal_bytes_per_row": 456.7, "wal_fpi": 38033, "idx_bytes": 357679104, "heap_bytes": 1208655872, "idx_blks_read": 581594, "idx_blks_hit": 2262496, "checkpoints": 1}
+{"rows": 10000000, "seconds": 18.842, "rows_per_s": 53073.1, "wal_bytes_per_row": 756.4, "wal_fpi": 84607, "idx_bytes": 408207360, "heap_bytes": 1342955520, "idx_blks_read": 708632, "idx_blks_hit": 2508409, "checkpoints": 2}
+{"rows": 11000000, "seconds": 21.139, "rows_per_s": 47305.2, "wal_bytes_per_row": 1463.5, "wal_fpi": 184130, "idx_bytes": 460627968, "heap_bytes": 1477246976, "idx_blks_read": 656221, "idx_blks_hit": 2590779, "checkpoints": 2}
+{"rows": 12000000, "seconds": 23.779, "rows_per_s": 42053.4, "wal_bytes_per_row": 648.6, "wal_fpi": 69274, "idx_bytes": 506699776, "heap_bytes": 1611546624, "idx_blks_read": 795461, "idx_blks_hit": 3544759, "checkpoints": 1}
+### STOPPED 10:25:49 for Docker memory cap (user decision); uuidv4 r4 incomplete
+### RESTART 10:37:10 docker VM 4 GB (amendment A3)
+### uuidv4 r0 10:37:10
+s2a {"clients": 32, "seconds": 60.01, "inserts": 1089378, "inserts_per_s": 18154.5, "p50_ms": 1.579, "p99_ms": 4.524}
+{"rows": 1000000, "seconds": 4.844, "rows_per_s": 206455.8, "wal_bytes_per_row": 227.4, "wal_fpi": 48, "idx_bytes": 39075840, "heap_bytes": 134299648, "idx_blks_read": 104, "idx_blks_hit": 2727965, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.647, "rows_per_s": 177083.9, "wal_bytes_per_row": 222.0, "wal_fpi": 4, "idx_bytes": 78684160, "heap_bytes": 268591104, "idx_blks_read": 375, "idx_blks_hit": 2726620, "checkpoints": 0}
+{"rows": 3000000, "seconds": 6.12, "rows_per_s": 163401.4, "wal_bytes_per_row": 347.1, "wal_fpi": 10452, "idx_bytes": 126631936, "heap_bytes": 402890752, "idx_blks_read": 6255, "idx_blks_hit": 3468646, "checkpoints": 1}
+{"rows": 4000000, "seconds": 7.124, "rows_per_s": 140369.2, "wal_bytes_per_row": 237.2, "wal_fpi": 4, "idx_bytes": 158056448, "heap_bytes": 537182208, "idx_blks_read": 121335, "idx_blks_hit": 2838283, "checkpoints": 0}
+{"rows": 5000000, "seconds": 8.114, "rows_per_s": 123237.3, "wal_bytes_per_row": 365.5, "wal_fpi": 19901, "idx_bytes": 205438976, "heap_bytes": 671481856, "idx_blks_read": 283858, "idx_blks_hit": 2727642, "checkpoints": 1}
+{"rows": 6000000, "seconds": 9.158, "rows_per_s": 109191.5, "wal_bytes_per_row": 409.4, "wal_fpi": 29689, "idx_bytes": 253149184, "heap_bytes": 805773312, "idx_blks_read": 433801, "idx_blks_hit": 2541760, "checkpoints": 1}
+{"rows": 7000000, "seconds": 10.291, "rows_per_s": 97169.8, "wal_bytes_per_row": 424.6, "wal_fpi": 33356, "idx_bytes": 286154752, "heap_bytes": 940072960, "idx_blks_read": 521423, "idx_blks_hit": 2438703, "checkpoints": 1}
+{"rows": 8000000, "seconds": 11.281, "rows_per_s": 88646.6, "wal_bytes_per_row": 660.3, "wal_fpi": 72261, "idx_bytes": 317595648, "heap_bytes": 1074364416, "idx_blks_read": 576567, "idx_blks_hit": 2424910, "checkpoints": 2}
+{"rows": 9000000, "seconds": 12.708, "rows_per_s": 78693.5, "wal_bytes_per_row": 1359.0, "wal_fpi": 145117, "idx_bytes": 360636416, "heap_bytes": 1208655872, "idx_blks_read": 634385, "idx_blks_hit": 2445274, "checkpoints": 1}
+{"rows": 10000000, "seconds": 15.058, "rows_per_s": 66412.1, "wal_bytes_per_row": 500.1, "wal_fpi": 46366, "idx_bytes": 411369472, "heap_bytes": 1342955520, "idx_blks_read": 619053, "idx_blks_hit": 2197513, "checkpoints": 1}
+{"rows": 11000000, "seconds": 13.143, "rows_per_s": 76087.3, "wal_bytes_per_row": 551.8, "wal_fpi": 53339, "idx_bytes": 460570624, "heap_bytes": 1477246976, "idx_blks_read": 714168, "idx_blks_hit": 2582285, "checkpoints": 2}
+{"rows": 12000000, "seconds": 15.018, "rows_per_s": 66585.2, "wal_bytes_per_row": 1212.0, "wal_fpi": 172372, "idx_bytes": 504512512, "heap_bytes": 1611546624, "idx_blks_read": 755393, "idx_blks_hit": 3355667, "checkpoints": 2}
+{"rows": 13000000, "seconds": 16.079, "rows_per_s": 62193.1, "wal_bytes_per_row": 1655.5, "wal_fpi": 210988, "idx_bytes": 540327936, "heap_bytes": 1745838080, "idx_blks_read": 773858, "idx_blks_hit": 3315189, "checkpoints": 2}
+{"rows": 14000000, "seconds": 15.288, "rows_per_s": 65410.9, "wal_bytes_per_row": 956.7, "wal_fpi": 126497, "idx_bytes": 571817984, "heap_bytes": 1880137728, "idx_blks_read": 764233, "idx_blks_hit": 3207369, "checkpoints": 2}
+{"rows": 15000000, "seconds": 17.953, "rows_per_s": 55701.6, "wal_bytes_per_row": 1343.8, "wal_fpi": 188602, "idx_bytes": 603045888, "heap_bytes": 2014429184, "idx_blks_read": 814874, "idx_blks_hit": 3349049, "checkpoints": 3}
+{"rows": 16000000, "seconds": 18.154, "rows_per_s": 55083.8, "wal_bytes_per_row": 2561.4, "wal_fpi": 368820, "idx_bytes": 637665280, "heap_bytes": 2148728832, "idx_blks_read": 791079, "idx_blks_hit": 3181295, "checkpoints": 4}
+{"rows": 17000000, "seconds": 17.115, "rows_per_s": 58427.3, "wal_bytes_per_row": 1520.8, "wal_fpi": 216585, "idx_bytes": 677576704, "heap_bytes": 2283020288, "idx_blks_read": 820798, "idx_blks_hit": 3257107, "checkpoints": 3}
+{"rows": 18000000, "seconds": 21.627, "rows_per_s": 46238.3, "wal_bytes_per_row": 1842.4, "wal_fpi": 272889, "idx_bytes": 723025920, "heap_bytes": 2417311744, "idx_blks_read": 814750, "idx_blks_hit": 3172292, "checkpoints": 4}
+{"rows": 19000000, "seconds": 24.448, "rows_per_s": 40903.2, "wal_bytes_per_row": 3293.7, "wal_fpi": 497053, "idx_bytes": 771350528, "heap_bytes": 2551611392, "idx_blks_read": 806917, "idx_blks_hit": 3076516, "checkpoints": 5}
+{"rows": 20000000, "seconds": 21.661, "rows_per_s": 46165.7, "wal_bytes_per_row": 2604.4, "wal_fpi": 406186, "idx_bytes": 822059008, "heap_bytes": 2685902848, "idx_blks_read": 868741, "idx_blks_hit": 3268018, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.12, "inserts": 815124, "inserts_per_s": 13557.3, "p50_ms": 1.657, "p99_ms": 25.126}
+s3 {"lookups": 100000, "seconds": 5.63, "lookups_per_s": 17750.0, "idx_blks_read": 92025, "idx_blks_hit": 307983}
+s4 {"error": "UndefinedFileError: requested WAL segment pg_wal/0000000100000045000000BA has already been removed"}
+host swapouts delta 16923
+wrote uuidv4_r0
+### uuidv7 r0 10:43:59
+s2a {"clients": 32, "seconds": 60.04, "inserts": 1088400, "inserts_per_s": 18127.5, "p50_ms": 1.523, "p99_ms": 5.793}
+{"rows": 1000000, "seconds": 4.612, "rows_per_s": 216837.1, "wal_bytes_per_row": 209.8, "wal_fpi": 52, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 1005174, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.397, "rows_per_s": 227443.5, "wal_bytes_per_row": 218.6, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 970834, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.021, "rows_per_s": 248682.9, "wal_bytes_per_row": 218.8, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 971858, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.071, "rows_per_s": 245641.0, "wal_bytes_per_row": 237.7, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1055743, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.964, "rows_per_s": 252269.4, "wal_bytes_per_row": 219.7, "wal_fpi": 8, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 975948, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.935, "rows_per_s": 254109.9, "wal_bytes_per_row": 235.4, "wal_fpi": 4, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 1045515, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.219, "rows_per_s": 237050.6, "wal_bytes_per_row": 221.3, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 983110, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.847, "rows_per_s": 259917.4, "wal_bytes_per_row": 234.7, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1042444, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.073, "rows_per_s": 245528.3, "wal_bytes_per_row": 238.8, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1060857, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.112, "rows_per_s": 243192.2, "wal_bytes_per_row": 223.6, "wal_fpi": 8, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 993338, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.639, "rows_per_s": 215559.0, "wal_bytes_per_row": 248.5, "wal_fpi": 7, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 1103830, "checkpoints": 1}
+{"rows": 12000000, "seconds": 4.262, "rows_per_s": 234615.1, "wal_bytes_per_row": 221.8, "wal_fpi": 5, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 985153, "checkpoints": 0}
+{"rows": 13000000, "seconds": 4.376, "rows_per_s": 228512.8, "wal_bytes_per_row": 263.9, "wal_fpi": 9, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 1172367, "checkpoints": 1}
+{"rows": 14000000, "seconds": 6.147, "rows_per_s": 162680.7, "wal_bytes_per_row": 229.4, "wal_fpi": 8, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 1018915, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.484, "rows_per_s": 222996.3, "wal_bytes_per_row": 211.4, "wal_fpi": 4, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 939119, "checkpoints": 0}
+{"rows": 16000000, "seconds": 4.341, "rows_per_s": 230357.5, "wal_bytes_per_row": 219.0, "wal_fpi": 7, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 975499, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.285, "rows_per_s": 233364.8, "wal_bytes_per_row": 261.4, "wal_fpi": 8, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 1169813, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.051, "rows_per_s": 246846.4, "wal_bytes_per_row": 227.5, "wal_fpi": 5, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 1018299, "checkpoints": 0}
+{"rows": 19000000, "seconds": 4.225, "rows_per_s": 236680.6, "wal_bytes_per_row": 218.1, "wal_fpi": 8, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 976042, "checkpoints": 1}
+{"rows": 20000000, "seconds": 4.763, "rows_per_s": 209934.6, "wal_bytes_per_row": 246.2, "wal_fpi": 4, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 1101788, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.06, "inserts": 935147, "inserts_per_s": 15571.1, "p50_ms": 1.667, "p99_ms": 8.496}
+s3 {"lookups": 100000, "seconds": 6.19, "lookups_per_s": 16162.6, "idx_blks_read": 22363, "idx_blks_hit": 377645}
+s4 {"records": 400973, "record_bytes": 46054561, "fpi_bytes": 24576, "total_bytes": 46079137, "records_with_fpi": 3, "rows": 200000, "fpi_share": 0.0005, "wal_bytes_per_row": 230.4}
+host swapouts delta 0
+wrote uuidv7_r0
+### bigint r1 10:47:42
+s2a {"clients": 32, "seconds": 60.0, "inserts": 984768, "inserts_per_s": 16411.8, "p50_ms": 1.638, "p99_ms": 7.376}
+{"rows": 1000000, "seconds": 3.629, "rows_per_s": 275551.5, "wal_bytes_per_row": 201.5, "wal_fpi": 49, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1093195, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.254, "rows_per_s": 235078.8, "wal_bytes_per_row": 209.0, "wal_fpi": 4, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 982861, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.892, "rows_per_s": 256909.7, "wal_bytes_per_row": 224.6, "wal_fpi": 8, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1056044, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.465, "rows_per_s": 288622.7, "wal_bytes_per_row": 173.3, "wal_fpi": 3, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 815154, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.663, "rows_per_s": 272996.3, "wal_bytes_per_row": 244.5, "wal_fpi": 4, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1149551, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.49, "rows_per_s": 286541.6, "wal_bytes_per_row": 192.4, "wal_fpi": 7, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 904600, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.322, "rows_per_s": 301047.5, "wal_bytes_per_row": 250.1, "wal_fpi": 5, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1175977, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.529, "rows_per_s": 283342.9, "wal_bytes_per_row": 186.8, "wal_fpi": 7, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 878175, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.746, "rows_per_s": 266963.0, "wal_bytes_per_row": 233.2, "wal_fpi": 4, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1096698, "checkpoints": 0}
+{"rows": 10000000, "seconds": 3.509, "rows_per_s": 284971.5, "wal_bytes_per_row": 244.9, "wal_fpi": 7, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1151587, "checkpoints": 1}
+{"rows": 11000000, "seconds": 3.657, "rows_per_s": 273475.2, "wal_bytes_per_row": 176.4, "wal_fpi": 4, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 829382, "checkpoints": 0}
+{"rows": 12000000, "seconds": 3.862, "rows_per_s": 258927.4, "wal_bytes_per_row": 228.7, "wal_fpi": 7, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 1075356, "checkpoints": 1}
+{"rows": 13000000, "seconds": 6.401, "rows_per_s": 156229.6, "wal_bytes_per_row": 215.1, "wal_fpi": 4, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1011317, "checkpoints": 0}
+{"rows": 14000000, "seconds": 4.952, "rows_per_s": 201948.1, "wal_bytes_per_row": 219.0, "wal_fpi": 8, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1029618, "checkpoints": 1}
+{"rows": 15000000, "seconds": 3.782, "rows_per_s": 264402.2, "wal_bytes_per_row": 221.8, "wal_fpi": 4, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 1, "idx_blks_hit": 1042831, "checkpoints": 0}
+{"rows": 16000000, "seconds": 3.79, "rows_per_s": 263827.1, "wal_bytes_per_row": 229.1, "wal_fpi": 8, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1077388, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.183, "rows_per_s": 239085.8, "wal_bytes_per_row": 205.8, "wal_fpi": 7, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 967615, "checkpoints": 1}
+{"rows": 18000000, "seconds": 3.903, "rows_per_s": 256219.7, "wal_bytes_per_row": 222.8, "wal_fpi": 4, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 1047912, "checkpoints": 0}
+{"rows": 19000000, "seconds": 3.736, "rows_per_s": 267674.8, "wal_bytes_per_row": 182.2, "wal_fpi": 8, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 856826, "checkpoints": 1}
+{"rows": 20000000, "seconds": 3.802, "rows_per_s": 263037.5, "wal_bytes_per_row": 222.6, "wal_fpi": 3, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1046894, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 910845, "inserts_per_s": 15179.0, "p50_ms": 1.642, "p99_ms": 9.871}
+s3 {"lookups": 100000, "seconds": 5.33, "lookups_per_s": 18774.7, "idx_blks_read": 9162, "idx_blks_hit": 290846}
+s4 {"records": 406810, "record_bytes": 43219503, "fpi_bytes": 16384, "total_bytes": 43235887, "records_with_fpi": 2, "rows": 200000, "fpi_share": 0.0004, "wal_bytes_per_row": 216.2}
+host swapouts delta 41241
+wrote bigint_r1
+### snowflake r2 10:51:14
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1016061, "inserts_per_s": 16933.1, "p50_ms": 1.601, "p99_ms": 7.316}
+{"rows": 1000000, "seconds": 3.971, "rows_per_s": 251822.3, "wal_bytes_per_row": 182.5, "wal_fpi": 52, "idx_bytes": 23052288, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1013437, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.01, "rows_per_s": 249368.4, "wal_bytes_per_row": 215.4, "wal_fpi": 3, "idx_bytes": 46071808, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1032059, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.116, "rows_per_s": 242964.2, "wal_bytes_per_row": 211.3, "wal_fpi": 7, "idx_bytes": 69165056, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 1016450, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.928, "rows_per_s": 254610.9, "wal_bytes_per_row": 224.9, "wal_fpi": 4, "idx_bytes": 92127232, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 1078608, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.12, "rows_per_s": 242710.4, "wal_bytes_per_row": 206.3, "wal_fpi": 4, "idx_bytes": 115146752, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 990513, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.853, "rows_per_s": 259516.0, "wal_bytes_per_row": 224.0, "wal_fpi": 8, "idx_bytes": 138223616, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1074783, "checkpoints": 0}
+{"rows": 7000000, "seconds": 4.034, "rows_per_s": 247879.4, "wal_bytes_per_row": 216.7, "wal_fpi": 3, "idx_bytes": 161251328, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1039526, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.96, "rows_per_s": 252516.7, "wal_bytes_per_row": 221.6, "wal_fpi": 8, "idx_bytes": 184238080, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1062111, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.956, "rows_per_s": 252806.8, "wal_bytes_per_row": 215.2, "wal_fpi": 4, "idx_bytes": 207290368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1031297, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.14, "rows_per_s": 241543.0, "wal_bytes_per_row": 214.3, "wal_fpi": 9, "idx_bytes": 230334464, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1026988, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.481, "rows_per_s": 223158.2, "wal_bytes_per_row": 243.3, "wal_fpi": 5, "idx_bytes": 253263872, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1163916, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.316, "rows_per_s": 231699.9, "wal_bytes_per_row": 201.1, "wal_fpi": 8, "idx_bytes": 276332544, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 965106, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.303, "rows_per_s": 232371.1, "wal_bytes_per_row": 204.7, "wal_fpi": 3, "idx_bytes": 299311104, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 979624, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.077, "rows_per_s": 245298.9, "wal_bytes_per_row": 210.6, "wal_fpi": 8, "idx_bytes": 322297856, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1010181, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.76, "rows_per_s": 210084.0, "wal_bytes_per_row": 232.0, "wal_fpi": 8, "idx_bytes": 345292800, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 1110037, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.555, "rows_per_s": 219550.4, "wal_bytes_per_row": 199.1, "wal_fpi": 3, "idx_bytes": 368336896, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 956695, "checkpoints": 0}
+{"rows": 17000000, "seconds": 4.956, "rows_per_s": 201771.8, "wal_bytes_per_row": 211.7, "wal_fpi": 8, "idx_bytes": 391372800, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1012984, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.536, "rows_per_s": 220459.1, "wal_bytes_per_row": 244.6, "wal_fpi": 8, "idx_bytes": 414375936, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 1174127, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.332, "rows_per_s": 230815.3, "wal_bytes_per_row": 196.7, "wal_fpi": 4, "idx_bytes": 437354496, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 942098, "checkpoints": 0}
+{"rows": 20000000, "seconds": 4.585, "rows_per_s": 218116.0, "wal_bytes_per_row": 236.4, "wal_fpi": 8, "idx_bytes": 460349440, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1132162, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1104230, "inserts_per_s": 18402.5, "p50_ms": 1.526, "p99_ms": 5.829}
+s3 {"lookups": 100000, "seconds": 4.97, "lookups_per_s": 20133.5, "idx_blks_read": 9594, "idx_blks_hit": 290414}
+s4 {"records": 406822, "record_bytes": 43268807, "fpi_bytes": 36960, "total_bytes": 43305767, "records_with_fpi": 5, "rows": 200000, "fpi_share": 0.0009, "wal_bytes_per_row": 216.5}
+host swapouts delta 0
+wrote snowflake_r2
+### uuidv4 r2 10:54:52
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1160431, "inserts_per_s": 19339.4, "p50_ms": 1.497, "p99_ms": 4.02}
+{"rows": 1000000, "seconds": 4.573, "rows_per_s": 218687.6, "wal_bytes_per_row": 241.8, "wal_fpi": 54, "idx_bytes": 38985728, "heap_bytes": 134299648, "idx_blks_read": 80, "idx_blks_hit": 2909664, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.718, "rows_per_s": 174889.4, "wal_bytes_per_row": 211.2, "wal_fpi": 4, "idx_bytes": 78381056, "heap_bytes": 268591104, "idx_blks_read": 479, "idx_blks_hit": 2588368, "checkpoints": 0}
+{"rows": 3000000, "seconds": 5.441, "rows_per_s": 183774.8, "wal_bytes_per_row": 339.2, "wal_fpi": 10249, "idx_bytes": 129064960, "heap_bytes": 402890752, "idx_blks_read": 6852, "idx_blks_hit": 3363205, "checkpoints": 1}
+{"rows": 4000000, "seconds": 6.547, "rows_per_s": 152734.7, "wal_bytes_per_row": 224.5, "wal_fpi": 4, "idx_bytes": 157253632, "heap_bytes": 537182208, "idx_blks_read": 114865, "idx_blks_hit": 2699704, "checkpoints": 0}
+{"rows": 5000000, "seconds": 6.685, "rows_per_s": 149581.1, "wal_bytes_per_row": 373.9, "wal_fpi": 19664, "idx_bytes": 203849728, "heap_bytes": 671481856, "idx_blks_read": 277374, "idx_blks_hit": 2850924, "checkpoints": 1}
+{"rows": 6000000, "seconds": 8.04, "rows_per_s": 124371.9, "wal_bytes_per_row": 415.3, "wal_fpi": 29582, "idx_bytes": 256008192, "heap_bytes": 805773312, "idx_blks_read": 440334, "idx_blks_hit": 2602721, "checkpoints": 1}
+{"rows": 7000000, "seconds": 9.485, "rows_per_s": 105428.1, "wal_bytes_per_row": 426.2, "wal_fpi": 34769, "idx_bytes": 288079872, "heap_bytes": 940072960, "idx_blks_read": 510515, "idx_blks_hit": 2377243, "checkpoints": 1}
+{"rows": 8000000, "seconds": 10.181, "rows_per_s": 98219.8, "wal_bytes_per_row": 454.8, "wal_fpi": 36961, "idx_bytes": 316145664, "heap_bytes": 1074364416, "idx_blks_read": 583033, "idx_blks_hit": 2450740, "checkpoints": 1}
+{"rows": 9000000, "seconds": 12.662, "rows_per_s": 78976.2, "wal_bytes_per_row": 728.0, "wal_fpi": 80140, "idx_bytes": 355360768, "heap_bytes": 1208655872, "idx_blks_read": 643106, "idx_blks_hit": 2483664, "checkpoints": 2}
+{"rows": 10000000, "seconds": 14.007, "rows_per_s": 71392.9, "wal_bytes_per_row": 1448.7, "wal_fpi": 155829, "idx_bytes": 408338432, "heap_bytes": 1342955520, "idx_blks_read": 688161, "idx_blks_hit": 2436187, "checkpoints": 1}
+{"rows": 11000000, "seconds": 13.678, "rows_per_s": 73112.0, "wal_bytes_per_row": 534.7, "wal_fpi": 50879, "idx_bytes": 463126528, "heap_bytes": 1477246976, "idx_blks_read": 690018, "idx_blks_hit": 2726351, "checkpoints": 1}
+{"rows": 12000000, "seconds": 17.634, "rows_per_s": 56707.6, "wal_bytes_per_row": 1194.5, "wal_fpi": 171242, "idx_bytes": 509648896, "heap_bytes": 1611546624, "idx_blks_read": 742622, "idx_blks_hit": 3280808, "checkpoints": 3}
+{"rows": 13000000, "seconds": 17.921, "rows_per_s": 55800.1, "wal_bytes_per_row": 1301.2, "wal_fpi": 191196, "idx_bytes": 545644544, "heap_bytes": 1745838080, "idx_blks_read": 768227, "idx_blks_hit": 3276726, "checkpoints": 3}
+{"rows": 14000000, "seconds": 17.061, "rows_per_s": 58613.8, "wal_bytes_per_row": 1364.0, "wal_fpi": 159524, "idx_bytes": 575414272, "heap_bytes": 1880137728, "idx_blks_read": 779349, "idx_blks_hit": 3260008, "checkpoints": 1}
+{"rows": 15000000, "seconds": 19.084, "rows_per_s": 52399.7, "wal_bytes_per_row": 1401.4, "wal_fpi": 202853, "idx_bytes": 604422144, "heap_bytes": 2014429184, "idx_blks_read": 763686, "idx_blks_hit": 3131222, "checkpoints": 3}
+{"rows": 16000000, "seconds": 21.616, "rows_per_s": 46263.1, "wal_bytes_per_row": 2360.8, "wal_fpi": 338373, "idx_bytes": 634978304, "heap_bytes": 2148728832, "idx_blks_read": 784802, "idx_blks_hit": 3158512, "checkpoints": 4}
+{"rows": 17000000, "seconds": 18.863, "rows_per_s": 53014.7, "wal_bytes_per_row": 1536.4, "wal_fpi": 217037, "idx_bytes": 671891456, "heap_bytes": 2283020288, "idx_blks_read": 842370, "idx_blks_hit": 3350997, "checkpoints": 3}
+{"rows": 18000000, "seconds": 23.447, "rows_per_s": 42649.2, "wal_bytes_per_row": 2231.8, "wal_fpi": 335424, "idx_bytes": 715915264, "heap_bytes": 2417311744, "idx_blks_read": 799549, "idx_blks_hit": 3114918, "checkpoints": 5}
+{"rows": 19000000, "seconds": 22.291, "rows_per_s": 44860.4, "wal_bytes_per_row": 2913.3, "wal_fpi": 431321, "idx_bytes": 763846656, "heap_bytes": 2551611392, "idx_blks_read": 835189, "idx_blks_hit": 3200563, "checkpoints": 4}
+{"rows": 20000000, "seconds": 22.497, "rows_per_s": 44450.0, "wal_bytes_per_row": 2535.6, "wal_fpi": 391912, "idx_bytes": 816832512, "heap_bytes": 2685902848, "idx_blks_read": 842685, "idx_blks_hit": 3174285, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.06, "inserts": 816399, "inserts_per_s": 13593.0, "p50_ms": 1.652, "p99_ms": 25.12}
+s3 {"lookups": 100000, "seconds": 6.06, "lookups_per_s": 16507.6, "idx_blks_read": 91932, "idx_blks_hit": 308093}
+s4 {"records": 401566, "record_bytes": 48043535, "fpi_bytes": 701728312, "total_bytes": 749771847, "records_with_fpi": 120700, "rows": 200000, "fpi_share": 0.9359, "wal_bytes_per_row": 3748.9}
+host swapouts delta 0
+wrote uuidv4_r2
+### uuidv7 r2 11:01:49
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1197636, "inserts_per_s": 19959.1, "p50_ms": 1.47, "p99_ms": 3.478}
+{"rows": 1000000, "seconds": 3.659, "rows_per_s": 273269.3, "wal_bytes_per_row": 222.0, "wal_fpi": 45, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 1059393, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.763, "rows_per_s": 265759.9, "wal_bytes_per_row": 184.0, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 817381, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.79, "rows_per_s": 263832.1, "wal_bytes_per_row": 245.3, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 1089506, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.878, "rows_per_s": 257833.1, "wal_bytes_per_row": 247.6, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1099734, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.724, "rows_per_s": 268554.2, "wal_bytes_per_row": 238.8, "wal_fpi": 8, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 1060858, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.734, "rows_per_s": 267788.0, "wal_bytes_per_row": 183.1, "wal_fpi": 4, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 813291, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.948, "rows_per_s": 253299.5, "wal_bytes_per_row": 234.4, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 1041419, "checkpoints": 1}
+{"rows": 8000000, "seconds": 3.716, "rows_per_s": 269080.0, "wal_bytes_per_row": 248.5, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1103824, "checkpoints": 0}
+{"rows": 9000000, "seconds": 4.0, "rows_per_s": 249986.3, "wal_bytes_per_row": 237.0, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1052677, "checkpoints": 0}
+{"rows": 10000000, "seconds": 5.488, "rows_per_s": 182230.2, "wal_bytes_per_row": 261.4, "wal_fpi": 11, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 1161110, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.47, "rows_per_s": 223711.8, "wal_bytes_per_row": 204.5, "wal_fpi": 3, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 908434, "checkpoints": 1}
+{"rows": 12000000, "seconds": 4.651, "rows_per_s": 214987.3, "wal_bytes_per_row": 254.5, "wal_fpi": 9, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 1130419, "checkpoints": 0}
+{"rows": 13000000, "seconds": 4.96, "rows_per_s": 201593.4, "wal_bytes_per_row": 231.0, "wal_fpi": 8, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 1026077, "checkpoints": 1}
+{"rows": 14000000, "seconds": 5.304, "rows_per_s": 188543.8, "wal_bytes_per_row": 214.9, "wal_fpi": 4, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 954468, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.203, "rows_per_s": 237927.7, "wal_bytes_per_row": 220.2, "wal_fpi": 7, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 977996, "checkpoints": 0}
+{"rows": 16000000, "seconds": 4.41, "rows_per_s": 226764.1, "wal_bytes_per_row": 213.5, "wal_fpi": 8, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 950556, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.288, "rows_per_s": 233211.5, "wal_bytes_per_row": 263.7, "wal_fpi": 5, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 1180117, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.344, "rows_per_s": 230213.7, "wal_bytes_per_row": 219.0, "wal_fpi": 8, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 980162, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.329, "rows_per_s": 231004.5, "wal_bytes_per_row": 205.0, "wal_fpi": 7, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 917297, "checkpoints": 1}
+{"rows": 20000000, "seconds": 5.896, "rows_per_s": 169620.0, "wal_bytes_per_row": 244.1, "wal_fpi": 4, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 1092516, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1060822, "inserts_per_s": 17679.0, "p50_ms": 1.563, "p99_ms": 5.788}
+s3 {"lookups": 100000, "seconds": 5.04, "lookups_per_s": 19835.7, "idx_blks_read": 22584, "idx_blks_hit": 377424}
+s4 {"records": 400971, "record_bytes": 46052559, "fpi_bytes": 25332, "total_bytes": 46077891, "records_with_fpi": 5, "rows": 200000, "fpi_share": 0.0005, "wal_bytes_per_row": 230.4}
+host swapouts delta 0
+wrote uuidv7_r2
+### uuidv4 r3 11:05:29
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1133621, "inserts_per_s": 18892.7, "p50_ms": 1.527, "p99_ms": 4.304}
+{"rows": 1000000, "seconds": 4.94, "rows_per_s": 202433.5, "wal_bytes_per_row": 218.6, "wal_fpi": 48, "idx_bytes": 39239680, "heap_bytes": 134299648, "idx_blks_read": 76, "idx_blks_hit": 2619693, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.266, "rows_per_s": 189893.0, "wal_bytes_per_row": 237.6, "wal_fpi": 4, "idx_bytes": 79093760, "heap_bytes": 268591104, "idx_blks_read": 448, "idx_blks_hit": 2922050, "checkpoints": 0}
+{"rows": 3000000, "seconds": 5.426, "rows_per_s": 184307.8, "wal_bytes_per_row": 334.6, "wal_fpi": 10546, "idx_bytes": 126894080, "heap_bytes": 402890752, "idx_blks_read": 5469, "idx_blks_hit": 3313027, "checkpoints": 1}
+{"rows": 4000000, "seconds": 6.636, "rows_per_s": 150690.5, "wal_bytes_per_row": 226.8, "wal_fpi": 4, "idx_bytes": 159178752, "heap_bytes": 537182208, "idx_blks_read": 107902, "idx_blks_hit": 2719469, "checkpoints": 0}
+{"rows": 5000000, "seconds": 7.774, "rows_per_s": 128632.8, "wal_bytes_per_row": 370.0, "wal_fpi": 20096, "idx_bytes": 205012992, "heap_bytes": 671481856, "idx_blks_read": 282528, "idx_blks_hit": 2794637, "checkpoints": 1}
+{"rows": 6000000, "seconds": 8.072, "rows_per_s": 123882.0, "wal_bytes_per_row": 399.4, "wal_fpi": 27084, "idx_bytes": 252411904, "heap_bytes": 805773312, "idx_blks_read": 429029, "idx_blks_hit": 2579730, "checkpoints": 1}
+{"rows": 7000000, "seconds": 10.631, "rows_per_s": 94063.0, "wal_bytes_per_row": 463.6, "wal_fpi": 36672, "idx_bytes": 285974528, "heap_bytes": 940072960, "idx_blks_read": 561430, "idx_blks_hit": 2642416, "checkpoints": 1}
+{"rows": 8000000, "seconds": 11.448, "rows_per_s": 87351.5, "wal_bytes_per_row": 612.5, "wal_fpi": 64844, "idx_bytes": 319545344, "heap_bytes": 1074364416, "idx_blks_read": 562402, "idx_blks_hit": 2352526, "checkpoints": 2}
+{"rows": 9000000, "seconds": 12.021, "rows_per_s": 83189.9, "wal_bytes_per_row": 1440.8, "wal_fpi": 158166, "idx_bytes": 361373696, "heap_bytes": 1208655872, "idx_blks_read": 635884, "idx_blks_hit": 2431467, "checkpoints": 1}
+{"rows": 10000000, "seconds": 11.723, "rows_per_s": 85304.4, "wal_bytes_per_row": 492.7, "wal_fpi": 45204, "idx_bytes": 409886720, "heap_bytes": 1342955520, "idx_blks_read": 616817, "idx_blks_hit": 2184103, "checkpoints": 1}
+{"rows": 11000000, "seconds": 12.719, "rows_per_s": 78623.2, "wal_bytes_per_row": 553.7, "wal_fpi": 52159, "idx_bytes": 459161600, "heap_bytes": 1477246976, "idx_blks_read": 732436, "idx_blks_hit": 2899733, "checkpoints": 1}
+{"rows": 12000000, "seconds": 16.47, "rows_per_s": 60717.5, "wal_bytes_per_row": 1131.6, "wal_fpi": 158134, "idx_bytes": 503259136, "heap_bytes": 1611546624, "idx_blks_read": 737548, "idx_blks_hit": 3277333, "checkpoints": 3}
+{"rows": 13000000, "seconds": 17.242, "rows_per_s": 57998.0, "wal_bytes_per_row": 2030.7, "wal_fpi": 276687, "idx_bytes": 539836416, "heap_bytes": 1745838080, "idx_blks_read": 761574, "idx_blks_hit": 3263454, "checkpoints": 3}
+{"rows": 14000000, "seconds": 16.05, "rows_per_s": 62305.0, "wal_bytes_per_row": 731.3, "wal_fpi": 86481, "idx_bytes": 571736064, "heap_bytes": 1880137728, "idx_blks_read": 785279, "idx_blks_hit": 3306704, "checkpoints": 1}
+{"rows": 15000000, "seconds": 17.705, "rows_per_s": 56480.4, "wal_bytes_per_row": 1207.9, "wal_fpi": 166420, "idx_bytes": 604798976, "heap_bytes": 2014429184, "idx_blks_read": 794780, "idx_blks_hit": 3261403, "checkpoints": 3}
+{"rows": 16000000, "seconds": 24.941, "rows_per_s": 40094.5, "wal_bytes_per_row": 2600.1, "wal_fpi": 378458, "idx_bytes": 640950272, "heap_bytes": 2148728832, "idx_blks_read": 793349, "idx_blks_hit": 3191451, "checkpoints": 4}
+{"rows": 17000000, "seconds": 25.7, "rows_per_s": 38910.3, "wal_bytes_per_row": 1404.9, "wal_fpi": 199123, "idx_bytes": 680239104, "heap_bytes": 2283020288, "idx_blks_read": 797490, "idx_blks_hit": 3163997, "checkpoints": 3}
+{"rows": 18000000, "seconds": 26.159, "rows_per_s": 38227.7, "wal_bytes_per_row": 2936.8, "wal_fpi": 439742, "idx_bytes": 724598784, "heap_bytes": 2417311744, "idx_blks_read": 845851, "idx_blks_hit": 3285256, "checkpoints": 5}
+{"rows": 19000000, "seconds": 24.6, "rows_per_s": 40650.0, "wal_bytes_per_row": 2167.3, "wal_fpi": 330387, "idx_bytes": 770801664, "heap_bytes": 2551611392, "idx_blks_read": 828417, "idx_blks_hit": 3170831, "checkpoints": 4}
+{"rows": 20000000, "seconds": 37.606, "rows_per_s": 26591.7, "wal_bytes_per_row": 2787.6, "wal_fpi": 438141, "idx_bytes": 820363264, "heap_bytes": 2685902848, "idx_blks_read": 839010, "idx_blks_hit": 3149021, "checkpoints": 6}
+s2b {"clients": 32, "seconds": 60.02, "inserts": 540784, "inserts_per_s": 9010.6, "p50_ms": 2.065, "p99_ms": 36.25}
+s3 {"lookups": 100000, "seconds": 7.65, "lookups_per_s": 13075.9, "idx_blks_read": 91610, "idx_blks_hit": 308398}
+s4 {"records": 401409, "record_bytes": 48048779, "fpi_bytes": 528704436, "total_bytes": 576753215, "records_with_fpi": 91624, "rows": 200000, "fpi_share": 0.9167, "wal_bytes_per_row": 2883.8}
+host swapouts delta 0
+wrote uuidv4_r3
+### uuidv4 r4 11:12:55
+s2a {"clients": 32, "seconds": 60.01, "inserts": 1123173, "inserts_per_s": 18717.3, "p50_ms": 1.526, "p99_ms": 4.707}
+{"rows": 1000000, "seconds": 4.889, "rows_per_s": 204524.1, "wal_bytes_per_row": 224.5, "wal_fpi": 46, "idx_bytes": 39403520, "heap_bytes": 134299648, "idx_blks_read": 105, "idx_blks_hit": 2691148, "checkpoints": 0}
+{"rows": 2000000, "seconds": 5.013, "rows_per_s": 199469.4, "wal_bytes_per_row": 241.5, "wal_fpi": 4, "idx_bytes": 79110144, "heap_bytes": 268591104, "idx_blks_read": 468, "idx_blks_hit": 2970181, "checkpoints": 0}
+{"rows": 3000000, "seconds": 5.184, "rows_per_s": 192891.5, "wal_bytes_per_row": 304.4, "wal_fpi": 10489, "idx_bytes": 128172032, "heap_bytes": 402890752, "idx_blks_read": 3143, "idx_blks_hit": 2936006, "checkpoints": 1}
+{"rows": 4000000, "seconds": 6.396, "rows_per_s": 156344.0, "wal_bytes_per_row": 270.1, "wal_fpi": 5, "idx_bytes": 158777344, "heap_bytes": 537182208, "idx_blks_read": 141231, "idx_blks_hit": 3221717, "checkpoints": 0}
+{"rows": 5000000, "seconds": 7.345, "rows_per_s": 136147.4, "wal_bytes_per_row": 351.9, "wal_fpi": 20013, "idx_bytes": 201842688, "heap_bytes": 671481856, "idx_blks_read": 262623, "idx_blks_hit": 2597166, "checkpoints": 1}
+{"rows": 6000000, "seconds": 7.624, "rows_per_s": 131158.0, "wal_bytes_per_row": 333.8, "wal_fpi": 16950, "idx_bytes": 254697472, "heap_bytes": 805773312, "idx_blks_read": 403162, "idx_blks_hit": 2453244, "checkpoints": 1}
+{"rows": 7000000, "seconds": 9.617, "rows_per_s": 103987.5, "wal_bytes_per_row": 520.8, "wal_fpi": 47718, "idx_bytes": 291405824, "heap_bytes": 940072960, "idx_blks_read": 563843, "idx_blks_hit": 2623083, "checkpoints": 1}
+{"rows": 8000000, "seconds": 11.403, "rows_per_s": 87694.7, "wal_bytes_per_row": 449.3, "wal_fpi": 37375, "idx_bytes": 319012864, "heap_bytes": 1074364416, "idx_blks_read": 574627, "idx_blks_hit": 2389981, "checkpoints": 1}
+{"rows": 9000000, "seconds": 13.551, "rows_per_s": 73794.1, "wal_bytes_per_row": 726.2, "wal_fpi": 80118, "idx_bytes": 354877440, "heap_bytes": 1208655872, "idx_blks_read": 652239, "idx_blks_hit": 2503882, "checkpoints": 2}
+{"rows": 10000000, "seconds": 14.429, "rows_per_s": 69305.7, "wal_bytes_per_row": 1437.4, "wal_fpi": 154982, "idx_bytes": 404013056, "heap_bytes": 1342955520, "idx_blks_read": 663303, "idx_blks_hit": 2366756, "checkpoints": 1}
+{"rows": 11000000, "seconds": 13.775, "rows_per_s": 72597.5, "wal_bytes_per_row": 531.8, "wal_fpi": 50653, "idx_bytes": 458072064, "heap_bytes": 1477246976, "idx_blks_read": 675989, "idx_blks_hit": 2455205, "checkpoints": 1}
+{"rows": 12000000, "seconds": 29.662, "rows_per_s": 33713.2, "wal_bytes_per_row": 1499.8, "wal_fpi": 223497, "idx_bytes": 507437056, "heap_bytes": 1611546624, "idx_blks_read": 754796, "idx_blks_hit": 3341653, "checkpoints": 4}
+{"rows": 13000000, "seconds": 24.522, "rows_per_s": 40780.1, "wal_bytes_per_row": 1310.5, "wal_fpi": 152080, "idx_bytes": 548585472, "heap_bytes": 1745838080, "idx_blks_read": 773042, "idx_blks_hit": 3305213, "checkpoints": 1}
+{"rows": 14000000, "seconds": 25.862, "rows_per_s": 38667.3, "wal_bytes_per_row": 1728.0, "wal_fpi": 249073, "idx_bytes": 581877760, "heap_bytes": 1880137728, "idx_blks_read": 764377, "idx_blks_hit": 3179652, "checkpoints": 4}
+{"rows": 15000000, "seconds": 21.558, "rows_per_s": 46386.7, "wal_bytes_per_row": 976.4, "wal_fpi": 131262, "idx_bytes": 609673216, "heap_bytes": 2014429184, "idx_blks_read": 774670, "idx_blks_hit": 3172075, "checkpoints": 1}
+{"rows": 16000000, "seconds": 25.046, "rows_per_s": 39925.9, "wal_bytes_per_row": 1408.2, "wal_fpi": 199842, "idx_bytes": 639827968, "heap_bytes": 2148728832, "idx_blks_read": 810156, "idx_blks_hit": 3261291, "checkpoints": 3}
+{"rows": 17000000, "seconds": 26.6, "rows_per_s": 37594.7, "wal_bytes_per_row": 2417.3, "wal_fpi": 351771, "idx_bytes": 673587200, "heap_bytes": 2283020288, "idx_blks_read": 796044, "idx_blks_hit": 3152017, "checkpoints": 4}
+{"rows": 18000000, "seconds": 22.425, "rows_per_s": 44594.0, "wal_bytes_per_row": 1706.2, "wal_fpi": 247825, "idx_bytes": 713105408, "heap_bytes": 2417311744, "idx_blks_read": 811268, "idx_blks_hit": 3170304, "checkpoints": 4}
+{"rows": 19000000, "seconds": 25.562, "rows_per_s": 39120.8, "wal_bytes_per_row": 3180.3, "wal_fpi": 477364, "idx_bytes": 759226368, "heap_bytes": 2551611392, "idx_blks_read": 835386, "idx_blks_hit": 3203930, "checkpoints": 5}
+{"rows": 20000000, "seconds": 22.653, "rows_per_s": 44144.2, "wal_bytes_per_row": 2399.3, "wal_fpi": 366821, "idx_bytes": 809852928, "heap_bytes": 2685902848, "idx_blks_read": 842435, "idx_blks_hit": 3185914, "checkpoints": 5}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 689016, "inserts_per_s": 11481.3, "p50_ms": 1.787, "p99_ms": 29.077}
+s3 {"lookups": 100000, "seconds": 6.66, "lookups_per_s": 15021.3, "idx_blks_read": 91599, "idx_blks_hit": 308409}
+s4 {"records": 401476, "record_bytes": 48335667, "fpi_bytes": 520745392, "total_bytes": 569081059, "records_with_fpi": 89563, "rows": 200000, "fpi_share": 0.9151, "wal_bytes_per_row": 2845.4}
+host swapouts delta 0
+wrote uuidv4_r4
+### uuidv7 r4 11:20:40
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1154536, "inserts_per_s": 19241.1, "p50_ms": 1.499, "p99_ms": 4.265}
+{"rows": 1000000, "seconds": 3.859, "rows_per_s": 259165.3, "wal_bytes_per_row": 207.0, "wal_fpi": 47, "idx_bytes": 31563776, "heap_bytes": 134299648, "idx_blks_read": 1, "idx_blks_hit": 992898, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.856, "rows_per_s": 259356.2, "wal_bytes_per_row": 240.2, "wal_fpi": 4, "idx_bytes": 63102976, "heap_bytes": 268591104, "idx_blks_read": 0, "idx_blks_hit": 1066996, "checkpoints": 0}
+{"rows": 3000000, "seconds": 4.101, "rows_per_s": 243863.9, "wal_bytes_per_row": 223.4, "wal_fpi": 8, "idx_bytes": 94642176, "heap_bytes": 402890752, "idx_blks_read": 0, "idx_blks_hit": 992320, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.924, "rows_per_s": 254827.9, "wal_bytes_per_row": 238.8, "wal_fpi": 4, "idx_bytes": 126181376, "heap_bytes": 537182208, "idx_blks_read": 0, "idx_blks_hit": 1060857, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.035, "rows_per_s": 247860.3, "wal_bytes_per_row": 234.9, "wal_fpi": 9, "idx_bytes": 157720576, "heap_bytes": 671481856, "idx_blks_read": 0, "idx_blks_hit": 1043467, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.768, "rows_per_s": 265369.8, "wal_bytes_per_row": 185.4, "wal_fpi": 3, "idx_bytes": 189267968, "heap_bytes": 805773312, "idx_blks_read": 0, "idx_blks_hit": 823519, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.802, "rows_per_s": 263023.7, "wal_bytes_per_row": 243.0, "wal_fpi": 4, "idx_bytes": 220807168, "heap_bytes": 940072960, "idx_blks_read": 0, "idx_blks_hit": 1079272, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.723, "rows_per_s": 268568.1, "wal_bytes_per_row": 248.8, "wal_fpi": 8, "idx_bytes": 252346368, "heap_bytes": 1074364416, "idx_blks_read": 0, "idx_blks_hit": 1104849, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.125, "rows_per_s": 242452.8, "wal_bytes_per_row": 225.9, "wal_fpi": 4, "idx_bytes": 283885568, "heap_bytes": 1208655872, "idx_blks_read": 0, "idx_blks_hit": 1003572, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.046, "rows_per_s": 247144.3, "wal_bytes_per_row": 233.8, "wal_fpi": 8, "idx_bytes": 315432960, "heap_bytes": 1342955520, "idx_blks_read": 0, "idx_blks_hit": 1038353, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.599, "rows_per_s": 217452.4, "wal_bytes_per_row": 247.8, "wal_fpi": 5, "idx_bytes": 346972160, "heap_bytes": 1477246976, "idx_blks_read": 0, "idx_blks_hit": 1100752, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.223, "rows_per_s": 236812.3, "wal_bytes_per_row": 219.0, "wal_fpi": 8, "idx_bytes": 378503168, "heap_bytes": 1611546624, "idx_blks_read": 0, "idx_blks_hit": 972882, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.626, "rows_per_s": 216192.0, "wal_bytes_per_row": 200.8, "wal_fpi": 7, "idx_bytes": 410050560, "heap_bytes": 1745838080, "idx_blks_read": 0, "idx_blks_hit": 892063, "checkpoints": 1}
+{"rows": 14000000, "seconds": 4.344, "rows_per_s": 230214.7, "wal_bytes_per_row": 266.9, "wal_fpi": 5, "idx_bytes": 441589760, "heap_bytes": 1880137728, "idx_blks_read": 0, "idx_blks_hit": 1185667, "checkpoints": 0}
+{"rows": 15000000, "seconds": 4.448, "rows_per_s": 224796.3, "wal_bytes_per_row": 205.7, "wal_fpi": 7, "idx_bytes": 473137152, "heap_bytes": 2014429184, "idx_blks_read": 0, "idx_blks_hit": 913543, "checkpoints": 1}
+{"rows": 16000000, "seconds": 4.868, "rows_per_s": 205416.4, "wal_bytes_per_row": 249.9, "wal_fpi": 9, "idx_bytes": 504692736, "heap_bytes": 2148728832, "idx_blks_read": 1, "idx_blks_hit": 1113207, "checkpoints": 1}
+{"rows": 17000000, "seconds": 4.707, "rows_per_s": 212466.1, "wal_bytes_per_row": 186.8, "wal_fpi": 3, "idx_bytes": 536223744, "heap_bytes": 2283020288, "idx_blks_read": 0, "idx_blks_hit": 835872, "checkpoints": 0}
+{"rows": 18000000, "seconds": 4.482, "rows_per_s": 223106.9, "wal_bytes_per_row": 261.2, "wal_fpi": 9, "idx_bytes": 567771136, "heap_bytes": 2417311744, "idx_blks_read": 0, "idx_blks_hit": 1168781, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.538, "rows_per_s": 220353.9, "wal_bytes_per_row": 202.7, "wal_fpi": 7, "idx_bytes": 599310336, "heap_bytes": 2551611392, "idx_blks_read": 0, "idx_blks_hit": 906993, "checkpoints": 1}
+{"rows": 20000000, "seconds": 4.37, "rows_per_s": 228846.7, "wal_bytes_per_row": 281.0, "wal_fpi": 5, "idx_bytes": 630857728, "heap_bytes": 2685902848, "idx_blks_read": 0, "idx_blks_hit": 1257414, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.0, "inserts": 1069532, "inserts_per_s": 17824.3, "p50_ms": 1.554, "p99_ms": 5.536}
+s3 {"lookups": 100000, "seconds": 4.95, "lookups_per_s": 20218.1, "idx_blks_read": 22519, "idx_blks_hit": 377489}
+s4 {"records": 400975, "record_bytes": 46055389, "fpi_bytes": 49588, "total_bytes": 46104977, "records_with_fpi": 7, "rows": 200000, "fpi_share": 0.0011, "wal_bytes_per_row": 230.5}
+host swapouts delta 0
+wrote uuidv7_r4
+### bigint r4 11:24:19
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1219682, "inserts_per_s": 20326.4, "p50_ms": 1.465, "p99_ms": 3.317}
+{"rows": 1000000, "seconds": 3.999, "rows_per_s": 250067.1, "wal_bytes_per_row": 178.1, "wal_fpi": 50, "idx_bytes": 22487040, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 983424, "checkpoints": 0}
+{"rows": 2000000, "seconds": 3.486, "rows_per_s": 286843.9, "wal_bytes_per_row": 249.6, "wal_fpi": 4, "idx_bytes": 44941312, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1173947, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.348, "rows_per_s": 298702.3, "wal_bytes_per_row": 192.6, "wal_fpi": 7, "idx_bytes": 67403776, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 905613, "checkpoints": 1}
+{"rows": 4000000, "seconds": 3.402, "rows_per_s": 293946.9, "wal_bytes_per_row": 198.9, "wal_fpi": 4, "idx_bytes": 89858048, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 935092, "checkpoints": 0}
+{"rows": 5000000, "seconds": 3.43, "rows_per_s": 291518.3, "wal_bytes_per_row": 244.5, "wal_fpi": 4, "idx_bytes": 112328704, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1149551, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.353, "rows_per_s": 298245.0, "wal_bytes_per_row": 194.1, "wal_fpi": 7, "idx_bytes": 134791168, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 912733, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.358, "rows_per_s": 297773.1, "wal_bytes_per_row": 201.2, "wal_fpi": 4, "idx_bytes": 157245440, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 946267, "checkpoints": 0}
+{"rows": 8000000, "seconds": 3.227, "rows_per_s": 309843.9, "wal_bytes_per_row": 258.1, "wal_fpi": 9, "idx_bytes": 179707904, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 1213589, "checkpoints": 1}
+{"rows": 9000000, "seconds": 3.428, "rows_per_s": 291732.5, "wal_bytes_per_row": 195.6, "wal_fpi": 3, "idx_bytes": 202170368, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 919841, "checkpoints": 0}
+{"rows": 10000000, "seconds": 3.33, "rows_per_s": 300289.5, "wal_bytes_per_row": 188.5, "wal_fpi": 3, "idx_bytes": 224632832, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 886306, "checkpoints": 1}
+{"rows": 11000000, "seconds": 3.421, "rows_per_s": 292293.8, "wal_bytes_per_row": 252.9, "wal_fpi": 9, "idx_bytes": 247095296, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1189187, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.235, "rows_per_s": 236107.3, "wal_bytes_per_row": 203.4, "wal_fpi": 3, "idx_bytes": 269549568, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 956441, "checkpoints": 1}
+{"rows": 13000000, "seconds": 3.578, "rows_per_s": 279508.6, "wal_bytes_per_row": 243.2, "wal_fpi": 8, "idx_bytes": 292020224, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1143449, "checkpoints": 0}
+{"rows": 14000000, "seconds": 4.031, "rows_per_s": 248097.3, "wal_bytes_per_row": 219.6, "wal_fpi": 8, "idx_bytes": 314474496, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1032666, "checkpoints": 1}
+{"rows": 15000000, "seconds": 3.732, "rows_per_s": 267963.6, "wal_bytes_per_row": 177.0, "wal_fpi": 3, "idx_bytes": 336936960, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 832436, "checkpoints": 0}
+{"rows": 16000000, "seconds": 3.929, "rows_per_s": 254498.1, "wal_bytes_per_row": 230.6, "wal_fpi": 8, "idx_bytes": 359391232, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1084500, "checkpoints": 1}
+{"rows": 17000000, "seconds": 3.749, "rows_per_s": 266737.2, "wal_bytes_per_row": 226.9, "wal_fpi": 4, "idx_bytes": 381853696, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1067224, "checkpoints": 0}
+{"rows": 18000000, "seconds": 3.533, "rows_per_s": 283015.3, "wal_bytes_per_row": 177.3, "wal_fpi": 8, "idx_bytes": 404324352, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 833454, "checkpoints": 1}
+{"rows": 19000000, "seconds": 3.52, "rows_per_s": 284097.9, "wal_bytes_per_row": 244.9, "wal_fpi": 8, "idx_bytes": 426778624, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1151581, "checkpoints": 1}
+{"rows": 20000000, "seconds": 3.587, "rows_per_s": 278813.0, "wal_bytes_per_row": 244.2, "wal_fpi": 4, "idx_bytes": 449241088, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1148539, "checkpoints": 0}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 1140075, "inserts_per_s": 18999.4, "p50_ms": 1.514, "p99_ms": 4.153}
+s3 {"lookups": 100000, "seconds": 4.9, "lookups_per_s": 20415.2, "idx_blks_read": 9604, "idx_blks_hit": 290404}
+s4 {"records": 406813, "record_bytes": 43222534, "fpi_bytes": 24576, "total_bytes": 43247110, "records_with_fpi": 3, "rows": 200000, "fpi_share": 0.0006, "wal_bytes_per_row": 216.2}
+host swapouts delta 0
+wrote bigint_r4
+### snowflake r4 11:27:43
+s2a {"clients": 32, "seconds": 60.0, "inserts": 1155589, "inserts_per_s": 19258.7, "p50_ms": 1.504, "p99_ms": 4.285}
+{"rows": 1000000, "seconds": 3.959, "rows_per_s": 252615.1, "wal_bytes_per_row": 180.5, "wal_fpi": 51, "idx_bytes": 22978560, "heap_bytes": 126033920, "idx_blks_read": 1, "idx_blks_hit": 1003553, "checkpoints": 0}
+{"rows": 2000000, "seconds": 4.405, "rows_per_s": 227027.2, "wal_bytes_per_row": 249.8, "wal_fpi": 4, "idx_bytes": 45981696, "heap_bytes": 252067840, "idx_blks_read": 0, "idx_blks_hit": 1197006, "checkpoints": 0}
+{"rows": 3000000, "seconds": 3.837, "rows_per_s": 260590.3, "wal_bytes_per_row": 169.5, "wal_fpi": 7, "idx_bytes": 68968448, "heap_bytes": 378093568, "idx_blks_read": 0, "idx_blks_hit": 811738, "checkpoints": 1}
+{"rows": 4000000, "seconds": 4.038, "rows_per_s": 247656.0, "wal_bytes_per_row": 224.9, "wal_fpi": 4, "idx_bytes": 91971584, "heap_bytes": 504127488, "idx_blks_read": 0, "idx_blks_hit": 1081278, "checkpoints": 0}
+{"rows": 5000000, "seconds": 4.001, "rows_per_s": 249958.4, "wal_bytes_per_row": 209.9, "wal_fpi": 4, "idx_bytes": 115032064, "heap_bytes": 630161408, "idx_blks_read": 0, "idx_blks_hit": 1007013, "checkpoints": 1}
+{"rows": 6000000, "seconds": 3.884, "rows_per_s": 257479.4, "wal_bytes_per_row": 220.1, "wal_fpi": 6, "idx_bytes": 138067968, "heap_bytes": 756187136, "idx_blks_read": 0, "idx_blks_hit": 1056441, "checkpoints": 0}
+{"rows": 7000000, "seconds": 3.921, "rows_per_s": 255031.9, "wal_bytes_per_row": 222.1, "wal_fpi": 4, "idx_bytes": 161103872, "heap_bytes": 882221056, "idx_blks_read": 0, "idx_blks_hit": 1065060, "checkpoints": 0}
+{"rows": 8000000, "seconds": 4.194, "rows_per_s": 238413.2, "wal_bytes_per_row": 205.2, "wal_fpi": 8, "idx_bytes": 184139776, "heap_bytes": 1008246784, "idx_blks_read": 0, "idx_blks_hit": 981069, "checkpoints": 1}
+{"rows": 9000000, "seconds": 4.082, "rows_per_s": 245001.8, "wal_bytes_per_row": 216.2, "wal_fpi": 4, "idx_bytes": 207093760, "heap_bytes": 1134280704, "idx_blks_read": 0, "idx_blks_hit": 1033940, "checkpoints": 0}
+{"rows": 10000000, "seconds": 4.385, "rows_per_s": 228045.8, "wal_bytes_per_row": 251.1, "wal_fpi": 10, "idx_bytes": 230088704, "heap_bytes": 1260314624, "idx_blks_read": 0, "idx_blks_hit": 1203374, "checkpoints": 1}
+{"rows": 11000000, "seconds": 4.195, "rows_per_s": 238362.8, "wal_bytes_per_row": 208.9, "wal_fpi": 4, "idx_bytes": 253091840, "heap_bytes": 1386340352, "idx_blks_read": 0, "idx_blks_hit": 1001032, "checkpoints": 0}
+{"rows": 12000000, "seconds": 4.181, "rows_per_s": 239188.0, "wal_bytes_per_row": 207.4, "wal_fpi": 7, "idx_bytes": 276086784, "heap_bytes": 1512374272, "idx_blks_read": 0, "idx_blks_hit": 993278, "checkpoints": 1}
+{"rows": 13000000, "seconds": 4.173, "rows_per_s": 239615.4, "wal_bytes_per_row": 211.2, "wal_fpi": 4, "idx_bytes": 299122688, "heap_bytes": 1638400000, "idx_blks_read": 0, "idx_blks_hit": 1011729, "checkpoints": 0}
+{"rows": 14000000, "seconds": 4.101, "rows_per_s": 243869.6, "wal_bytes_per_row": 211.3, "wal_fpi": 8, "idx_bytes": 322134016, "heap_bytes": 1764433920, "idx_blks_read": 0, "idx_blks_hit": 1015103, "checkpoints": 1}
+{"rows": 15000000, "seconds": 4.357, "rows_per_s": 229540.5, "wal_bytes_per_row": 248.6, "wal_fpi": 8, "idx_bytes": 344981504, "heap_bytes": 1890467840, "idx_blks_read": 0, "idx_blks_hit": 1187963, "checkpoints": 1}
+{"rows": 16000000, "seconds": 5.544, "rows_per_s": 180365.4, "wal_bytes_per_row": 214.0, "wal_fpi": 4, "idx_bytes": 367943680, "heap_bytes": 2016493568, "idx_blks_read": 0, "idx_blks_hit": 1024151, "checkpoints": 0}
+{"rows": 17000000, "seconds": 4.482, "rows_per_s": 223094.7, "wal_bytes_per_row": 221.0, "wal_fpi": 8, "idx_bytes": 390930432, "heap_bytes": 2142527488, "idx_blks_read": 0, "idx_blks_hit": 1057290, "checkpoints": 1}
+{"rows": 18000000, "seconds": 4.478, "rows_per_s": 223329.2, "wal_bytes_per_row": 192.4, "wal_fpi": 3, "idx_bytes": 413917184, "heap_bytes": 2268561408, "idx_blks_read": 0, "idx_blks_hit": 921095, "checkpoints": 1}
+{"rows": 19000000, "seconds": 4.448, "rows_per_s": 224822.2, "wal_bytes_per_row": 244.6, "wal_fpi": 10, "idx_bytes": 436961280, "heap_bytes": 2394587136, "idx_blks_read": 0, "idx_blks_hit": 1172217, "checkpoints": 0}
+{"rows": 20000000, "seconds": 4.127, "rows_per_s": 242323.7, "wal_bytes_per_row": 211.3, "wal_fpi": 7, "idx_bytes": 459964416, "heap_bytes": 2520621056, "idx_blks_read": 0, "idx_blks_hit": 1011594, "checkpoints": 1}
+s2b {"clients": 32, "seconds": 60.01, "inserts": 1097718, "inserts_per_s": 18293.4, "p50_ms": 1.541, "p99_ms": 5.688}
+s3 {"lookups": 100000, "seconds": 5.77, "lookups_per_s": 17334.2, "idx_blks_read": 9574, "idx_blks_hit": 290434}
+s4 {"records": 406827, "record_bytes": 43284936, "fpi_bytes": 44852, "total_bytes": 43329788, "records_with_fpi": 7, "rows": 200000, "fpi_share": 0.001, "wal_bytes_per_row": 216.6}
+host swapouts delta 0
+wrote snowflake_r4
+### ALL DONE 11:31:22
