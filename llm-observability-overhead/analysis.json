@@ -1,0 +1,353 @@
+{
+ "n_runs": 57,
+ "setups": {
+  "phoenix-default": {
+   "steady": {
+    "n": 3,
+    "p50_ms": 212.07,
+    "p99_ms": 227.57,
+    "added_p50_ms": 6.38,
+    "added_p50_range": [
+     6.22,
+     7.23
+    ],
+    "added_p99_ms": 2.88,
+    "added_p99_range": [
+     2.01,
+     187.12
+    ],
+    "added_cpu_ms_per_call": 3.06,
+    "lost": 0,
+    "stack_mem_median_mb": 468,
+    "stack_mem_peak_mb": 471,
+    "stack_cpu_pct_median": 20.8
+   },
+   "outage": {
+    "n": 3,
+    "lost": 3,
+    "lost_range": [
+     2,
+     3
+    ],
+    "lost_share_of_window": 0.0,
+    "window_p99_ms": 36807.21,
+    "window_p99_range": [
+     36703.79,
+     37940.34
+    ],
+    "max_ms": 36810.15,
+    "errors": 8,
+    "wall_s": 120.18,
+    "flush_s": 0.0
+   },
+   "pause": {
+    "n": 3,
+    "lost": -1,
+    "lost_range": [
+     -1,
+     -1
+    ],
+    "lost_share_of_window": -0.0,
+    "window_p99_ms": 20065.95,
+    "window_p99_range": [
+     20031.52,
+     20076.69
+    ],
+    "max_ms": 50103.98,
+    "errors": 6,
+    "wall_s": 120.17,
+    "flush_s": 0.0
+   },
+   "kill": {
+    "n": 3,
+    "lost": 0,
+    "lost_range": [
+     0,
+     1
+    ],
+    "served": 602
+   }
+  },
+  "phoenix-batch": {
+   "steady": {
+    "n": 3,
+    "p50_ms": 205.95,
+    "p99_ms": 219.34,
+    "added_p50_ms": 0.89,
+    "added_p50_range": [
+     0.5,
+     1.07
+    ],
+    "added_p99_ms": 0.5,
+    "added_p99_range": [
+     -5.35,
+     8.01
+    ],
+    "added_cpu_ms_per_call": 0.99,
+    "lost": 0,
+    "stack_mem_median_mb": 453,
+    "stack_mem_peak_mb": 460,
+    "stack_cpu_pct_median": 1.0
+   },
+   "outage": {
+    "n": 3,
+    "lost": 1084,
+    "lost_range": [
+     1081,
+     1304
+    ],
+    "lost_share_of_window": 0.9,
+    "window_p99_ms": 221.94,
+    "window_p99_range": [
+     221.38,
+     226.23
+    ],
+    "max_ms": 285.51,
+    "errors": 0,
+    "wall_s": 120.16,
+    "flush_s": 0.03
+   },
+   "pause": {
+    "n": 3,
+    "lost": 100,
+    "lost_range": [
+     0,
+     101
+    ],
+    "lost_share_of_window": 0.08,
+    "window_p99_ms": 231.53,
+    "window_p99_range": [
+     225.59,
+     237.05
+    ],
+    "max_ms": 337.44,
+    "errors": 0,
+    "wall_s": 120.17,
+    "flush_s": 0.02
+   },
+   "kill": {
+    "n": 3,
+    "lost": 19,
+    "lost_range": [
+     15,
+     21
+    ],
+    "served": 602
+   }
+  },
+  "langfuse": {
+   "steady": {
+    "n": 3,
+    "p50_ms": 205.46,
+    "p99_ms": 232.9,
+    "added_p50_ms": 0.68,
+    "added_p50_range": [
+     0.55,
+     0.87
+    ],
+    "added_p99_ms": 1.95,
+    "added_p99_range": [
+     -21.69,
+     8.19
+    ],
+    "added_cpu_ms_per_call": 0.89,
+    "lost": 0,
+    "stack_mem_median_mb": 2748,
+    "stack_mem_peak_mb": 2776,
+    "stack_cpu_pct_median": 28.6
+   },
+   "outage": {
+    "n": 3,
+    "lost": 1390,
+    "lost_range": [
+     1276,
+     1414
+    ],
+    "lost_share_of_window": 1.16,
+    "window_p99_ms": 216.85,
+    "window_p99_range": [
+     214.17,
+     233.76
+    ],
+    "max_ms": 272.44,
+    "errors": 0,
+    "wall_s": 120.16,
+    "flush_s": 0.02
+   },
+   "pause": {
+    "n": 3,
+    "lost": 1105,
+    "lost_range": [
+     1004,
+     1106
+    ],
+    "lost_share_of_window": 0.92,
+    "window_p99_ms": 225.97,
+    "window_p99_range": [
+     213.66,
+     227.35
+    ],
+    "max_ms": 282.32,
+    "errors": 0,
+    "wall_s": 120.16,
+    "flush_s": 0.08
+   },
+   "kill": {
+    "n": 3,
+    "lost": 4,
+    "lost_range": [
+     2,
+     103
+    ],
+    "served": 602
+   }
+  },
+  "openlit": {
+   "steady": {
+    "n": 3,
+    "p50_ms": 208.46,
+    "p99_ms": 227.51,
+    "added_p50_ms": 2.18,
+    "added_p50_range": [
+     1.65,
+     2.37
+    ],
+    "added_p99_ms": 12.36,
+    "added_p99_range": [
+     9.31,
+     57.03
+    ],
+    "added_cpu_ms_per_call": 2.83,
+    "lost": 0,
+    "stack_mem_median_mb": 1392,
+    "stack_mem_peak_mb": 1464,
+    "stack_cpu_pct_median": 13.3
+   },
+   "outage": {
+    "n": 3,
+    "lost": 1077,
+    "lost_range": [
+     1060,
+     1096
+    ],
+    "lost_share_of_window": 0.9,
+    "window_p99_ms": 314.0,
+    "window_p99_range": [
+     236.16,
+     334.03
+    ],
+    "max_ms": 548.94,
+    "errors": 0,
+    "wall_s": 120.17,
+    "flush_s": 0.03
+   },
+   "pause": {
+    "n": 3,
+    "lost": 869,
+    "lost_range": [
+     869,
+     870
+    ],
+    "lost_share_of_window": 0.72,
+    "window_p99_ms": 241.61,
+    "window_p99_range": [
+     223.21,
+     309.32
+    ],
+    "max_ms": 310.24,
+    "errors": 0,
+    "wall_s": 120.17,
+    "flush_s": 0.05
+   },
+   "kill": {
+    "n": 3,
+    "lost": 29,
+    "lost_range": [
+     26,
+     31
+    ],
+    "served": 602
+   }
+  }
+ },
+ "baselines": {
+  "baseline@phoenix": {
+   "p50_ms": 205.38,
+   "p99_ms": 217.5,
+   "cpu_ms_per_call": 4.29,
+   "n": 3
+  },
+  "baseline@langfuse": {
+   "p50_ms": 204.91,
+   "p99_ms": 224.71,
+   "cpu_ms_per_call": 3.74,
+   "n": 3
+  },
+  "baseline@openlit": {
+   "p50_ms": 206.28,
+   "p99_ms": 216.55,
+   "cpu_ms_per_call": 5.08,
+   "n": 3
+  }
+ },
+ "hypotheses": {
+  "H1_every_sdk_under_5ms_p50_and_15ms_p99": {
+   "phoenix-default": [
+    6.38,
+    2.88
+   ],
+   "phoenix-batch": [
+    0.89,
+    0.5
+   ],
+   "langfuse": [
+    0.68,
+    1.95
+   ],
+   "openlit": [
+    2.18,
+    12.36
+   ],
+   "held": false
+  },
+  "H2_outage_latency_normal_and_50pct_lost": {
+   "window_p99_rise_ms": {
+    "phoenix-default": 36589.71,
+    "phoenix-batch": 4.439999999999998,
+    "langfuse": -7.860000000000014,
+    "openlit": 97.44999999999999
+   },
+   "lost_share": {
+    "phoenix-default": 0.0,
+    "phoenix-batch": 0.9,
+    "langfuse": 1.16,
+    "openlit": 0.9
+   },
+   "held": false
+  },
+  "H3_kill_loses_at_least_1": {
+   "phoenix-default": 0,
+   "phoenix-batch": 19,
+   "langfuse": 4,
+   "openlit": 29,
+   "held": false
+  },
+  "H4_pause_p99_rise_at_most_50ms": {
+   "rise_ms": {
+    "phoenix-default": 19848.45,
+    "phoenix-batch": 14.030000000000001,
+    "langfuse": 1.259999999999991,
+    "openlit": 25.060000000000002
+   },
+   "held": false
+  },
+  "H5_helicone_proxy": "not tested (Helicone not set up; see plan)",
+  "H6_langfuse_mem_3x_phoenix": {
+   "langfuse_mb": 2748,
+   "phoenix_mb": 453,
+   "ratio": 6.07,
+   "held": true
+  },
+  "headline_falsified": true
+ }
+}

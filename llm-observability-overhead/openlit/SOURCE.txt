@@ -1,0 +1,2 @@
+openlit repo commit c5e46fec20e33741b143ff0399962fb752729bc2
+openlit image ghcr.io/openlit/openlit@sha256:ccbd488310746cd6174659435917212856f16aacc0e520e4d78235baec3b7d4e version=2.2.0
