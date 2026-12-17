@@ -1,0 +1,17 @@
+{"python": "Python 3.14.11", "node": "v26.15.0", "docker": "29.9.2", "fastify_top": ["+-- @fastify/sse@0.6.4", "| +-- @fastify/error@4.3.0", "| +-- fastify-plugin@6.0.1"]}
+## probe ladder fastapi sse
+  load|fastapi|sse|100|r0: pass=True ttft p50/p99 26.6/136.1 ms gap p99 52.7 deliv 1.0000 err 0 inc 0 cpu 67% mem 65MB lg 12% fake 13% swap 28859->28843
+  load|fastapi|sse|1000|r0: pass=False ttft p50/p99 987.7/3426.6 ms gap p99 282.7 deliv 0.9472 err 0 inc 162 cpu 100% mem 140MB lg 19% fake 31% swap 28835->28940
+  load|fastapi|sse|2000|r0: pass=False ttft p50/p99 939.8/1428.1 ms gap p99 317 deliv 0.7881 err 1 inc 412 cpu 100% mem 156MB lg 19% fake 25% swap 28940->28924
+## probe ladder fastify sse
+  load|fastify|sse|100|r0: pass=True ttft p50/p99 21.8/43 ms gap p99 25.2 deliv 1.0000 err 0 inc 0 cpu 25% mem 56MB lg 11% fake 10% swap 28924->28924
+  load|fastify|sse|1000|r0: pass=False ttft p50/p99 185.7/620.5 ms gap p99 240.3 deliv 1.0000 err 0 inc 0 cpu 102% mem 135MB lg 25% fake 64% swap 28916->28916
+  load|fastify|sse|2000|r0: pass=False ttft p50/p99 934.6/32662.2 ms gap p99 257.4 deliv 0.9595 err 150 inc 134 cpu 103% mem 137MB lg 26% fake 77% swap 28916->28908
+## probe disconnect fastapi sse
+  disconnect|fastapi|sse|r0: pairs 200 extra chunks med 0.0 max 200 upstream ended +0.000881229s med (max +3.96153571s) completed-anyway 2/200 open-after 0
+## probe disconnect fastapi ws
+  disconnect|fastapi|ws|r0: pairs 200 extra chunks med 1.0 max 8 upstream ended +0.0221590835s med (max +0.177711986s) completed-anyway 0/200 open-after 0
+## probe disconnect fastify sse
+  disconnect|fastify|sse|r0: pairs 200 extra chunks med 1.0 max 2 upstream ended +0.019557125s med (max +0.025471583s) completed-anyway 0/200 open-after 0
+## probe disconnect fastify ws
+  disconnect|fastify|ws|r0: pairs 200 extra chunks med 200.0 max 208 upstream ended +4.0591038765s med (max +4.06129371s) completed-anyway 200/200 open-after 0

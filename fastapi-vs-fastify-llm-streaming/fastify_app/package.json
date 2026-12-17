@@ -1,0 +1,10 @@
+{
+  "name": "fastify-relay",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fastify": "5.12.10",
+    "@fastify/sse": "0.6.4",
+    "@fastify/websocket": "11.3.8"
+  }
+}

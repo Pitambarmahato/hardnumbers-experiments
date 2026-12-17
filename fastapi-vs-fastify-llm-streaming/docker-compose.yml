@@ -1,0 +1,32 @@
+name: hnstream
+x-limits: &nofile
+  ulimits:
+    nofile: {soft: 200000, hard: 200000}
+services:
+  fake-llm:
+    build: ./fake_llm
+    <<: *nofile
+    cpus: 2
+    mem_limit: 1g
+    ports: ["127.0.0.1:19090:9000"]
+  fastapi:
+    build: ./fastapi_app
+    <<: *nofile
+    cpus: 1
+    mem_limit: 1g
+    environment: {UPSTREAM: "http://fake-llm:9000/v1/chat/completions"}
+    profiles: [fastapi]
+  fastify:
+    build: ./fastify_app
+    <<: *nofile
+    cpus: 1
+    mem_limit: 1g
+    environment: {UPSTREAM: "http://fake-llm:9000/v1/chat/completions", NODE_ENV: production}
+    profiles: [fastify]
+  loadgen:
+    build: ./loadgen
+    <<: *nofile
+    cpus: 2
+    mem_limit: 2g
+    volumes: ["./results:/results"]
+    profiles: [tools]

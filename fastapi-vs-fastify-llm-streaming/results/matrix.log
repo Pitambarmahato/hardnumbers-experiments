@@ -1,0 +1,179 @@
+{"python": "Python 3.14.11", "node": "v26.15.0", "docker": "29.9.2", "fastify_top": ["+-- @fastify/sse@0.6.4", "| +-- @fastify/error@4.3.0", "| +-- fastify-plugin@6.0.1"]}
+### round 1 order [('fastapi', 'sse'), ('fastify', 'sse'), ('fastapi', 'ws'), ('fastify', 'ws')]
+  load|direct|upstream|50|r1: pass=True ttft p50/p99 20.8/21.6 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 4% fake 5% swap 5243->5243
+  load|direct|upstream|100|r1: pass=True ttft p50/p99 20.7/23.3 ms gap p99 21.9 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 8% fake 9% swap 5243->5243
+  load|direct|upstream|150|r1: pass=False ttft p50/p99 23.6/772.6 ms gap p99 626.5 deliv 1.0000 err 0 inc 3 cpu 0% mem 0MB lg 36% fake 70% swap 5243->8619
+STOP RULE: no-framework baseline failed at load|direct|upstream|150|r1
+{"python": "Python 3.14.11", "node": "v26.15.0", "docker": "29.9.2", "fastify_top": ["+-- @fastify/sse@0.6.4", "| +-- @fastify/error@4.3.0", "| +-- fastify-plugin@6.0.1"]}
+### round 1 order [('fastapi', 'sse'), ('fastify', 'sse'), ('fastapi', 'ws'), ('fastify', 'ws')]
+  load|direct|upstream|150|r1: pass=True ttft p50/p99 20.9/28.7 ms gap p99 29.2 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 19% fake 26% swap 8248->8176
+  load|direct|upstream|200|r1: pass=True ttft p50/p99 20.9/26.3 ms gap p99 24.9 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 21% fake 29% swap 8096->8080
+  load|direct|upstream|300|r1: pass=True ttft p50/p99 20.9/36.5 ms gap p99 28.5 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 26% fake 36% swap 8080->8064
+  load|direct|upstream|400|r1: pass=True ttft p50/p99 20.9/37.8 ms gap p99 29.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 35% fake 45% swap 8032->7907
+  load|direct|upstream|500|r1: pass=True ttft p50/p99 21/90.4 ms gap p99 53 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 38% fake 44% swap 7891->8153
+  load|direct|upstream|600|r1: pass=True ttft p50/p99 20.8/80.2 ms gap p99 21.8 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 45% fake 54% swap 8187->8313
+  load|direct|upstream|800|r1: pass=True ttft p50/p99 20.9/22.9 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 54% fake 62% swap 8327->8327
+  load|direct|upstream|1000|r1: pass=True ttft p50/p99 20.9/26 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 62% fake 71% swap 8356->8360
+  load|direct|upstream|1500|r1: pass=True ttft p50/p99 20.9/23.6 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 78% fake 88% swap 8360->8352
+  load|direct|upstream|2000|r1: pass=True ttft p50/p99 21/25.3 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 88% fake 101% swap 8352->8344
+## ladder fastapi sse r1
+  load|fastapi|sse|50|r1: pass=True ttft p50/p99 23.2/35.7 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 32% mem 88MB lg 6% fake 6% swap 8336->8320
+  load|fastapi|sse|100|r1: pass=True ttft p50/p99 22.6/29.1 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 48% mem 59MB lg 7% fake 7% swap 8320->8304
+  load|fastapi|sse|150|r1: pass=True ttft p50/p99 22.8/31.5 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 63% mem 65MB lg 10% fake 8% swap 8304->8304
+  load|fastapi|sse|200|r1: pass=True ttft p50/p99 27.6/191.6 ms gap p99 29.7 deliv 1.0000 err 0 inc 0 cpu 86% mem 71MB lg 13% fake 10% swap 8296->8240
+  load|fastapi|sse|300|r1: pass=True ttft p50/p99 186.2/296.5 ms gap p99 37.5 deliv 1.0000 err 0 inc 0 cpu 99% mem 79MB lg 21% fake 13% swap 8208->8200
+  load|fastapi|sse|400|r1: pass=True ttft p50/p99 260.1/300.2 ms gap p99 38.2 deliv 1.0000 err 0 inc 0 cpu 99% mem 92MB lg 27% fake 16% swap 8168->8152
+  load|fastapi|sse|500|r1: pass=False ttft p50/p99 336/560 ms gap p99 83.6 deliv 1.0000 err 0 inc 0 cpu 99% mem 107MB lg 26% fake 16% swap 8152->8144
+  load|fastapi|sse|600|r1: pass=True ttft p50/p99 393.2/490.4 ms gap p99 60 deliv 1.0000 err 0 inc 0 cpu 99% mem 116MB lg 27% fake 15% swap 8128->8120
+  load|fastapi|sse|800|r1: pass=False ttft p50/p99 545.9/685.7 ms gap p99 105.5 deliv 1.0000 err 0 inc 0 cpu 99% mem 139MB lg 27% fake 17% swap 8112->8112
+## ladder fastify sse r1
+  load|fastify|sse|50|r1: pass=True ttft p50/p99 22/25.1 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 15% mem 68MB lg 7% fake 7% swap 8112->8096
+  load|fastify|sse|100|r1: pass=True ttft p50/p99 21.8/24 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 26% mem 57MB lg 14% fake 11% swap 8088->8080
+  load|fastify|sse|150|r1: pass=True ttft p50/p99 21.7/47.4 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 35% mem 61MB lg 17% fake 13% swap 8080->8072
+  load|fastify|sse|200|r1: pass=True ttft p50/p99 21.5/26.1 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 42% mem 65MB lg 20% fake 14% swap 8132->8132
+  load|fastify|sse|300|r1: pass=True ttft p50/p99 21.5/38 ms gap p99 23.2 deliv 1.0000 err 0 inc 0 cpu 51% mem 74MB lg 24% fake 17% swap 8132->8108
+  load|fastify|sse|400|r1: pass=True ttft p50/p99 21.6/66.1 ms gap p99 27.7 deliv 1.0000 err 0 inc 0 cpu 62% mem 80MB lg 27% fake 19% swap 8108->8100
+  load|fastify|sse|500|r1: pass=True ttft p50/p99 21.8/55.4 ms gap p99 31.4 deliv 1.0000 err 0 inc 0 cpu 78% mem 88MB lg 35% fake 23% swap 8100->8092
+  load|fastify|sse|600|r1: pass=True ttft p50/p99 23.1/91.7 ms gap p99 48.3 deliv 1.0000 err 0 inc 0 cpu 100% mem 96MB lg 43% fake 26% swap 8092->8084
+  load|fastify|sse|800|r1: pass=True ttft p50/p99 77/183.3 ms gap p99 103.6 deliv 1.0000 err 0 inc 0 cpu 101% mem 128MB lg 39% fake 33% swap 8084->8076
+  load|fastify|sse|1000|r1: pass=True ttft p50/p99 116.7/279.4 ms gap p99 165.2 deliv 1.0000 err 0 inc 0 cpu 100% mem 145MB lg 31% fake 47% swap 8076->8076
+  load|fastify|sse|1500|r1: pass=False ttft p50/p99 269.5/31655.4 ms gap p99 205.4 deliv 1.0000 err 0 inc 0 cpu 100% mem 149MB lg 25% fake 50% swap 8085->8256
+  load|fastify|sse|2000|r1: pass=False ttft p50/p99 685/31766.1 ms gap p99 196.8 deliv 0.9786 err 67 inc 45 cpu 101% mem 156MB lg 26% fake 54% swap 8250->8244
+## ladder fastapi ws r1
+  load|fastapi|ws|50|r1: pass=True ttft p50/p99 23.1/31.8 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 25% mem 53MB lg 9% fake 7% swap 8244->8244
+  load|fastapi|ws|100|r1: pass=True ttft p50/p99 22.8/96.4 ms gap p99 44.3 deliv 1.0000 err 0 inc 0 cpu 37% mem 58MB lg 12% fake 9% swap 8377->8451
+  load|fastapi|ws|150|r1: pass=True ttft p50/p99 22.7/88.9 ms gap p99 31 deliv 1.0000 err 0 inc 0 cpu 48% mem 63MB lg 16% fake 10% swap 8476->8572
+  load|fastapi|ws|200|r1: pass=True ttft p50/p99 22.5/56.5 ms gap p99 37 deliv 1.0000 err 0 inc 0 cpu 54% mem 68MB lg 17% fake 10% swap 8564->8899
+  load|fastapi|ws|300|r1: pass=True ttft p50/p99 26.1/184.3 ms gap p99 35.5 deliv 1.0000 err 0 inc 0 cpu 86% mem 74MB lg 27% fake 14% swap 8899->8899
+  load|fastapi|ws|400|r1: pass=False ttft p50/p99 335.3/1346.6 ms gap p99 49.3 deliv 1.0000 err 0 inc 0 cpu 99% mem 90MB lg 32% fake 17% swap 8483->8475
+  load|fastapi|ws|500|r1: pass=False ttft p50/p99 529.5/1080.9 ms gap p99 93.5 deliv 1.0000 err 0 inc 0 cpu 100% mem 100MB lg 33% fake 22% swap 8163->8172
+## ladder fastify ws r1
+  load|fastify|ws|50|r1: pass=True ttft p50/p99 21.8/42.2 ms gap p99 27.3 deliv 1.0000 err 0 inc 0 cpu 17% mem 48MB lg 8% fake 9% swap 8164->8227
+  load|fastify|ws|100|r1: pass=True ttft p50/p99 21.6/32.6 ms gap p99 22.2 deliv 1.0000 err 0 inc 0 cpu 27% mem 56MB lg 14% fake 12% swap 8301->8375
+  load|fastify|ws|150|r1: pass=True ttft p50/p99 21.5/24.2 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 33% mem 59MB lg 18% fake 13% swap 8375->8375
+  load|fastify|ws|200|r1: pass=True ttft p50/p99 21.4/23.8 ms gap p99 21.2 deliv 1.0000 err 0 inc 0 cpu 39% mem 61MB lg 20% fake 14% swap 8375->8351
+  load|fastify|ws|300|r1: pass=True ttft p50/p99 21.4/29.2 ms gap p99 21.9 deliv 1.0000 err 0 inc 0 cpu 50% mem 67MB lg 25% fake 17% swap 8351->8335
+  load|fastify|ws|400|r1: pass=True ttft p50/p99 21.4/41.1 ms gap p99 25.1 deliv 1.0000 err 0 inc 0 cpu 59% mem 76MB lg 28% fake 20% swap 8335->8319
+  load|fastify|ws|500|r1: pass=True ttft p50/p99 21.8/386.1 ms gap p99 23.5 deliv 1.0000 err 0 inc 0 cpu 68% mem 82MB lg 33% fake 23% swap 8319->8319
+  load|fastify|ws|600|r1: pass=True ttft p50/p99 22.1/69.2 ms gap p99 31.3 deliv 1.0000 err 0 inc 0 cpu 88% mem 88MB lg 41% fake 27% swap 8319->8271
+  load|fastify|ws|800|r1: pass=True ttft p50/p99 69/204.1 ms gap p99 100.8 deliv 1.0000 err 0 inc 0 cpu 101% mem 112MB lg 44% fake 32% swap 8263->8255
+  load|fastify|ws|1000|r1: pass=False ttft p50/p99 171.9/1002.8 ms gap p99 237.3 deliv 0.9844 err 72 inc 0 cpu 102% mem 123MB lg 39% fake 45% swap 8255->8247
+  load|fastify|ws|1500|r1: pass=False ttft p50/p99 245.4/1453.3 ms gap p99 330.1 deliv 0.9032 err 510 inc 0 cpu 101% mem 128MB lg 39% fake 59% swap 8247->8247
+  disconnect|fastapi|sse|r1: pairs 200 extra chunks med 0.0 max 203 upstream ended +0.000688604s med (max +3.979357904s) completed-anyway 3/200 open-after 0
+  disconnect|fastify|sse|r1: pairs 200 extra chunks med 1.0 max 2 upstream ended +0.0198975415s med (max +0.02248625s) completed-anyway 0/200 open-after 0
+  disconnect|fastapi|ws|r1: pairs 200 extra chunks med 1.0 max 2 upstream ended +0.021707292s med (max +0.02663775s) completed-anyway 0/200 open-after 0
+  disconnect|fastify|ws|r1: pairs 200 extra chunks med 200.0 max 200 upstream ended +3.9795715014999997s med (max +3.984221919s) completed-anyway 200/200 open-after 0
+### round 2 order [('fastify', 'sse'), ('fastapi', 'ws'), ('fastify', 'ws'), ('fastapi', 'sse')]
+  load|direct|upstream|50|r2: pass=True ttft p50/p99 20.9/22.8 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 6% fake 9% swap 8239->8239
+  load|direct|upstream|100|r2: pass=True ttft p50/p99 20.9/22.1 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 13% fake 18% swap 8239->8239
+  load|direct|upstream|150|r2: pass=True ttft p50/p99 20.9/56.5 ms gap p99 33 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 19% fake 26% swap 8239->8239
+  load|direct|upstream|200|r2: pass=True ttft p50/p99 20.9/27.8 ms gap p99 26.9 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 22% fake 31% swap 8191->8246
+  load|direct|upstream|300|r2: pass=True ttft p50/p99 20.9/22.5 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 31% fake 42% swap 8246->8246
+  load|direct|upstream|400|r2: pass=True ttft p50/p99 20.8/29.5 ms gap p99 27.2 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 35% fake 45% swap 8246->8275
+  load|direct|upstream|500|r2: pass=True ttft p50/p99 20.9/22.7 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 37% fake 43% swap 8307->8334
+  load|direct|upstream|600|r2: pass=True ttft p50/p99 20.9/74.9 ms gap p99 36.2 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 47% fake 59% swap 8334->8426
+  load|direct|upstream|800|r2: pass=True ttft p50/p99 20.9/24 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 55% fake 62% swap 8426->8426
+  load|direct|upstream|1000|r2: pass=True ttft p50/p99 20.9/25.4 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 64% fake 71% swap 8418->8410
+  load|direct|upstream|1500|r2: pass=True ttft p50/p99 21/55 ms gap p99 21.9 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 79% fake 92% swap 8410->8549
+  load|direct|upstream|2000|r2: pass=True ttft p50/p99 21.1/59.6 ms gap p99 44.8 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 86% fake 106% swap 8549->8541
+## ladder fastify sse r2
+  load|fastify|sse|50|r2: pass=True ttft p50/p99 22/24.9 ms gap p99 29.2 deliv 1.0000 err 0 inc 0 cpu 14% mem 50MB lg 7% fake 7% swap 8541->8541
+  load|fastify|sse|100|r2: pass=True ttft p50/p99 21.8/23.7 ms gap p99 21.2 deliv 1.0000 err 0 inc 0 cpu 27% mem 55MB lg 13% fake 10% swap 8541->8541
+  load|fastify|sse|150|r2: pass=True ttft p50/p99 21.6/24.1 ms gap p99 21.2 deliv 1.0000 err 0 inc 0 cpu 35% mem 61MB lg 17% fake 12% swap 8541->8541
+  load|fastify|sse|200|r2: pass=True ttft p50/p99 21.4/23.4 ms gap p99 21.2 deliv 1.0000 err 0 inc 0 cpu 41% mem 64MB lg 21% fake 14% swap 8541->8541
+  load|fastify|sse|300|r2: pass=True ttft p50/p99 21.5/30.5 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 51% mem 73MB lg 24% fake 16% swap 8541->8541
+  load|fastify|sse|400|r2: pass=True ttft p50/p99 21.5/33 ms gap p99 21.8 deliv 1.0000 err 0 inc 0 cpu 60% mem 82MB lg 27% fake 19% swap 8541->8541
+  load|fastify|sse|500|r2: pass=True ttft p50/p99 21.7/38.3 ms gap p99 24 deliv 1.0000 err 0 inc 0 cpu 79% mem 86MB lg 36% fake 23% swap 8525->8525
+  load|fastify|sse|600|r2: pass=True ttft p50/p99 23.3/78.9 ms gap p99 44.6 deliv 1.0000 err 0 inc 0 cpu 99% mem 95MB lg 43% fake 27% swap 8525->8509
+  load|fastify|sse|800|r2: pass=True ttft p50/p99 74.7/191.2 ms gap p99 103.9 deliv 1.0000 err 0 inc 0 cpu 101% mem 130MB lg 38% fake 33% swap 8501->8485
+  load|fastify|sse|1000|r2: pass=True ttft p50/p99 122.1/306 ms gap p99 168.6 deliv 1.0000 err 0 inc 0 cpu 101% mem 144MB lg 29% fake 49% swap 8477->8477
+  load|fastify|sse|1500|r2: pass=False ttft p50/p99 265.9/31277.3 ms gap p99 200.4 deliv 0.9996 err 2 inc 0 cpu 101% mem 151MB lg 25% fake 53% swap 8469->8469
+  load|fastify|sse|2000|r2: pass=False ttft p50/p99 361.8/32565.5 ms gap p99 194.5 deliv 0.9782 err 58 inc 99 cpu 101% mem 147MB lg 26% fake 52% swap 8469->8461
+## ladder fastapi ws r2
+  load|fastapi|ws|50|r2: pass=True ttft p50/p99 23.2/56.7 ms gap p99 25.5 deliv 1.0000 err 0 inc 0 cpu 26% mem 53MB lg 9% fake 7% swap 8437->8437
+  load|fastapi|ws|100|r2: pass=False ttft p50/p99 25.5/590.4 ms gap p99 84.2 deliv 1.0000 err 0 inc 0 cpu 54% mem 58MB lg 15% fake 19% swap 8862->9557
+  load|fastapi|ws|150|r2: pass=True ttft p50/p99 22.6/34.4 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 46% mem 63MB lg 14% fake 9% swap 9557->9533
+  load|fastapi|ws|200|r2: pass=True ttft p50/p99 22.6/108.2 ms gap p99 22.4 deliv 1.0000 err 0 inc 0 cpu 54% mem 68MB lg 17% fake 10% swap 9533->9533
+  load|fastapi|ws|300|r2: pass=True ttft p50/p99 26.1/99.7 ms gap p99 24.8 deliv 1.0000 err 0 inc 0 cpu 85% mem 74MB lg 27% fake 14% swap 9517->9517
+  load|fastapi|ws|400|r2: pass=False ttft p50/p99 345.7/560 ms gap p99 43 deliv 1.0000 err 0 inc 0 cpu 100% mem 90MB lg 31% fake 17% swap 9509->9509
+## ladder fastify ws r2
+  load|fastify|ws|50|r2: pass=True ttft p50/p99 21.7/23.9 ms gap p99 22.9 deliv 1.0000 err 0 inc 0 cpu 13% mem 49MB lg 7% fake 7% swap 9509->9461
+  load|fastify|ws|100|r2: pass=True ttft p50/p99 21.6/85.3 ms gap p99 22.4 deliv 1.0000 err 0 inc 0 cpu 26% mem 56MB lg 13% fake 12% swap 9461->9421
+  load|fastify|ws|150|r2: pass=True ttft p50/p99 21.5/25.6 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 33% mem 59MB lg 17% fake 12% swap 9545->9537
+  load|fastify|ws|200|r2: pass=True ttft p50/p99 21.4/32.2 ms gap p99 25.3 deliv 1.0000 err 0 inc 0 cpu 38% mem 61MB lg 20% fake 14% swap 9537->9537
+  load|fastify|ws|300|r2: pass=True ttft p50/p99 21.7/304.6 ms gap p99 86.5 deliv 1.0000 err 0 inc 0 cpu 64% mem 71MB lg 29% fake 26% swap 9537->9473
+  load|fastify|ws|400|r2: pass=True ttft p50/p99 21.4/38.5 ms gap p99 21.8 deliv 1.0000 err 0 inc 0 cpu 57% mem 75MB lg 27% fake 20% swap 9543->9535
+  load|fastify|ws|500|r2: pass=True ttft p50/p99 21.7/43.9 ms gap p99 23.3 deliv 1.0000 err 0 inc 0 cpu 71% mem 81MB lg 34% fake 23% swap 9535->9535
+  load|fastify|ws|600|r2: pass=True ttft p50/p99 22.4/78.7 ms gap p99 36.7 deliv 1.0000 err 0 inc 0 cpu 89% mem 88MB lg 42% fake 27% swap 9535->9535
+  load|fastify|ws|800|r2: pass=True ttft p50/p99 71.5/194.2 ms gap p99 96.5 deliv 1.0000 err 0 inc 0 cpu 101% mem 112MB lg 44% fake 31% swap 9535->9519
+  load|fastify|ws|1000|r2: pass=False ttft p50/p99 136.7/436.6 ms gap p99 171 deliv 0.9950 err 24 inc 0 cpu 100% mem 124MB lg 39% fake 44% swap 9519->9519
+  load|fastify|ws|1500|r2: pass=False ttft p50/p99 151.2/364.5 ms gap p99 158.6 deliv 0.8973 err 540 inc 0 cpu 101% mem 126MB lg 38% fake 42% swap 9511->9539
+## ladder fastapi sse r2
+  load|fastapi|sse|50|r2: pass=True ttft p50/p99 23.4/128.8 ms gap p99 52.5 deliv 1.0000 err 0 inc 0 cpu 37% mem 53MB lg 6% fake 7% swap 9867->10101
+  load|fastapi|sse|100|r2: pass=True ttft p50/p99 22.9/35.1 ms gap p99 22.7 deliv 1.0000 err 0 inc 0 cpu 49% mem 59MB lg 7% fake 7% swap 10101->10093
+  load|fastapi|sse|150|r2: pass=True ttft p50/p99 24.5/204.6 ms gap p99 60.1 deliv 1.0000 err 0 inc 0 cpu 71% mem 64MB lg 11% fake 10% swap 10093->10093
+  load|fastapi|sse|200|r2: pass=True ttft p50/p99 36.9/229.9 ms gap p99 47 deliv 1.0000 err 0 inc 0 cpu 93% mem 70MB lg 15% fake 11% swap 10093->10093
+  load|fastapi|sse|300|r2: pass=True ttft p50/p99 196.8/460.8 ms gap p99 81.2 deliv 1.0000 err 0 inc 0 cpu 98% mem 82MB lg 24% fake 15% swap 10093->10093
+  load|fastapi|sse|400|r2: pass=True ttft p50/p99 283.9/476 ms gap p99 58.5 deliv 1.0000 err 0 inc 0 cpu 98% mem 94MB lg 25% fake 18% swap 10093->10093
+  load|fastapi|sse|500|r2: pass=False ttft p50/p99 349.5/513.9 ms gap p99 64.9 deliv 1.0000 err 0 inc 0 cpu 99% mem 103MB lg 27% fake 16% swap 10085->10077
+  load|fastapi|sse|600|r2: pass=False ttft p50/p99 416.7/622.2 ms gap p99 106.7 deliv 1.0000 err 0 inc 0 cpu 99% mem 115MB lg 26% fake 15% swap 10077->10061
+  disconnect|fastify|sse|r2: pairs 200 extra chunks med 1.0 max 7 upstream ended +0.019871125s med (max +0.113021625s) completed-anyway 0/200 open-after 0
+  disconnect|fastapi|ws|r2: pairs 200 extra chunks med 1.0 max 6 upstream ended +0.021650875s med (max +0.107647292s) completed-anyway 0/200 open-after 0
+  disconnect|fastify|ws|r2: pairs 200 extra chunks med 200.0 max 200 upstream ended +3.996400398s med (max +4.024420252s) completed-anyway 200/200 open-after 0
+  disconnect|fastapi|sse|r2: pairs 200 extra chunks med 0.0 max 1 upstream ended +0.000596021s med (max +0.005121291s) completed-anyway 0/200 open-after 0
+### round 3 order [('fastapi', 'ws'), ('fastify', 'ws'), ('fastapi', 'sse'), ('fastify', 'sse')]
+  load|direct|upstream|50|r3: pass=True ttft p50/p99 20.9/22.5 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 7% fake 10% swap 10061->10061
+  load|direct|upstream|100|r3: pass=True ttft p50/p99 20.9/22.3 ms gap p99 21.9 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 14% fake 19% swap 10061->10061
+  load|direct|upstream|150|r3: pass=True ttft p50/p99 20.9/23.8 ms gap p99 22.1 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 19% fake 25% swap 10061->10061
+  load|direct|upstream|200|r3: pass=True ttft p50/p99 20.9/24.9 ms gap p99 22.6 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 21% fake 28% swap 10061->10061
+  load|direct|upstream|300|r3: pass=True ttft p50/p99 20.8/23 ms gap p99 21.8 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 27% fake 34% swap 10061->10053
+  load|direct|upstream|400|r3: pass=True ttft p50/p99 20.8/22.6 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 35% fake 43% swap 10053->10053
+  load|direct|upstream|500|r3: pass=True ttft p50/p99 20.9/22.9 ms gap p99 21.8 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 34% fake 40% swap 10053->10053
+  load|direct|upstream|600|r3: pass=True ttft p50/p99 20.8/22.5 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 43% fake 47% swap 10053->10053
+  load|direct|upstream|800|r3: pass=True ttft p50/p99 20.9/23 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 54% fake 64% swap 10053->10053
+  load|direct|upstream|1000|r3: pass=True ttft p50/p99 21/22.5 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 59% fake 67% swap 10045->10045
+  load|direct|upstream|1500|r3: pass=True ttft p50/p99 21/24.1 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 77% fake 88% swap 10045->10045
+  load|direct|upstream|2000|r3: pass=True ttft p50/p99 21.1/24 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 0% mem 0MB lg 87% fake 101% swap 10045->10045
+## ladder fastapi ws r3
+  load|fastapi|ws|50|r3: pass=True ttft p50/p99 23.3/27.5 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 26% mem 53MB lg 8% fake 7% swap 10045->10045
+  load|fastapi|ws|100|r3: pass=True ttft p50/p99 22.9/28.5 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 40% mem 58MB lg 13% fake 9% swap 10045->10045
+  load|fastapi|ws|150|r3: pass=True ttft p50/p99 22.6/27.8 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 46% mem 63MB lg 15% fake 9% swap 10045->10045
+  load|fastapi|ws|200|r3: pass=True ttft p50/p99 22.4/27.4 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 53% mem 68MB lg 16% fake 9% swap 10045->10045
+  load|fastapi|ws|300|r3: pass=True ttft p50/p99 24.9/103.5 ms gap p99 24 deliv 1.0000 err 0 inc 0 cpu 84% mem 74MB lg 26% fake 13% swap 10045->10045
+  load|fastapi|ws|400|r3: pass=False ttft p50/p99 328.7/928 ms gap p99 42.7 deliv 1.0000 err 0 inc 0 cpu 100% mem 91MB lg 31% fake 15% swap 10045->10045
+  load|fastapi|ws|500|r3: pass=False ttft p50/p99 503.6/663.9 ms gap p99 55.3 deliv 1.0000 err 0 inc 0 cpu 99% mem 99MB lg 32% fake 19% swap 10045->10037
+## ladder fastify ws r3
+  load|fastify|ws|50|r3: pass=True ttft p50/p99 21.8/25.8 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 14% mem 50MB lg 7% fake 8% swap 10029->10029
+  load|fastify|ws|100|r3: pass=True ttft p50/p99 21.6/121 ms gap p99 22.4 deliv 1.0000 err 0 inc 0 cpu 25% mem 54MB lg 14% fake 11% swap 10029->10013
+  load|fastify|ws|150|r3: pass=True ttft p50/p99 21.4/24.2 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 31% mem 58MB lg 17% fake 12% swap 10013->10013
+  load|fastify|ws|200|r3: pass=True ttft p50/p99 21.3/24.3 ms gap p99 21.4 deliv 1.0000 err 0 inc 0 cpu 39% mem 61MB lg 20% fake 14% swap 10013->10013
+  load|fastify|ws|300|r3: pass=True ttft p50/p99 21.4/24.2 ms gap p99 21.3 deliv 1.0000 err 0 inc 0 cpu 48% mem 67MB lg 24% fake 16% swap 10013->10013
+  load|fastify|ws|400|r3: pass=True ttft p50/p99 21.4/59.5 ms gap p99 24.5 deliv 1.0000 err 0 inc 0 cpu 56% mem 76MB lg 28% fake 20% swap 10013->10013
+  load|fastify|ws|500|r3: pass=True ttft p50/p99 21.6/37.4 ms gap p99 22 deliv 1.0000 err 0 inc 0 cpu 69% mem 80MB lg 33% fake 23% swap 10013->10013
+  load|fastify|ws|600|r3: pass=True ttft p50/p99 22.5/203.8 ms gap p99 71.7 deliv 1.0000 err 0 inc 0 cpu 90% mem 87MB lg 42% fake 28% swap 10005->10005
+  load|fastify|ws|800|r3: pass=False ttft p50/p99 102/875.3 ms gap p99 190.2 deliv 1.0000 err 0 inc 0 cpu 102% mem 114MB lg 43% fake 38% swap 10005->9973
+  load|fastify|ws|1000|r3: pass=False ttft p50/p99 193.8/1065.4 ms gap p99 197.7 deliv 0.9969 err 15 inc 0 cpu 102% mem 126MB lg 40% fake 46% swap 9973->9973
+## ladder fastapi sse r3
+  load|fastapi|sse|50|r3: pass=True ttft p50/p99 23.2/53.2 ms gap p99 24.7 deliv 1.0000 err 0 inc 0 cpu 35% mem 53MB lg 6% fake 6% swap 9973->9973
+  load|fastapi|sse|100|r3: pass=True ttft p50/p99 22.6/25.9 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 47% mem 59MB lg 7% fake 7% swap 9973->9973
+  load|fastapi|sse|150|r3: pass=True ttft p50/p99 23.7/79.3 ms gap p99 33.1 deliv 1.0000 err 0 inc 0 cpu 67% mem 64MB lg 11% fake 9% swap 9973->9973
+  load|fastapi|sse|200|r3: pass=False ttft p50/p99 141.8/568.8 ms gap p99 85.2 deliv 1.0000 err 0 inc 0 cpu 99% mem 68MB lg 17% fake 17% swap 9805->9885
+  load|fastapi|sse|300|r3: pass=True ttft p50/p99 195.1/344.3 ms gap p99 50.1 deliv 1.0000 err 0 inc 0 cpu 99% mem 83MB lg 24% fake 16% swap 9877->9869
+  load|fastapi|sse|400|r3: pass=False ttft p50/p99 536.8/1972.3 ms gap p99 290.5 deliv 1.0000 err 0 inc 0 cpu 102% mem 96MB lg 23% fake 27% swap 9869->9876
+## ladder fastify sse r3
+  load|fastify|sse|50|r3: pass=True ttft p50/p99 21.9/24 ms gap p99 21.6 deliv 1.0000 err 0 inc 0 cpu 15% mem 51MB lg 8% fake 9% swap 10029->10029
+  load|fastify|sse|100|r3: pass=True ttft p50/p99 21.8/26.3 ms gap p99 21.7 deliv 1.0000 err 0 inc 0 cpu 27% mem 55MB lg 15% fake 15% swap 10041->10017
+  load|fastify|sse|150|r3: pass=True ttft p50/p99 21.6/24.1 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 35% mem 60MB lg 19% fake 17% swap 10017->10017
+  load|fastify|sse|200|r3: pass=True ttft p50/p99 21.6/28.9 ms gap p99 21.5 deliv 1.0000 err 0 inc 0 cpu 36% mem 68MB lg 17% fake 12% swap 10017->10017
+  load|fastify|sse|300|r3: pass=True ttft p50/p99 21.5/24.6 ms gap p99 21.2 deliv 1.0000 err 0 inc 0 cpu 51% mem 74MB lg 24% fake 16% swap 10017->10009
+  load|fastify|sse|400|r3: pass=True ttft p50/p99 21.6/51.3 ms gap p99 22.1 deliv 1.0000 err 0 inc 0 cpu 61% mem 81MB lg 27% fake 20% swap 10009->10009
+  load|fastify|sse|500|r3: pass=True ttft p50/p99 22.2/71.3 ms gap p99 36.1 deliv 1.0000 err 0 inc 0 cpu 82% mem 86MB lg 35% fake 23% swap 10009->10009
+  load|fastify|sse|600|r3: pass=True ttft p50/p99 37.7/194.8 ms gap p99 74.7 deliv 1.0000 err 0 inc 0 cpu 101% mem 110MB lg 44% fake 31% swap 10403->10839
+  load|fastify|sse|800|r3: pass=True ttft p50/p99 85.6/219.8 ms gap p99 119.3 deliv 1.0000 err 0 inc 0 cpu 101% mem 131MB lg 37% fake 37% swap 10839->10823
+  load|fastify|sse|1000|r3: pass=False ttft p50/p99 126.3/631.7 ms gap p99 177.9 deliv 1.0000 err 0 inc 0 cpu 101% mem 142MB lg 30% fake 48% swap 11196->11108
+  load|fastify|sse|1500|r3: pass=False ttft p50/p99 288.3/31274.1 ms gap p99 201.8 deliv 1.0000 err 0 inc 0 cpu 101% mem 155MB lg 27% fake 54% swap 11108->11076
+  disconnect|fastapi|ws|r3: pairs 200 extra chunks med 1.0 max 2 upstream ended +0.021636375s med (max +0.031055916s) completed-anyway 0/200 open-after 0
+  disconnect|fastify|ws|r3: pairs 200 extra chunks med 200.0 max 200 upstream ended +3.9795096269999997s med (max +3.981483002s) completed-anyway 200/200 open-after 0
+  disconnect|fastapi|sse|r3: pairs 200 extra chunks med 0.0 max 200 upstream ended +0.0004838125s med (max +3.979882627s) completed-anyway 1/200 open-after 0
+  disconnect|fastify|sse|r3: pairs 200 extra chunks med 1.0 max 2 upstream ended +0.0198669375s med (max +0.021874166s) completed-anyway 0/200 open-after 0
+### matrix done

@@ -1,0 +1,4 @@
+# Excluded runs
+
+- `runs-r1-swap-noise.jsonl` (2026-12-16): first cell of the first full-run attempt, `load|direct|upstream|50|r1` (no framework, loadgen straight to fake-llm). Failed the pass rule at 50 streams (TTFT p99 604 ms, token gap p99 490 ms vs a 20 ms send interval). Nothing under test is in that path, so the delay came from the host: swap 28.8/29.7 GB used, ~19 GB held by idle background processes and editor language servers. Run stopped by hand; resumed after freeing memory.
+- `runs-r1-editor-start.jsonl` (2026-12-17): `load|direct|upstream|150|r1` failed (TTFT p99 773 ms, gap p99 627 ms) while a desktop editor started on the host 1 minute earlier (its helper processes grew ~4.7 GB and used ~60% CPU); swap went 5.2 -> 8.6 GB during the step. Same no-framework path passed at 50 and 100 just before. Rerun later.
