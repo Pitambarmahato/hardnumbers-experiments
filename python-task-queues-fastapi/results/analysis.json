@@ -1,0 +1,972 @@
+{
+ "n_rows": 126,
+ "rounds": [
+  "r1",
+  "r2",
+  "r3"
+ ],
+ "versions": {
+  "celery": "5.7.0",
+  "kombu": "5.7.0",
+  "dramatiq": "2.2.1",
+  "taskiq": "0.13.0",
+  "taskiq-redis": "1.2.4",
+  "rq": "3.1.0",
+  "redis": "8.2.1",
+  "fastapi": "0.168.3",
+  "uvicorn": "0.58.0",
+  "arq": "0.28.0",
+  "redis(arq image)": "5.3.1",
+  "hiredis": "3.5.0",
+  "redis-server": "8.2.13",
+  "k6": "v2.4.0"
+ },
+ "throughput": {
+  "celery|io|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 154.39,
+   "range": [
+    152.9,
+    154.42
+   ],
+   "jobs_per_s_all": 154.58,
+   "tail_after_p99_max_s": 0.113,
+   "processes": [
+    9
+   ],
+   "threads": [
+    9
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "celery|io|io_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 1946.51,
+   "range": [
+    1928.37,
+    1954.35
+   ],
+   "jobs_per_s_all": 1947.13,
+   "tail_after_p99_max_s": 0.01,
+   "processes": [
+    1
+   ],
+   "threads": [
+    101
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "celery|cpu|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 50.75,
+   "range": [
+    49.89,
+    51.16
+   ],
+   "jobs_per_s_all": 51.16,
+   "tail_after_p99_max_s": 0.09,
+   "processes": [
+    9
+   ],
+   "threads": [
+    9
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "celery|cpu|cpu_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 91.99,
+   "range": [
+    87.81,
+    92.85
+   ],
+   "jobs_per_s_all": 91.98,
+   "tail_after_p99_max_s": 0.066,
+   "processes": [
+    3
+   ],
+   "threads": [
+    3
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "dramatiq|io|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 1262.43,
+   "range": [
+    1192.61,
+    1276.71
+   ],
+   "jobs_per_s_all": 1255.87,
+   "tail_after_p99_max_s": 0.036,
+   "processes": [
+    9
+   ],
+   "threads": [
+    98
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "dramatiq|io|io_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 1962.85,
+   "range": [
+    1902.7,
+    1969.86
+   ],
+   "jobs_per_s_all": 1974.33,
+   "tail_after_p99_max_s": 32.371,
+   "processes": [
+    3
+   ],
+   "threads": [
+    110
+   ],
+   "timed_out": 0,
+   "duplicates": 1
+  },
+  "dramatiq|cpu|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 61.04,
+   "range": [
+    59.35,
+    61.1
+   ],
+   "jobs_per_s_all": 59.61,
+   "tail_after_p99_max_s": 8.671,
+   "processes": [
+    9
+   ],
+   "threads": [
+    98
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "dramatiq|cpu|cpu_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 91.52,
+   "range": [
+    89.11,
+    93.09
+   ],
+   "jobs_per_s_all": 91.53,
+   "tail_after_p99_max_s": 0.065,
+   "processes": [
+    3
+   ],
+   "threads": [
+    12
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "taskiq|io|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 2991.02,
+   "range": [
+    2973.47,
+    3036.37
+   ],
+   "jobs_per_s_all": 3005.54,
+   "tail_after_p99_max_s": 0.003,
+   "processes": [
+    3
+   ],
+   "threads": [
+    11
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "taskiq|io|io_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 1660.47,
+   "range": [
+    1641.89,
+    1675.94
+   ],
+   "jobs_per_s_all": 1675.83,
+   "tail_after_p99_max_s": 0.003,
+   "processes": [
+    3
+   ],
+   "threads": [
+    11
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "taskiq|cpu|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 95.82,
+   "range": [
+    93.71,
+    95.93
+   ],
+   "jobs_per_s_all": 95.25,
+   "tail_after_p99_max_s": 0.1,
+   "processes": [
+    3
+   ],
+   "threads": [
+    11
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "taskiq|cpu|cpu_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 94.09,
+   "range": [
+    92.92,
+    94.37
+   ],
+   "jobs_per_s_all": 93.8,
+   "tail_after_p99_max_s": 0.103,
+   "processes": [
+    3
+   ],
+   "threads": [
+    11
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "arq|io|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 20.01,
+   "range": [
+    19.98,
+    20.02
+   ],
+   "jobs_per_s_all": 20.01,
+   "tail_after_p99_max_s": 1.0,
+   "processes": [
+    1
+   ],
+   "threads": [
+    2
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "arq|io|io_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 230.08,
+   "range": [
+    218.36,
+    231.53
+   ],
+   "jobs_per_s_all": 220.59,
+   "tail_after_p99_max_s": 0.461,
+   "processes": [
+    1
+   ],
+   "threads": [
+    2
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "arq|cpu|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 48.98,
+   "range": [
+    47.64,
+    50.98
+   ],
+   "jobs_per_s_all": 48.305,
+   "tail_after_p99_max_s": 0.126,
+   "processes": [
+    1
+   ],
+   "threads": [
+    2
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "arq|cpu|cpu_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 48.37,
+   "range": [
+    47.5,
+    53.86
+   ],
+   "jobs_per_s_all": 47.94,
+   "tail_after_p99_max_s": 0.126,
+   "processes": [
+    1
+   ],
+   "threads": [
+    2
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "rq|io|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 15.58,
+   "range": [
+    15.44,
+    15.79
+   ],
+   "jobs_per_s_all": 15.58,
+   "tail_after_p99_max_s": 1.287,
+   "processes": [
+    1,
+    2
+   ],
+   "threads": [
+    2,
+    3
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "rq|io|io_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 31.33,
+   "range": [
+    31.28,
+    31.38
+   ],
+   "jobs_per_s_all": 31.34,
+   "tail_after_p99_max_s": 0.645,
+   "processes": [
+    5
+   ],
+   "threads": [
+    7
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "rq|cpu|default": {
+   "runs": 3,
+   "jobs_per_s_p99": 36.09,
+   "range": [
+    34.72,
+    36.47
+   ],
+   "jobs_per_s_all": 36.09,
+   "tail_after_p99_max_s": 0.168,
+   "processes": [
+    2
+   ],
+   "threads": [
+    3
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  },
+  "rq|cpu|cpu_matched": {
+   "runs": 3,
+   "jobs_per_s_p99": 69.56,
+   "range": [
+    67.06,
+    70.58
+   ],
+   "jobs_per_s_all": 69.56,
+   "tail_after_p99_max_s": 0.087,
+   "processes": [
+    5
+   ],
+   "threads": [
+    7
+   ],
+   "timed_out": 0,
+   "duplicates": 0
+  }
+ },
+ "crash": {
+  "celery|default": {
+   "runs": 3,
+   "in_flight": [
+    8,
+    8,
+    8
+   ],
+   "lost_in_120s": [
+    8,
+    8,
+    8
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    32,
+    32,
+    32
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 8,
+     "back_by_extended": 0,
+     "lost_by_extended": 8,
+     "last_back_extended_s": null,
+     "completed_total_extended": 60,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "celery|safe": {
+   "runs": 3,
+   "in_flight": [
+    8,
+    8,
+    8
+   ],
+   "lost_in_120s": [
+    8,
+    8,
+    8
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    24,
+    24,
+    24
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 8,
+     "back_by_extended": 0,
+     "lost_by_extended": 8,
+     "last_back_extended_s": null,
+     "completed_total_extended": 68,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "celery|safe_vt60": {
+   "runs": 3,
+   "in_flight": [
+    8,
+    8,
+    8
+   ],
+   "lost_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "lost_pct_median": 0.0,
+   "back_in_120s": [
+    8,
+    8,
+    8
+   ],
+   "not_started_not_done_120s": [
+    0,
+    0,
+    8
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    8,
+    8,
+    8
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 8,
+     "back_by_extended": 8,
+     "lost_by_extended": 0,
+     "last_back_extended_s": 94.41,
+     "completed_total_extended": 100,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "rq|default": {
+   "runs": 3,
+   "in_flight": [
+    1,
+    1,
+    1
+   ],
+   "lost_in_120s": [
+    1,
+    1,
+    1
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    39,
+    39,
+    39
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 1,
+     "back_by_extended": 0,
+     "lost_by_extended": 1,
+     "last_back_extended_s": null,
+     "completed_total_extended": 99,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "rq|safe": {
+   "runs": 3,
+   "in_flight": [
+    1,
+    1,
+    1
+   ],
+   "lost_in_120s": [
+    1,
+    1,
+    1
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    39,
+    39,
+    39
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 1,
+     "back_by_extended": 1,
+     "lost_by_extended": 0,
+     "last_back_extended_s": 607.52,
+     "completed_total_extended": 100,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "dramatiq|default": {
+   "runs": 3,
+   "in_flight": [
+    52,
+    52,
+    52
+   ],
+   "lost_in_120s": [
+    52,
+    52,
+    52
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    47,
+    48,
+    48
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 52,
+     "back_by_extended": 52,
+     "lost_by_extended": 0,
+     "last_back_extended_s": 144.33,
+     "completed_total_extended": 100,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "arq|default": {
+   "runs": 3,
+   "in_flight": [
+    10,
+    10,
+    10
+   ],
+   "lost_in_120s": [
+    10,
+    10,
+    10
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    0,
+    0,
+    0
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 10,
+     "back_by_extended": 10,
+     "lost_by_extended": 0,
+     "last_back_extended_s": 308.93,
+     "completed_total_extended": 100,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "taskiq|default": {
+   "runs": 3,
+   "in_flight": [
+    100,
+    100,
+    100
+   ],
+   "lost_in_120s": [
+    100,
+    100,
+    100
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    0,
+    0,
+    0
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 100,
+     "back_by_extended": 0,
+     "lost_by_extended": 100,
+     "last_back_extended_s": null,
+     "completed_total_extended": 0,
+     "ran_twice_extended": 0
+    }
+   ]
+  },
+  "taskiq|list": {
+   "runs": 3,
+   "in_flight": [
+    100,
+    100,
+    100
+   ],
+   "lost_in_120s": [
+    100,
+    100,
+    100
+   ],
+   "lost_pct_median": 100.0,
+   "back_in_120s": [
+    0,
+    0,
+    0
+   ],
+   "not_started_not_done_120s": [
+    0,
+    0,
+    0
+   ],
+   "ran_twice": [
+    0,
+    0,
+    0
+   ],
+   "started_twice": [
+    0,
+    0,
+    0
+   ],
+   "extended": [
+    {
+     "in_flight_at_kill": 100,
+     "back_by_extended": 0,
+     "lost_by_extended": 100,
+     "last_back_extended_s": null,
+     "completed_total_extended": 0,
+     "ran_twice_extended": 0
+    }
+   ]
+  }
+ },
+ "api": {
+  "celery|100": {
+   "runs": 3,
+   "p50_ms": 1.64,
+   "p99_ms": 3.878,
+   "p99_range": [
+    3.721,
+    3.962
+   ],
+   "max_ms": 43.64825,
+   "failed": 0,
+   "dropped": 0
+  },
+  "celery|500": {
+   "runs": 3,
+   "p50_ms": 0.52,
+   "p99_ms": 0.859,
+   "p99_range": [
+    0.824,
+    1.012
+   ],
+   "max_ms": 33.65525,
+   "failed": 0,
+   "dropped": 0
+  },
+  "dramatiq|100": {
+   "runs": 3,
+   "p50_ms": 1.642,
+   "p99_ms": 3.778,
+   "p99_range": [
+    3.673,
+    4.106
+   ],
+   "max_ms": 22.423958,
+   "failed": 0,
+   "dropped": 0
+  },
+  "dramatiq|500": {
+   "runs": 3,
+   "p50_ms": 0.441,
+   "p99_ms": 0.975,
+   "p99_range": [
+    0.918,
+    2.289
+   ],
+   "max_ms": 25.343708,
+   "failed": 0,
+   "dropped": 0
+  },
+  "taskiq|100": {
+   "runs": 3,
+   "p50_ms": 1.676,
+   "p99_ms": 3.719,
+   "p99_range": [
+    3.556,
+    3.98
+   ],
+   "max_ms": 25.19975,
+   "failed": 0,
+   "dropped": 0
+  },
+  "taskiq|500": {
+   "runs": 3,
+   "p50_ms": 0.491,
+   "p99_ms": 0.908,
+   "p99_range": [
+    0.792,
+    1.009
+   ],
+   "max_ms": 12.777375,
+   "failed": 0,
+   "dropped": 0
+  },
+  "arq|100": {
+   "runs": 3,
+   "p50_ms": 1.751,
+   "p99_ms": 3.92,
+   "p99_range": [
+    3.89,
+    4.064
+   ],
+   "max_ms": 36.528,
+   "failed": 0,
+   "dropped": 0
+  },
+  "arq|500": {
+   "runs": 3,
+   "p50_ms": 0.531,
+   "p99_ms": 1.008,
+   "p99_range": [
+    0.875,
+    38.084
+   ],
+   "max_ms": 160.342833,
+   "failed": 0,
+   "dropped": 0
+  },
+  "rq|100": {
+   "runs": 3,
+   "p50_ms": 1.703,
+   "p99_ms": 3.513,
+   "p99_range": [
+    3.354,
+    4.514
+   ],
+   "max_ms": 69.021459,
+   "failed": 0,
+   "dropped": 0
+  },
+  "rq|500": {
+   "runs": 3,
+   "p50_ms": 0.566,
+   "p99_ms": 1.099,
+   "p99_range": [
+    1.064,
+    1.167
+   ],
+   "max_ms": 29.564541,
+   "failed": 0,
+   "dropped": 0
+  },
+  "bg|none": {
+   "runs": 3,
+   "health_p50_ms": 1.299,
+   "health_p99_ms": 3.384,
+   "health_p99_range": [
+    3.017,
+    3.514
+   ],
+   "bg_p99_ms": 3.085,
+   "dropped": 0
+  },
+  "bg|io": {
+   "runs": 3,
+   "health_p50_ms": 1.215,
+   "health_p99_ms": 3.755,
+   "health_p99_range": [
+    2.532,
+    3.824
+   ],
+   "bg_p99_ms": 3.363,
+   "dropped": 0
+  },
+  "bg|cpu": {
+   "runs": 3,
+   "health_p50_ms": 428.265,
+   "health_p99_ms": 1525.537,
+   "health_p99_range": [
+    1113.504,
+    2888.791
+   ],
+   "bg_p99_ms": 6731.178,
+   "dropped": 6
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "lost_pct_median_by_lib": {
+    "celery": 100.0,
+    "dramatiq": 100.0,
+    "taskiq": 100.0,
+    "arq": 100.0,
+    "rq": 100.0
+   },
+   "libs_losing_ge_1pct": 5,
+   "verdict": "held"
+  },
+  "H2": {
+   "celery_safe_back_within_120s_pct_median": 0.0,
+   "verdict": "held"
+  },
+  "H3": {
+   "celery_over_taskiq_p99_at_500": 0.95,
+   "verdict": "falsified"
+  },
+  "H4": {
+   "default_ratio": 19.37,
+   "matched_ratio": 0.85,
+   "verdict": "held"
+  },
+  "H5": {
+   "taskiq_over_celery": 1.89,
+   "arq_over_celery": 0.97,
+   "verdict": "falsified"
+  }
+ }
+}

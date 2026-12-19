@@ -1,0 +1,45 @@
+name: hnq
+services:
+  redis:          # broker for every library; stock config (RDB only, no AOF): broker durability is not under test
+    image: redis:8.2
+    container_name: hnq-redis
+    cpus: 1.0
+    mem_limit: 1g
+  ledger:         # separate redis that records every job start/finish
+    image: redis:8.2
+    container_name: hnq-ledger
+    cpus: 0.5
+    mem_limit: 512m
+  api:
+    build: .
+    image: hnq-app
+    container_name: hnq-api
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--log-level", "warning"]
+    environment: [QCONF=default]
+    cpus: 1.0
+    mem_limit: 1g
+    depends_on: [redis, ledger]
+  api-arq:        # arq 0.28 needs redis-py < 6; the other libraries need >= 8, so arq gets its own image
+    build: {context: ., args: {REQ: requirements-arq.txt}}
+    image: hnq-arq
+    container_name: hnq-api-arq
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--log-level", "warning"]
+    environment: [QCONF=default, API_LIBS=arq]
+    cpus: 1.0
+    mem_limit: 1g
+    depends_on: [redis, ledger]
+  worker:         # started per cell by run.py with `docker compose run -d --name hnq-worker worker <cmd>`
+    image: hnq-app
+    profiles: [worker]
+    cpus: 2.0
+    mem_limit: 1g
+  worker-arq:
+    image: hnq-arq
+    profiles: [worker]
+    cpus: 2.0
+    mem_limit: 1g
+  k6:
+    image: grafana/k6:latest
+    profiles: [k6]
+    cpus: 2.0
+    volumes: ["./k6:/scripts:ro", "./results/k6:/out"]

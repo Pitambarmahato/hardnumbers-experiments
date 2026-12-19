@@ -1,0 +1,8 @@
+celery[redis]==5.7.0
+kombu==5.7.0
+dramatiq[redis]==2.2.1
+taskiq==0.13.0
+taskiq-redis==1.2.4
+rq==3.1.0
+fastapi==0.168.3
+uvicorn[standard]==0.58.0

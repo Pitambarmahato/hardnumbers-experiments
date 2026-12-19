@@ -1,0 +1,162 @@
+{
+ "in_flight_at_kill": 100,
+ "watched_s": 1801,
+ "back": 0,
+ "first_back_s": null,
+ "last_back_s": null,
+ "ran_twice": 0,
+ "pending_at_end": 100,
+ "samples": [
+  {
+   "t_s": 10,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 71,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 131,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 192,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 253,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 314,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 374,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 435,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 496,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 556,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 617,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 678,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 738,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 799,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 860,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 921,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 981,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1042,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1103,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1163,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1224,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1285,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1346,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1406,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1467,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1528,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1589,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1649,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1710,
+   "back": 0,
+   "xpending": 100
+  },
+  {
+   "t_s": 1771,
+   "back": 0,
+   "xpending": 100
+  }
+ ],
+ "ts": "2026-12-19T16:45:58"
+}
