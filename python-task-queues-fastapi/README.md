@@ -2,7 +2,7 @@
 
 Celery, Dramatiq, Taskiq, arq and RQ on the same Redis behind the same FastAPI app, plus FastAPI `BackgroundTasks`. What happens to running jobs when the worker is killed with `kill -9`, jobs per second for I/O and CPU jobs (default and tuned), and what enqueueing costs the API request.
 
-Article: https://hardnumbers.dev/articles/celery-vs-dramatiq-vs-taskiq-vs-arq-vs-rq-worker-crash-test (once published).
+Article: https://hardnumbers.dev/articles/celery-vs-dramatiq-vs-taskiq-vs-arq-5-queues-crash-tested (once published).
 
 ## Layout
 
