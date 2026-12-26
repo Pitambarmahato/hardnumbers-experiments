@@ -1,0 +1,32 @@
+name: hna
+x-app: &app
+  image: hna-app
+  build: .
+  cpus: 2
+  mem_limit: 1g
+  environment:
+    SERVER_CMD: ${SERVER_CMD:-uvicorn main:app --host 0.0.0.0 --port 8000 --workers 2}
+  command: ["sh", "-c", "exec $$SERVER_CMD"]
+services:
+  app:
+    <<: *app
+    container_name: hna-app
+  app1:
+    <<: *app
+    container_name: hna-app1
+    profiles: [rolling]
+  app2:
+    <<: *app
+    container_name: hna-app2
+    profiles: [rolling]
+  nginx:
+    image: nginx:1.29-alpine
+    container_name: hna-nginx
+    profiles: [rolling]
+    volumes: ["./nginx.conf:/etc/nginx/nginx.conf:ro"]
+    depends_on: [app1, app2]
+  k6:
+    image: grafana/k6:latest
+    profiles: [k6]
+    cpus: 4
+    volumes: ["./k6:/scripts:ro", "./results/k6:/out"]
