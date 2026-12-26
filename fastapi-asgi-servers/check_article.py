@@ -54,28 +54,48 @@ r1 = {r["server"]: r["load_mb"] for r in rows if r["test"] == "memory" and r["ro
 exp["mem r1"] = f"(Uvicorn {f1(r1['uvicorn'])}, Granian {f1(r1['granian'])} MB)"
 exp["H5"] = f"Granian used {f2(H['H5']['granian_over_uvicorn_idle'])}x Uvicorn's idle memory"
 
-# capacity (1 round)
-def ff(k):
-    return C[k]["first_fail"][0] if C[k]["first_fail"] else None
-cap = lambda k: n(C[k]["capacity_rps_median"]) if C[k]["capacity_rps_median"] else "none passed"
-for s, nm in NAME.items():
-    exp[f"cap {s}"] = f"| {nm} | {cap(s + '|json')} | {n(ff(s + '|json')['rate'])}"
-    assert C[s + "|json"]["runs"] == 1 and C[s + "|io"]["runs"] == 1
-exp["H1"] = f"({f1(H['H1']['granian_over_uvicorn_json'])}x)"
-g = ff("granian|io")
-exp["granian io"] = f"2,000: p99 {f1(g['p99_ms'] / 1000)} s, {n(g['dropped_pct'])}% dropped"
-exp["granian io cpu"] = f"while the app used {n(g['app_cpu_max_pct'])}% CPU"
-u = ff("uvicorn|json")
-exp["uvicorn cpu"] = f"app CPU at {n(u['app_cpu_max_pct'])}% of 200%"
-gj = next(r for r in rows if r["test"] == "capacity" and r["server"] == "granian" and r["endpoint"] == "json")["steps"][0]
-exp["granian stalls"] = f"dropped {f2(gj['dropped_pct'])}% of requests at {n(gj['rate'])} req/s with a p99 of only {f1(gj['p99_ms'])} ms"
+# capacity (3 rounds, A5)
+for s_, nm in NAME.items():
+    cj, ci = C[s_ + "|json"], C[s_ + "|io"]
+    assert cj["runs"] == 3 and ci["runs"] == 3
+    exp[f"cap {s_}"] = (f"| {nm} | {', '.join(n(x) for x in cj['capacity_rps_rounds'])} | {n(cj['capacity_rps_median'])} | "
+                        f"{', '.join(n(x) for x in ci['capacity_rps_rounds'])} | {n(ci['capacity_rps_median'])} |")
+exp["H1"] = f"it reached {f1(H['H1']['granian_over_uvicorn_json'])}x"
+assert H["H1"]["verdict"] == "falsified"
+r1cap = {s_: next(r["capacity_rps"] for r in rows if r["test"] == "capacity" and r["server"] == s_ and r["endpoint"] == "json" and r["round"] == "r1") for s_ in NAME}
+exp["H1 r1"] = f"held ({f1(r1cap['granian'] / r1cap['uvicorn'])}x on round 1 alone)"
+exp["json medians"] = (f"Gunicorn {n(C['gunicorn|json']['capacity_rps_median'])} req/s, Uvicorn {n(C['uvicorn|json']['capacity_rps_median'])}, "
+                       f"Granian {n(C['granian|json']['capacity_rps_median'])}, Hypercorn {n(C['hypercorn|json']['capacity_rps_median'])}")
+g = C["gunicorn|io"]["capacity_rps_rounds"]
+exp["gunicorn range"] = f"ranged from {n(min(g))} to {n(max(g))}"
+assert max(g) / min(g) == 7
+FM = A["first_fail_max_ms"]
+others = [FM[s_] for s_ in ("uvicorn", "gunicorn", "hypercorn")]
+exp["short stalls"] = f"between {f2(min(o['min'] for o in others) / 1000)} and {f1(max(o['max'] for o in others) / 1000)} s"
+exp["granian stalls"] = f"between {f1(FM['granian']['min'] / 1000)} and {f1(FM['granian']['max'] / 1000)} s"
+exp["granian kf"] = f"stuck {f1(FM['granian']['min'] / 1000)} to {f1(FM['granian']['max'] / 1000)} s"
+assert FM["granian"]["n"] == 6
+gio = [r for r in rows if r["test"] == "capacity" and r["server"] == "granian" and r["endpoint"] == "io"]
+assert len(gio) == 3 and all(r["capacity_rps"] == 0 and r["steps"][0]["rate"] == 2000 and f1(r["steps"][0]["p99_ms"] / 1000) == "29.6" for r in gio)
+u3 = next(r for r in rows if r["test"] == "capacity" and r["server"] == "uvicorn" and r["endpoint"] == "io" and r["round"] == "r3")["steps"][0]
+assert u3["rate"] == 2000 and not u3["pass"]
+exp["uvicorn r3"] = f"at {n(u3['app_cpu_max_pct'])}% of its 200% CPU"
 k6max = max(s["k6_cpu_max_pct"] for r in rows if r["test"] == "capacity" for s in r["steps"])
 exp["k6"] = f"k6 peaked at {n(k6max)}% of its 400% CPU quota"
-exp["io summary"] = (f"Gunicorn {n(C['gunicorn|io']['capacity_rps_median'])} req/s, Uvicorn {n(C['uvicorn|io']['capacity_rps_median'])}, "
-                     f"Hypercorn {n(C['hypercorn|io']['capacity_rps_median'])}, Granian below 2,000")
+sw = [r["swap_before_mb"] for r in rows]
+exp["swap"] = f"ranged from {f1(min(sw) / 1024)} to {f1(max(sw) / 1024)} GB"
+# follow-up (1 run each)
+F = A["followup_granian"]
+a, b, c = F["granian|vus250"]["steps"], F["granian_bp4096"]["steps"][0], F["granian_asyncio"]["steps"][0]
+assert [x["pass"] for x in a] == [True, True, False]
+exp["fu 250"] = (f"passed 2,000 and 4,000 (p99 {n(a[0]['p99_ms'])} and {n(a[1]['p99_ms'])} ms); failed 6,000 with "
+                 f"{f1(a[2]['dropped_pct'])}% dropped, slowest request {n(a[2]['max_ms'])} ms")
+exp["fu bp"] = f"2,000: p99 {n(b['p99_ms'])} ms, {n(b['dropped_pct'])}% dropped, slowest request {n(b['max_ms'])} ms"
+assert b["max_ms"] < 1000
+exp["fu asyncio"] = f"2,000: p99 {f1(c['p99_ms'] / 1000)} s, {f1(c['dropped_pct'])}% dropped"
 
 # verdicts as scored
-want = {"H1": "held", "H2": "falsified", "H3": "falsified", "H4": "held", "H5": "falsified"}
+want = {"H1": "falsified", "H2": "falsified", "H3": "falsified", "H4": "held", "H5": "falsified"}
 assert {k: v["verdict"] for k, v in H.items()} == want, H
 v = A["versions"]
 for k in ("fastapi", "uvicorn", "gunicorn", "granian", "hypercorn"):

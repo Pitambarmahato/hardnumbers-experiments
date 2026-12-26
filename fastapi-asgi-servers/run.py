@@ -25,6 +25,9 @@ SERVERS = {
 STEPS = {"json": [4000, 8000] + list(range(10000, 32001, 2000)),  # A2/A3: probe passed 8,000; 2,000 steps above it
          "io": list(range(2000, 16001, 2000))}  # A3: /io limits sat between 4,000 and 12,000, so 2,000 steps
 P99_LIMIT_MS = 100
+# A5 follow-up (not pre-registered): Granian variants for the /io diagnosis
+FOLLOWUP = {"granian_bp4096": SERVERS["granian"] + " --backpressure 4096",
+            "granian_asyncio": SERVERS["granian"] + " --loop asyncio"}
 
 
 def sh(cmd, check=True, env=None, timeout=None):
@@ -36,7 +39,7 @@ def sh(cmd, check=True, env=None, timeout=None):
 
 def dc(*a, server=None, check=True, timeout=None):
     import os
-    env = dict(os.environ, SERVER_CMD=SERVERS[server]) if server else None
+    env = dict(os.environ, SERVER_CMD={**SERVERS, **FOLLOWUP}[server]) if server else None
     return sh(["docker", "compose", "--profile", "k6", "--profile", "rolling", *a], check, env, timeout)
 
 
@@ -121,10 +124,10 @@ def cpu_sampler():
     return stop
 
 
-def step(server, ep, rate):
+def step(server, ep, rate, vus=None):
     name = f"cap_{server}_{ep}_{rate}_{int(time.time())}"
     stop_cpu = cpu_sampler()
-    dc("run", "--rm", "-e", f"TARGET=http://app:8000/{ep}", "-e", f"RATE={rate}", "-e", f"NAME={name}",
+    dc("run", "--rm", "-e", f"TARGET=http://app:8000/{ep}", "-e", f"RATE={rate}", "-e", f"NAME={name}", *(["-e", f"VUS={vus}"] if vus else []),
        "k6", "run", "--quiet", "/scripts/ladder.js", timeout=120)
     cpu = stop_cpu()
     m = json.loads((RES / "k6" / f"{name}.json").read_text())
@@ -142,19 +145,19 @@ def step(server, ep, rate):
             "failed_rate": failed, "dropped_pct": round(drop_pct, 3), "pass": ok, "k6": f"k6/{name}.json"}
 
 
-def capacity(server, ep, steps=None):
+def capacity(server, ep, steps=None, vus=None):
     start(server)
     step(server, ep, 500)  # warm-up step, discarded
     rows, best = [], 0
     for rate in steps or STEPS[ep]:
-        r = step(server, ep, rate)
+        r = step(server, ep, rate, vus)
         rows.append(r)
         if not r["pass"]:
             break
         best = rate
     pr = procs("hna-app")
     stop_all()
-    return {"test": "capacity", "server": server, "endpoint": ep, "capacity_rps": best, "steps": rows, **pr}
+    return {"test": "capacity", "server": server, "endpoint": ep, "capacity_rps": best, "steps": rows, "vus": vus or 1000, **pr}
 
 
 def run_deploy_load(base, rate, dur, slow, name, actions):
@@ -326,4 +329,10 @@ if __name__ == "__main__":
      "matrix": lambda: run_cells(cells_all(), RES / "runs.jsonl", ["r1", "r2", "r3"]),
      # A4: deploy/rolling/memory for rounds 2-3, then one capacity round (r1) with the fixed 1,000-connection pool
      "a4": lambda: (run_cells([c for c in cells_all() if not c[0].startswith("cap|")], RES / "runs.jsonl", ["r2", "r3"]),
-                    run_cells([c for c in cells_all() if c[0].startswith("cap|")], RES / "runs.jsonl", ["r1"]))}[sys.argv[1]]()
+                    run_cells([c for c in cells_all() if c[0].startswith("cap|")], RES / "runs.jsonl", ["r1"])),
+     # A5: capacity rounds 2-3, then the Granian /io follow-up (separate file, not scored)
+     "a5": lambda: (run_cells([c for c in cells_all() if c[0].startswith("cap|")], RES / "runs.jsonl", ["r2", "r3"]),
+                    run_cells([("fu|granian|vus250", lambda: capacity("granian", "io", vus=250)),
+                               ("fu|granian_bp4096", lambda: capacity("granian_bp4096", "io")),
+                               ("fu|granian_asyncio", lambda: capacity("granian_asyncio", "io"))],
+                              RES / "followup_granian.jsonl", ["f1"]))}[sys.argv[1]]()

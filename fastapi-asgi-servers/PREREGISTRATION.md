@@ -1,6 +1,6 @@
 # Pre-registration: FastAPI under four ASGI servers
 
-Copied from the project plan. Hypotheses H1-H5 were locked on 2026-12-19, before any data, and never edited. Amendments A1-A4 were written before the data they affect.
+Copied from the project plan. Hypotheses H1-H5 were locked on 2026-12-19, before any data, and never edited. Amendments A1-A5 were written before the data they affect.
 
 ## Question
 
@@ -60,6 +60,12 @@ Shutdown defaults read from the source before any data (2026-12-19): Uvicorn `ti
 - **Disclosure:** made after seeing round-1 capacity numbers; it fixes the load generator, not the pass rule. Reported in the article.
 - **Estimate (not measured):** about 1 h 20 min (`python3 run.py a4`).
 
+### Amendment A5 (2026-12-26, after the A4 run and the draft, before any further data; hypotheses unchanged; user asked to strengthen the speed section, "Let's optimize this then")
+
+- **Capacity rounds 2 and 3 restored**, exactly as in A4 (fixed 1,000 connections, same ladder and pass rule). This brings capacity back to the pre-registered 3 rounds; H1 and H2 are re-scored on the median of 3 and the article reports the new verdicts whatever they are. Round 1 is kept.
+- **Follow-up, not pre-registered, not scored:** why Granian failed the `/io` ladder. Three single-round `/io` ladders on Granian only: (a) defaults with 250 connections instead of 1,000 (enough for 5,000 req/s at 50 ms); (b) `--backpressure 4096` with 1,000 connections; (c) `--loop asyncio` with 1,000 connections. Reported as diagnostics in their own section, labelled 1 run each.
+- **Estimate (not measured):** about 1 h 10 min (`python3 run.py a5`).
+
 
 ## Handoff log
 
@@ -79,3 +85,6 @@ Shutdown defaults read from the source before any data (2026-12-19): Uvicorn `ti
 - 2026-12-26 A4 written (fixed 1,000-connection pool; capacity 1 round; deploy/rolling/memory rounds 2-3). 4 A3 capacity rows excluded. Run started: `run.py a4`, AC power.
 - 2026-12-26 A4 run finished (exit 0, 44 rows: deploy/rolling/memory x 3 rounds, capacity x 1 round). Swap flat at about 12.9 GB all run (stale; was 3.9 GB on 12-19), no growth. analyze.py: H1 held (Granian/Uvicorn json 8,000/4,000 = 2.0; fragile: Uvicorn failed 8,000 at app CPU 132% of 200%, p99 197 ms, while Gunicorn+uvicorn workers reached 16,000), H2 falsified (io: Uvicorn 6,000, Gunicorn 14,000, Granian 0: p99 29.6 s, 67% dropped at 2,000 req/s with about 100 requests in flight, so not the 1,024 backpressure limit), H3 falsified (all 100% in-flight finished), H4 held (0% for all), H5 falsified (Granian 1.14x Uvicorn idle). Fixed analyze.py zero-division. Backup: experiments/runs/fastapi-asgi-servers-backup/final-a4-20261226. Next: Session 4 (article).
 - 2026-12-26 Session 4: draft docs/drafts/fastapi-asgi-servers.md ("Uvicorn vs Granian vs Gunicorn vs Hypercorn: SIGTERM Tested", slug uvicorn-vs-granian-vs-gunicorn-vs-hypercorn-sigterm-tested). check_article.py 40/40; overlap_check exit 0 (no external 7-word run); seo 82/87 (no number in title); create_article_draft --dry-run OK (2,665 words). Figures: make_figures.py -> frontend/public/diagrams/asgi-{concept,mechanism,drain,capacity}.png (9-15 KB); cover docs/drafts/fastapi-asgi-servers-cover.png (2752x1536). Not yet: humanize pass, push to hardnumbers-experiments (ask), user creates draft on API + uploads images.
+- 2026-12-26 humanize pass: rewrite_guard PASS (no --allow), check_article 40/40, overlap exit 0, 'you' 1->0, rhetorical ? 2->0. Experiment pushed to hardnumbers-experiments as 198884c (user approved "proceed with 1 and 2"); deploy logs gzipped (21 MB -> 1.9 MB). Next: user runs create_article_draft.py --cover, then upload_draft_images.py --apply.
+- 2026-12-26 A5 written (capacity rounds 2-3 + Granian /io follow-up). Run started: `run.py a5`, AC power.
+- 2026-12-26 A5 run done (exit 0): capacity now 3 rounds. H1 falsified (Granian/Uvicorn json median 0.5x; was 2.0x on r1 alone), H2 falsified. Capacity ranking unstable (Gunicorn io 14,000/6,000/2,000). Non-Granian failing steps: slowest request 0.15-1.0 s (host stalls, inferred). Granian: 6/6 failing steps had 29.6-59.2 s stalls. Follow-up (1 run each): 250 connections passed 4,000; --backpressure 4096 no stalls (p99 207 ms at 2,000); --loop asyncio still stalls -> earlier 'backpressure not the cause' claim was wrong, corrected. Article already LIVE; speed section rewritten, check_article 46/46, overlap 0, seo 82/87, 7 FAQs. New figure asgi-capacity-3r.png. User must run upload_draft_images --apply then update_live_article --apply. Experiment repo push of A5 pending approval.

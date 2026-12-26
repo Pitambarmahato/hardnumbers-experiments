@@ -115,29 +115,28 @@ for i, s in enumerate(sorted(NAME, key=lambda s: -D[s]["drain_ok_pct_median"])):
     b += t(150 + BW + 14, y + 6, f"{D[s]['drain_ok_pct_median']:.1f}% ok (median)", style="font-size:13px;color:#eef2ff")
 shot(OUT / "asgi-drain.png", 880, 96 + 4 * 56 + 8, b)
 
-# 4. Capacity: one round, JSON and I/O.
+# 4. Capacity: 3 rounds per server and endpoint (dots), median (bar).
 def panel(ep, x0, title, smax):
     out = t(x0, 70, title, "h", "font-size:15px")
     for i, s in enumerate(NAME):
         y = 104 + i * 44
-        c = C[f"{s}|{ep}"]["capacity_rps_median"]
+        c = C[f"{s}|{ep}"]
         out += t(x0, y + 2, NAME[s], style="font-size:14px;color:#cfd8ee")
-        if c:
-            w = c / smax * 230
-            out += box(x0 + 100, y, w, 22, BLUE if ep == "json" else GREEN)
-            out += t(x0 + 108 + w, y + 2, f"{c:,}", style="font-size:12px;color:#eef2ff")
-        else:
-            ff = C[f"{s}|{ep}"]["first_fail"][0]
-            out += t(x0 + 100, y + 2, f"failed {ff['rate']:,} (p99 {ff['p99_ms'] / 1000:.1f} s)", style=f"font-size:12px;color:{RED}")
+        med = c["capacity_rps_median"]
+        out += box(x0 + 100, y + 4, med / smax * 210, 14, "#2a3560", "0 3px 3px 0")
+        for v in c["capacity_rps_rounds"]:
+            out += f'<div style="position:absolute;left:{x0 + 100 + v / smax * 210 - 5:.0f}px;top:{y + 6}px;width:10px;height:10px;border-radius:5px;background:{BLUE if ep == "json" else GREEN};border:2px solid #12172b"></div>'
+        lab = f"{med:,}" if med else "0 in 3 of 3" if not any(c["capacity_rps_rounds"]) else "0"
+        out += t(x0 + 330, y + 2, lab, style=f"font-size:12px;color:{'#eef2ff' if med else RED}")
     return out
 
 
-smax = max(v["capacity_rps_median"] for v in C.values())
+smax = max(v for c in C.values() for v in c["capacity_rps_rounds"])
 b = t(24, 16, "Highest req/s with p99 <= 100 ms, 0 errors, < 1% dropped", "h")
-b += t(24, 42, "ONE round only (noisy: Uvicorn and Gunicorn run the same worker code); 1,000 client connections")
+b += t(24, 42, "dot = one round, bar and number = median of 3; 1,000 connections; 0 = failed first step")
 b += panel("json", 24, "JSON endpoint", smax)
 b += panel("io", 460, "I/O endpoint: awaits 50 ms", smax)
-shot(OUT / "asgi-capacity.png", 880, 104 + 4 * 44 + 10, b)
+shot(OUT / "asgi-capacity-3r.png", 880, 104 + 4 * 44 + 10, b)
 
 # Cover (2752x1536 at scale 2).
 b = f"""<div style="position:absolute;inset:0;background:linear-gradient(160deg,#0d1226,#161b33)"></div>

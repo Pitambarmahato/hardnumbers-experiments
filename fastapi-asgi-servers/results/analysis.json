@@ -1,5 +1,5 @@
 {
- "n_rows": 44,
+ "n_rows": 60,
  "rounds": [
   "r1",
   "r2",
@@ -30,26 +30,49 @@
  },
  "capacity": {
   "uvicorn|json": {
-   "runs": 1,
-   "capacity_rps_median": 4000,
+   "runs": 3,
+   "capacity_rps_median": 8000,
    "capacity_rps_rounds": [
-    4000
+    4000,
+    8000,
+    8000
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 8000,
      "p99_ms": 196.8873057599999,
+     "max_ms": 1024.458292,
      "dropped_pct": 2.967,
      "failed_rate": 0,
      "app_cpu_max_pct": 131.99,
      "k6_cpu_max_pct": 99.35,
      "loadgen_limited": false
+    },
+    {
+     "rate": 10000,
+     "p99_ms": 117.1956619999999,
+     "max_ms": 264.750251,
+     "dropped_pct": 1.468,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 221.76,
+     "k6_cpu_max_pct": 264.12,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 10000,
+     "p99_ms": 206.86650844999994,
+     "max_ms": 667.98075,
+     "dropped_pct": 2.588,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 136.17,
+     "k6_cpu_max_pct": 143.95,
+     "loadgen_limited": false
     }
    ],
    "p99_ms_at": {
     "4000": 0.9965897599999979,
-    "8000": null,
+    "8000": 28.404929179999932,
     "12000": null,
     "16000": null
    },
@@ -58,20 +81,43 @@
    ]
   },
   "uvicorn|io": {
-   "runs": 1,
-   "capacity_rps_median": 6000,
+   "runs": 3,
+   "capacity_rps_median": 2000,
    "capacity_rps_rounds": [
-    6000
+    6000,
+    2000,
+    0
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 8000,
      "p99_ms": 113.98467069999998,
+     "max_ms": 233.609834,
      "dropped_pct": 0.571,
      "failed_rate": 0,
      "app_cpu_max_pct": 138.68,
      "k6_cpu_max_pct": 111.5,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 4000,
+     "p99_ms": 125.62678379999997,
+     "max_ms": 324.339333,
+     "dropped_pct": 0.213,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 123.73,
+     "k6_cpu_max_pct": 98.54,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 2000,
+     "p99_ms": 548.0697274,
+     "max_ms": 777.1325,
+     "dropped_pct": 0.343,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 68.31,
+     "k6_cpu_max_pct": 104.39,
      "loadgen_limited": false
     }
    ],
@@ -86,27 +132,50 @@
    ]
   },
   "gunicorn|json": {
-   "runs": 1,
-   "capacity_rps_median": 16000,
+   "runs": 3,
+   "capacity_rps_median": 12000,
    "capacity_rps_rounds": [
-    16000
+    16000,
+    8000,
+    12000
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 18000,
      "p99_ms": 64.09209799999996,
+     "max_ms": 329.118542,
      "dropped_pct": 2.245,
      "failed_rate": 0,
      "app_cpu_max_pct": 182.32,
      "k6_cpu_max_pct": 203.26,
      "loadgen_limited": false
+    },
+    {
+     "rate": 10000,
+     "p99_ms": 83.68441811999998,
+     "max_ms": 291.843917,
+     "dropped_pct": 1.577,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 113.95,
+     "k6_cpu_max_pct": 113.19,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 14000,
+     "p99_ms": 19.811685749999995,
+     "max_ms": 369.947944,
+     "dropped_pct": 1.506,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 210.2,
+     "k6_cpu_max_pct": 228.89,
+     "loadgen_limited": false
     }
    ],
    "p99_ms_at": {
-    "4000": 0.9281527199999997,
-    "8000": 15.802191009999994,
-    "12000": 1.9539003199999971,
+    "4000": 41.799421579999574,
+    "8000": 10.348413039999917,
+    "12000": 2.1599983099999984,
     "16000": 6.193312999999997
    },
    "processes": [
@@ -114,25 +183,48 @@
    ]
   },
   "gunicorn|io": {
-   "runs": 1,
-   "capacity_rps_median": 14000,
+   "runs": 3,
+   "capacity_rps_median": 6000,
    "capacity_rps_rounds": [
-    14000
+    14000,
+    6000,
+    2000
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 16000,
      "p99_ms": 91.12562347999999,
+     "max_ms": 148.749292,
      "dropped_pct": 3.72,
      "failed_rate": 0,
      "app_cpu_max_pct": 171.48,
      "k6_cpu_max_pct": 152.39,
      "loadgen_limited": false
+    },
+    {
+     "rate": 8000,
+     "p99_ms": 135.13840671999995,
+     "max_ms": 285.521709,
+     "dropped_pct": 0.81,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 143.96,
+     "k6_cpu_max_pct": 122.03,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 4000,
+     "p99_ms": 128.88387966999886,
+     "max_ms": 428.931834,
+     "dropped_pct": 0.457,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 58.07,
+     "k6_cpu_max_pct": 63.15,
+     "loadgen_limited": false
     }
    ],
    "p99_ms_at": {
-    "4000": 55.96465897,
+    "4000": 72.70760814499985,
     "8000": 86.80205967999999,
     "12000": 88.33406199999996,
     "16000": null
@@ -142,25 +234,48 @@
    ]
   },
   "granian|json": {
-   "runs": 1,
-   "capacity_rps_median": 8000,
+   "runs": 3,
+   "capacity_rps_median": 4000,
    "capacity_rps_rounds": [
-    8000
+    8000,
+    4000,
+    0
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 10000,
      "p99_ms": 3.000561109999999,
+     "max_ms": 29908.627541,
      "dropped_pct": 1.041,
      "failed_rate": 0,
      "app_cpu_max_pct": 116.67,
      "k6_cpu_max_pct": 108.89,
      "loadgen_limited": false
+    },
+    {
+     "rate": 8000,
+     "p99_ms": 2.562010079999993,
+     "max_ms": 29885.758916,
+     "dropped_pct": 2.135,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 111.5,
+     "k6_cpu_max_pct": 91.49,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 4000,
+     "p99_ms": 35.707984239999966,
+     "max_ms": 29757.017333,
+     "dropped_pct": 2.567,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 51.76,
+     "k6_cpu_max_pct": 67.63,
+     "loadgen_limited": false
     }
    ],
    "p99_ms_at": {
-    "4000": 2.7786359999999997,
+    "4000": 3.227257,
     "8000": 2.85438911,
     "12000": null,
     "16000": null
@@ -170,9 +285,11 @@
    ]
   },
   "granian|io": {
-   "runs": 1,
+   "runs": 3,
    "capacity_rps_median": 0,
    "capacity_rps_rounds": [
+    0,
+    0,
     0
    ],
    "top_step_passed_all": 0,
@@ -180,10 +297,31 @@
     {
      "rate": 2000,
      "p99_ms": 29611.57073939,
+     "max_ms": 59161.902875,
      "dropped_pct": 66.636,
      "failed_rate": 0,
      "app_cpu_max_pct": 38.38,
      "k6_cpu_max_pct": 29.06,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 2000,
+     "p99_ms": 29618.47433374,
+     "max_ms": 59170.146541,
+     "dropped_pct": 61.355,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 38.18,
+     "k6_cpu_max_pct": 41.52,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 2000,
+     "p99_ms": 29595.36334444,
+     "max_ms": 29602.498459,
+     "dropped_pct": 75.172,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 39.55,
+     "k6_cpu_max_pct": 36.18,
      "loadgen_limited": false
     }
    ],
@@ -198,25 +336,48 @@
    ]
   },
   "hypercorn|json": {
-   "runs": 1,
-   "capacity_rps_median": 12000,
+   "runs": 3,
+   "capacity_rps_median": 4000,
    "capacity_rps_rounds": [
-    12000
+    12000,
+    4000,
+    0
    ],
    "top_step_passed_all": 0,
    "first_fail": [
     {
      "rate": 14000,
      "p99_ms": 104.25827205999998,
+     "max_ms": 329.513375,
      "dropped_pct": 9.818,
      "failed_rate": 0,
      "app_cpu_max_pct": 205.94,
      "k6_cpu_max_pct": 122.83,
      "loadgen_limited": false
+    },
+    {
+     "rate": 8000,
+     "p99_ms": 215.86274594999992,
+     "max_ms": 343.443625,
+     "dropped_pct": 2.186,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 223.09,
+     "k6_cpu_max_pct": 133.74,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 4000,
+     "p99_ms": 191.12194674999992,
+     "max_ms": 417.839833,
+     "dropped_pct": 0.329,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 114.86,
+     "k6_cpu_max_pct": 59.65,
+     "loadgen_limited": false
     }
    ],
    "p99_ms_at": {
-    "4000": 1.07175,
+    "4000": 2.3858335,
     "8000": 45.232511749999986,
     "12000": 83.84684599999999,
     "16000": null
@@ -226,9 +387,11 @@
    ]
   },
   "hypercorn|io": {
-   "runs": 1,
+   "runs": 3,
    "capacity_rps_median": 2000,
    "capacity_rps_rounds": [
+    2000,
+    0,
     2000
    ],
    "top_step_passed_all": 0,
@@ -236,10 +399,31 @@
     {
      "rate": 4000,
      "p99_ms": 146.36407746999993,
+     "max_ms": 348.72125,
      "dropped_pct": 0.257,
      "failed_rate": 0,
      "app_cpu_max_pct": 109.4,
      "k6_cpu_max_pct": 81.62,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 2000,
+     "p99_ms": 131.63017175999997,
+     "max_ms": 273.474375,
+     "dropped_pct": 0.0,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 58.13,
+     "k6_cpu_max_pct": 41.31,
+     "loadgen_limited": false
+    },
+    {
+     "rate": 4000,
+     "p99_ms": 131.11865246,
+     "max_ms": 281.865875,
+     "dropped_pct": 0.114,
+     "failed_rate": 0,
+     "app_cpu_max_pct": 128.6,
+     "k6_cpu_max_pct": 70.83,
      "loadgen_limited": false
     }
    ],
@@ -616,13 +800,13 @@
  },
  "hypotheses": {
   "H1": {
-   "granian_over_uvicorn_json": 2.0,
-   "verdict": "held"
+   "granian_over_uvicorn_json": 0.5,
+   "verdict": "falsified"
   },
   "H2": {
    "io_capacity": {
-    "uvicorn": 6000,
-    "gunicorn": 14000,
+    "uvicorn": 2000,
+    "gunicorn": 6000,
     "granian": 0
    },
    "spread_pct": null,
@@ -650,6 +834,93 @@
   "H5": {
    "granian_over_uvicorn_idle": 1.137,
    "verdict": "falsified"
+  }
+ },
+ "followup_granian": {
+  "granian|vus250": {
+   "vus": 250,
+   "capacity_rps": 4000,
+   "steps": [
+    {
+     "rate": 2000,
+     "p50_ms": 50.488771,
+     "p99_ms": 55.31158175,
+     "max_ms": 146.285708,
+     "dropped_pct": 0.017,
+     "app_cpu_max_pct": 44.7,
+     "pass": true
+    },
+    {
+     "rate": 4000,
+     "p50_ms": 50.579959,
+     "p99_ms": 52.864950949999994,
+     "max_ms": 187.777959,
+     "dropped_pct": 0.421,
+     "app_cpu_max_pct": 78.85,
+     "pass": true
+    },
+    {
+     "rate": 6000,
+     "p50_ms": 50.568459,
+     "p99_ms": 60.39546475999999,
+     "max_ms": 350.705208,
+     "dropped_pct": 21.343,
+     "app_cpu_max_pct": 79.86,
+     "pass": false
+    }
+   ]
+  },
+  "granian_bp4096": {
+   "vus": 1000,
+   "capacity_rps": 0,
+   "steps": [
+    {
+     "rate": 2000,
+     "p50_ms": 50.425084,
+     "p99_ms": 206.7684265,
+     "max_ms": 450.603292,
+     "dropped_pct": 0.0,
+     "app_cpu_max_pct": 139.87,
+     "pass": false
+    }
+   ]
+  },
+  "granian_asyncio": {
+   "vus": 1000,
+   "capacity_rps": 0,
+   "steps": [
+    {
+     "rate": 2000,
+     "p50_ms": 51.358334,
+     "p99_ms": 29619.0335205,
+     "max_ms": 59379.261999,
+     "dropped_pct": 75.207,
+     "app_cpu_max_pct": 35.07,
+     "pass": false
+    }
+   ]
+  }
+ },
+ "first_fail_max_ms": {
+  "uvicorn": {
+   "min": 233.609834,
+   "max": 1024.458292,
+   "n": 6
+  },
+  "gunicorn": {
+   "min": 148.749292,
+   "max": 428.931834,
+   "n": 6
+  },
+  "granian": {
+   "min": 29602.498459,
+   "max": 59170.146541,
+   "n": 6
+  },
+  "hypercorn": {
+   "min": 273.474375,
+   "max": 417.839833,
+   "n": 6
   }
  }
 }
