@@ -1,0 +1,8 @@
+# Stock Traefik file provider; only the proxy. Reload toggles the X-Cfg header (a/b).
+http:
+  routers:
+    all: { rule: "PathPrefix(`/`)", service: be, middlewares: [cfg], entryPoints: [web] }
+  middlewares:
+    cfg: { headers: { customResponseHeaders: { X-Cfg: "b" } } }
+  services:
+    be: { loadBalancer: { servers: [ { url: "http://be1:80" }, { url: "http://be2:80" } ] } }

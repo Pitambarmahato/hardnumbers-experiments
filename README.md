@@ -19,6 +19,8 @@ underlying numbers without having to trust the writeup.
 | MCP Server Token Cost in Claude Code: 10 Servers Measured (article not yet published) | [`mcp-tax/`](./mcp-tax/) | Context tokens added by 10 open-source MCP servers in Claude Code 2.1.278, with tool search on and off, single and stacked |
 | Jev AI vs Local 7B Model: 476 Earnings Releases Tested (article not yet published) | [`earnings-release-ai-signal/`](./earnings-release-ai-signal/) | Next-session direction hit rate of Jev, a local 7B model and a keyword baseline on 476 SEC earnings releases, before and after the open |
 | Humanizer skill vs a one-line prompt (article not yet published) | [`humanizer-benchmark/`](./humanizer-benchmark/) | Style (tell density), length, and survival of unsupported claims for blader/humanizer v3.1.0 vs a control prompt, 24 drafts, run in Claude Code |
+| Caddy vs Nginx vs Traefik (article not yet published) | [`caddy-nginx-traefik/`](./caddy-nginx-traefik/) | Failed requests on config reload and backend stop, throughput and memory on default settings |
+| Maker-checker and OTP under parallel requests (article not yet published) | [`maker-checker-otp/`](./maker-checker-otp/) | Double approval, OTP guessing, daily limit and edited amount across four Postgres designs |
 
 ## How to read this repo
 

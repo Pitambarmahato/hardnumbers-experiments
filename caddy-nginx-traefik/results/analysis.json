@@ -1,0 +1,574 @@
+{
+ "n_rows": 45,
+ "rounds": [
+  "r1",
+  "r2",
+  "r3"
+ ],
+ "versions": {
+  "nginx": "1.29.8",
+  "caddy": "v2.11.9",
+  "traefik": "3.8.3",
+  "k6": "v2.4.0",
+  "whoami": "sha256:c4717a8d1f01"
+ },
+ "k6_codes": {
+  "err_1050": "request timeout",
+  "err_1211": "dial timeout",
+  "err_1212": "connection refused",
+  "err_1213": "dial unknown error",
+  "err_1220": "connection reset by peer",
+  "err_1000": "generic error",
+  "http_502": "HTTP 502",
+  "http_503": "HTTP 503",
+  "http_504": "HTTP 504"
+ },
+ "reload": {
+  "nginx": {
+   "runs": 3,
+   "failed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "failed": [
+    0,
+    0,
+    0
+   ],
+   "requests": [
+    120000,
+    119904,
+    119999
+   ],
+   "reloads_live": [
+    5,
+    5,
+    5
+   ],
+   "outcomes_total": {
+    "ok": 359903
+   },
+   "live_after_s": [
+    0.17,
+    0.17,
+    0.18,
+    0.17,
+    0.17,
+    0.17,
+    0.17,
+    0.16,
+    0.2,
+    0.19,
+    0.17,
+    0.18,
+    0.18,
+    0.17,
+    0.17
+   ]
+  },
+  "caddy": {
+   "runs": 3,
+   "failed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "failed": [
+    0,
+    0,
+    0
+   ],
+   "requests": [
+    119918,
+    120001,
+    120002
+   ],
+   "reloads_live": [
+    5,
+    5,
+    5
+   ],
+   "outcomes_total": {
+    "ok": 359921
+   },
+   "live_after_s": [
+    0.1,
+    0.1,
+    0.1,
+    0.11,
+    0.11,
+    0.1,
+    0.1,
+    0.1,
+    0.09,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+   ]
+  },
+  "traefik": {
+   "runs": 3,
+   "failed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "failed": [
+    0,
+    0,
+    0
+   ],
+   "requests": [
+    113209,
+    119999,
+    120000
+   ],
+   "reloads_live": [
+    5,
+    5,
+    5
+   ],
+   "outcomes_total": {
+    "ok": 353208
+   },
+   "live_after_s": [
+    2.11,
+    2.12,
+    2.13,
+    2.21,
+    3.16,
+    2.2,
+    2.18,
+    2.09,
+    2.07,
+    2.12,
+    2.19,
+    2.22,
+    2.09,
+    2.11,
+    2.09
+   ]
+  }
+ },
+ "inflight": {
+  "nginx": {
+   "runs": 3,
+   "in_flight": [
+    50,
+    50,
+    50
+   ],
+   "finished_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "slow_outcomes_total": {
+    "ok": 150
+   },
+   "get_outcomes_total": {
+    "ok": 12003
+   }
+  },
+  "caddy": {
+   "runs": 3,
+   "in_flight": [
+    50,
+    50,
+    50
+   ],
+   "finished_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "slow_outcomes_total": {
+    "ok": 150
+   },
+   "get_outcomes_total": {
+    "ok": 12003
+   }
+  },
+  "traefik": {
+   "runs": 3,
+   "in_flight": [
+    50,
+    50,
+    50
+   ],
+   "finished_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "slow_outcomes_total": {
+    "ok": 150
+   },
+   "get_outcomes_total": {
+    "ok": 12003
+   }
+  }
+ },
+ "restart": {
+  "nginx": {
+   "runs": 3,
+   "failed_pct": [
+    0.0601,
+    0.0835,
+    0.1113
+   ],
+   "failed": [
+    36,
+    50,
+    66
+   ],
+   "requests": [
+    59927,
+    59869,
+    59306
+   ],
+   "outcomes_total": {
+    "ok": 178950,
+    "err_1050": 152
+   },
+   "failed_outside_restart": [
+    0,
+    0,
+    0
+   ],
+   "fail_window_s": [
+    [
+     0.06,
+     0.47
+    ],
+    [
+     0.05,
+     0.4
+    ],
+    [
+     0.05,
+     0.35
+    ]
+   ],
+   "stop_took_s": [
+    0.1,
+    0.09,
+    0.09
+   ]
+  },
+  "caddy": {
+   "runs": 3,
+   "failed_pct": [
+    16.6845,
+    16.8264,
+    16.9131
+   ],
+   "failed": [
+    10007,
+    10096,
+    10148
+   ],
+   "requests": [
+    59978,
+    60001,
+    60001
+   ],
+   "outcomes_total": {
+    "ok": 149729,
+    "http_502": 30251
+   },
+   "failed_outside_restart": [
+    0,
+    0,
+    0
+   ],
+   "fail_window_s": [
+    [
+     0.03,
+     20.16
+    ],
+    [
+     0.02,
+     20.09
+    ],
+    [
+     0.03,
+     20.1
+    ]
+   ],
+   "stop_took_s": [
+    0.1,
+    0.09,
+    0.09
+   ]
+  },
+  "traefik": {
+   "runs": 3,
+   "failed_pct": [
+    16.6997,
+    16.7197,
+    16.7233
+   ],
+   "failed": [
+    10015,
+    10032,
+    10034
+   ],
+   "requests": [
+    59971,
+    60001,
+    60000
+   ],
+   "outcomes_total": {
+    "ok": 149891,
+    "http_502": 30081
+   },
+   "failed_outside_restart": [
+    0,
+    0,
+    0
+   ],
+   "fail_window_s": [
+    [
+     0.03,
+     20.1
+    ],
+    [
+     0.02,
+     20.09
+    ],
+    [
+     0.02,
+     20.1
+    ]
+   ],
+   "stop_took_s": [
+    0.16,
+    0.08,
+    0.07
+   ]
+  }
+ },
+ "throughput": {
+  "nginx": {
+   "runs": 3,
+   "rps": [
+    14727.6,
+    14094.0,
+    12822.4
+   ],
+   "rps_median": 14094.0,
+   "p99_ms": [
+    93.42685524,
+    103.74700799999998,
+    95.74160499999998
+   ],
+   "failed_rate": [
+    0,
+    0,
+    0
+   ],
+   "proxy_cpu_max_pct": [
+    91.13,
+    90.6,
+    109.18
+   ],
+   "k6_cpu_max_pct": [
+    131.87,
+    127.83,
+    126.73
+   ],
+   "loadgen_limited": [
+    false,
+    false,
+    false
+   ]
+  },
+  "caddy": {
+   "runs": 3,
+   "rps": [
+    8454.8,
+    8766.6,
+    8470.1
+   ],
+   "rps_median": 8470.1,
+   "p99_ms": [
+    108.01815343999996,
+    88.17371676,
+    95.43275499999999
+   ],
+   "failed_rate": [
+    0,
+    0,
+    0
+   ],
+   "proxy_cpu_max_pct": [
+    101.89,
+    101.4,
+    103.62
+   ],
+   "k6_cpu_max_pct": [
+    132.27,
+    129.68,
+    138.92
+   ],
+   "loadgen_limited": [
+    false,
+    false,
+    false
+   ]
+  },
+  "traefik": {
+   "runs": 3,
+   "rps": [
+    12201.0,
+    13980.1,
+    13635.6
+   ],
+   "rps_median": 13635.6,
+   "p99_ms": [
+    88.68443795999998,
+    68.20068467,
+    69.70760388999999
+   ],
+   "failed_rate": [
+    0,
+    0,
+    0
+   ],
+   "proxy_cpu_max_pct": [
+    105.26,
+    105.54,
+    106.55
+   ],
+   "k6_cpu_max_pct": [
+    127.86,
+    122.16,
+    127.23
+   ],
+   "loadgen_limited": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "memory": {
+  "nginx": {
+   "runs": 3,
+   "idle_mb": [
+    7.4,
+    7.4,
+    7.3
+   ],
+   "held_mb": [
+    13.4,
+    13.3,
+    13.3
+   ],
+   "idle_mb_median": 7.4,
+   "held_mb_median": 13.3,
+   "established_tcp": [
+    1256,
+    1256,
+    1256
+   ]
+  },
+  "caddy": {
+   "runs": 3,
+   "idle_mb": [
+    11.6,
+    13.5,
+    13.6
+   ],
+   "held_mb": [
+    100.6,
+    100.5,
+    102.5
+   ],
+   "idle_mb_median": 13.5,
+   "held_mb_median": 100.6,
+   "established_tcp": [
+    1064,
+    1064,
+    1064
+   ]
+  },
+  "traefik": {
+   "runs": 3,
+   "idle_mb": [
+    20.5,
+    22.5,
+    22.5
+   ],
+   "held_mb": [
+    201.0,
+    205.2,
+    191.1
+   ],
+   "idle_mb_median": 22.5,
+   "held_mb_median": 201.0,
+   "established_tcp": [
+    1400,
+    1400,
+    1400
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "failed_pct_by_round": {
+    "nginx": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "caddy": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "traefik": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict": "falsified"
+  },
+  "H2": {
+   "min_finished_pct": {
+    "nginx": 100.0,
+    "caddy": 100.0,
+    "traefik": 100.0
+   },
+   "verdict": "held"
+  },
+  "H3": {
+   "failed_pct_median": {
+    "nginx": 0.0835,
+    "caddy": 16.8264,
+    "traefik": 16.7197
+   },
+   "verdict": "held"
+  },
+  "H4": {
+   "nginx_over": {
+    "caddy": 1.664,
+    "traefik": 1.034
+   },
+   "verdict": "falsified"
+  },
+  "H5": {
+   "over_nginx_held": {
+    "caddy": 7.56,
+    "traefik": 15.11
+   },
+   "verdict": "held"
+  }
+ }
+}

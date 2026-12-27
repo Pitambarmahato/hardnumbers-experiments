@@ -1,0 +1,114 @@
+{
+ "designs": {
+  "naive": {
+   "trials": 300,
+   "T1_pct_multi": 100.0,
+   "T1_executions_median": 50.0,
+   "T1_executions_max": 50,
+   "T2_compared_median": 200.0,
+   "T2_compared_max": 200,
+   "T2_answered_median": 200.0,
+   "T3_moved_median": 5000.0,
+   "T3_moved_max": 5000,
+   "T4_mismatch": 139,
+   "T5_ok_per_s": 5375.2,
+   "T5_ok_per_s_all": [
+    5609.8,
+    5827.3,
+    4929.6,
+    1405.4,
+    1576.8,
+    1525.7,
+    5677.3,
+    5476.2,
+    5375.2
+   ],
+   "T5_error_pct": 0.0
+  },
+  "guard": {
+   "trials": 300,
+   "T1_pct_multi": 0.0,
+   "T1_executions_median": 1.0,
+   "T1_executions_max": 1,
+   "T2_compared_median": 200.0,
+   "T2_compared_max": 200,
+   "T2_answered_median": 200.0,
+   "T3_moved_median": 5000.0,
+   "T3_moved_max": 5000,
+   "T4_mismatch": 129,
+   "T5_ok_per_s": 3470.8,
+   "T5_ok_per_s_all": [
+    3470.8,
+    2940.1,
+    5651.2,
+    1578.0,
+    1789.7,
+    1732.0,
+    5557.2,
+    5684.7,
+    5604.8
+   ],
+   "T5_error_pct": 0.0
+  },
+  "serializable": {
+   "trials": 300,
+   "T1_pct_multi": 0.0,
+   "T1_executions_median": 1.0,
+   "T1_executions_max": 1,
+   "T2_compared_median": 200.0,
+   "T2_compared_max": 200,
+   "T2_answered_median": 1.0,
+   "T3_moved_median": 100.0,
+   "T3_moved_max": 200,
+   "T4_mismatch": 123,
+   "T5_ok_per_s": 110.1,
+   "T5_ok_per_s_all": [
+    178.2,
+    219.0,
+    191.3,
+    66.2,
+    61.6,
+    53.9,
+    160.6,
+    110.1,
+    108.7
+   ],
+   "T5_error_pct": 97.05
+  },
+  "hardened": {
+   "trials": 300,
+   "T1_pct_multi": 0.0,
+   "T1_executions_median": 1.0,
+   "T1_executions_max": 1,
+   "T2_compared_median": 5.0,
+   "T2_compared_max": 5,
+   "T2_answered_median": 5.0,
+   "T3_moved_median": 500.0,
+   "T3_moved_max": 500,
+   "T4_mismatch": 0,
+   "T5_ok_per_s": 2284.9,
+   "T5_ok_per_s_all": [
+    2284.9,
+    2444.1,
+    1261.8,
+    294.4,
+    355.1,
+    429.5,
+    2469.6,
+    2428.7,
+    2401.9
+   ],
+   "T5_error_pct": 0.0
+  }
+ },
+ "hypotheses": {
+  "H1": "held",
+  "H2": "held",
+  "H3": "held",
+  "H4": "held",
+  "H5": "falsified",
+  "H6": "falsified"
+ },
+ "hardened_T5_drop_pct": 57.5,
+ "rows": 4836
+}

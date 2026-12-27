@@ -1,0 +1,38 @@
+# One proxy at a time (profiles), same two backends, k6 load generator. Images pinned by digest.
+name: cnt
+x-proxy: &proxy
+  cpus: 1
+  mem_limit: 256m
+  volumes: ["./conf:/templates:ro"]
+  depends_on: [be1, be2]
+services:
+  be1: &be
+    image: traefik/whoami@sha256:c4717a8d1f0134a7444e24f881160e033991f23027c6c5a9a3f8fd22e70d1d44
+    container_name: cnt-be1
+    cpus: 2
+  be2:
+    <<: *be
+    container_name: cnt-be2
+  nginx:
+    <<: *proxy
+    image: nginx@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de
+    container_name: cnt-nginx
+    profiles: [nginx]
+    entrypoint: ["sh", "-c", "cp /templates/nginx-a.conf /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]
+  caddy:
+    <<: *proxy
+    image: caddy@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    container_name: cnt-caddy
+    profiles: [caddy]
+    entrypoint: ["sh", "-c", "cp /templates/Caddyfile-a /etc/caddy/Caddyfile && exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile"]
+  traefik:
+    <<: *proxy
+    image: traefik@sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09
+    container_name: cnt-traefik
+    profiles: [traefik]
+    entrypoint: ["sh", "-c", "mkdir -p /dyn && cp /templates/traefik-a.yml /dyn/d.yml && exec traefik --entryPoints.web.address=:80 --providers.file.directory=/dyn --providers.file.watch=true"]
+  k6:
+    image: grafana/k6@sha256:3d8e5c7f1d53ec59408c2ffbd9943602a0985ffcbd4a2430ec00f3ffca89796e
+    profiles: [k6]
+    cpus: 4
+    volumes: ["./k6:/scripts:ro", "./results/k6:/out"]

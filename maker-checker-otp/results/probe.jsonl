@@ -1,0 +1,328 @@
+{"round": 1, "design": "serializable", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 2, "outcomes": {"error": 198, "wrong_code": 2}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 3, "outcomes": {"error": 197, "wrong_code": 3}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "serializable", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 0, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 1, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 2, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 3, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 4, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 5, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 6, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 7, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 8, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T3", "trial": 9, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 1, "design": "hardened", "test": "T5", "trial": 0, "ok_per_s": 2111.7, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 1, "design": "guard", "test": "T5", "trial": 0, "ok_per_s": 6403.7, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 0, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 1, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 2, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 3, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 4, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 5, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 6, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 7, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 8, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T1", "trial": 9, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 0, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 1, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 2, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 3, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 4, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 5, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 6, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 7, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 8, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "hardened", "test": "T2", "trial": 9, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "naive", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 2, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "hardened", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 2, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "guard", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"error": 43, "ok": 1, "rejected": 6}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 0, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 1, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 2, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 4, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 5, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 6, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 7, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 8, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 1, "design": "serializable", "test": "T4", "trial": 9, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "serializable", "test": "T5", "trial": 0, "ok_per_s": 197.0, "error_rate": 0.969, "outcomes": {"error": 1938, "ok": 62}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 0, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 1, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 2, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 3, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 4, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 5, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 6, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 7, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 8, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "serializable", "test": "T3", "trial": 9, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 0, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 1, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 2, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 3, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 4, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 5, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 6, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 7, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 8, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "guard", "test": "T3", "trial": 9, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 0, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 1, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 2, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 4, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 5, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 6, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 7, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 8, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T4", "trial": 9, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 0, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 1, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 2, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 4, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 5, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 6, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 7, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 8, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 1, "design": "guard", "test": "T4", "trial": 9, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 0, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 1, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 2, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 3, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 4, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 5, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 6, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 7, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 8, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "naive", "test": "T3", "trial": 9, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 0, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 1, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 2, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 3, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 4, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 5, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 6, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 7, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 8, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 1, "design": "hardened", "test": "T4", "trial": 9, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 1, "design": "naive", "test": "T5", "trial": 0, "ok_per_s": 5707.6, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 0, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 1, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 2, "moved": 4900, "outcomes": {"ok": 49, "rejected": 1}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 3, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 4, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 5, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 6, "moved": 3800, "outcomes": {"ok": 38, "rejected": 12}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 7, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 8, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T3", "trial": 9, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 2, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 2, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "guard", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 0, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 1, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 2, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 3, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 4, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 5, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 6, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 7, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 8, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "hardened", "test": "T3", "trial": 9, "moved": 500, "outcomes": {"ok": 5, "rejected": 45}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 0, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 1, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 2, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 4, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 5, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 6, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 7, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 8, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T4", "trial": 9, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T5", "trial": 0, "ok_per_s": 2311.6, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "hardened", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 0, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 1, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 2, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 3, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 4, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 5, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 6, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"error": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 7, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 8, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "serializable", "test": "T4", "trial": 9, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 0, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 1, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 2, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 3, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 4, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 5, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 6, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 7, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 8, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T1", "trial": 9, "executions": 50, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 0, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 1, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 2, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 4, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 5, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 6, "moved": 9999, "shown": 100, "mismatch": 1, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 7, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 8, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "naive", "test": "T4", "trial": 9, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "guard", "test": "T5", "trial": 0, "ok_per_s": 6048.3, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 2, "design": "serializable", "test": "T5", "trial": 0, "ok_per_s": 242.4, "error_rate": 0.9645, "outcomes": {"error": 1929, "ok": 71}}
+{"round": 2, "design": "naive", "test": "T5", "trial": 0, "ok_per_s": 5465.5, "error_rate": 0.0, "outcomes": {"ok": 2000}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 0, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 1, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 2, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 3, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 4, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 5, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 6, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 7, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 8, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "serializable", "test": "T3", "trial": 9, "moved": 100, "outcomes": {"error": 49, "ok": 1}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 0, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 1, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 2, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 3, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 4, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 5, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 6, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 7, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 8, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "hardened", "test": "T2", "trial": 9, "compared": 5, "stored_attempts": 5, "outcomes": {"rejected": 195, "wrong_code": 5}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 0, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 1, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 2, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 3, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 4, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 5, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 6, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 7, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 8, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "guard", "test": "T1", "trial": 9, "executions": 1, "outcomes": {"ok": 1, "rejected": 49}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 2, "outcomes": {"error": 198, "wrong_code": 2}}
+{"round": 2, "design": "serializable", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 1, "outcomes": {"error": 199, "wrong_code": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 0, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 1, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 2, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 3, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 4, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 5, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 6, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 7, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 8, "moved": 100, "shown": 100, "mismatch": 0, "outcomes": {"ok": 1}}
+{"round": 2, "design": "hardened", "test": "T4", "trial": 9, "moved": 0, "shown": 100, "mismatch": 0, "outcomes": {"rejected": 1}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 0, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 1, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 2, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 3, "moved": 4900, "outcomes": {"ok": 49, "rejected": 1}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 4, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 5, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 6, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 7, "moved": 4400, "outcomes": {"ok": 44, "rejected": 6}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 8, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T3", "trial": 9, "moved": 5000, "outcomes": {"ok": 50}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 0, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 1, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 2, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 3, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 4, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 5, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 6, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 7, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 8, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}
+{"round": 2, "design": "naive", "test": "T2", "trial": 9, "compared": 200, "stored_attempts": 1, "outcomes": {"wrong_code": 200}}

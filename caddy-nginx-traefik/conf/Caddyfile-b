@@ -1,0 +1,5 @@
+# Stock Caddy; only the proxy. Reload toggles the X-Cfg header (a/b).
+:80 {
+	reverse_proxy be1:80 be2:80
+	header X-Cfg b
+}
